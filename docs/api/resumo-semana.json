@@ -1,30 +1,30 @@
 {
- "gerado_em": "2026-11-27T15:42:54-03:00",
+ "gerado_em": "2026-11-28T14:23:42-03:00",
  "dias": [
+  "2026-11-28",
   "2026-11-27",
   "2026-11-26",
   "2026-11-25",
   "2026-11-24",
   "2026-11-23",
-  "2026-11-22",
-  "2026-11-21"
+  "2026-11-22"
  ],
- "total": 584,
+ "total": 586,
  "por_grupo": {
-  "brasil-portugal": 272,
-  "internacional": 227,
-  "cadernos": 85
+  "internacional": 237,
+  "cadernos": 89,
+  "brasil-portugal": 260
  },
  "temas": [
   {
    "id": "cadernos",
    "nome": "cadernos e produtividade",
-   "noticias": 48
+   "noticias": 52
   },
   {
    "id": "fantasia",
    "nome": "fantasia e ficção científica",
-   "noticias": 14
+   "noticias": 15
   },
   {
    "id": "fe",
@@ -32,8 +32,13 @@
    "noticias": 13
   },
   {
-   "id": "filosofia",
-   "nome": "filosofia",
+   "id": "fisica",
+   "nome": "física e ciência",
+   "noticias": 4
+  },
+  {
+   "id": "suspense",
+   "nome": "suspense e mistério",
    "noticias": 4
   },
   {
@@ -42,36 +47,31 @@
    "noticias": 3
   },
   {
-   "id": "suspense",
-   "nome": "suspense e mistério",
-   "noticias": 3
-  },
-  {
-   "id": "fisica",
-   "nome": "física e ciência",
-   "noticias": 1
+   "id": "filosofia",
+   "nome": "filosofia",
+   "noticias": 2
   }
  ],
  "autores": [
   {
    "nome": "J. R. R. Tolkien",
-   "noticias": 44
+   "noticias": 46
   },
   {
    "nome": "Stephen King",
-   "noticias": 27
+   "noticias": 25
   },
   {
    "nome": "Rebecca Yarros",
-   "noticias": 14
+   "noticias": 12
   },
   {
    "nome": "C. S. Lewis",
-   "noticias": 8
+   "noticias": 7
   },
   {
    "nome": "Dostoiévski",
-   "noticias": 5
+   "noticias": 4
   },
   {
    "nome": "Dan Brown",
@@ -88,49 +88,45 @@
   {
    "nome": "Carl Sagan",
    "noticias": 1
-  },
-  {
-   "nome": "Tolstói",
-   "noticias": 1
   }
  ],
  "em_alta": [
   "Children Booker Prize",
   "Senhor dos Anéis",
   "Anéis de Poder",
-  "Bienal do Livro Rio",
-  "São Paulo"
+  "São Paulo",
+  "Black Friday"
  ],
  "subindo": [
   {
-   "termo": "São Paulo",
+   "termo": "Black Friday",
    "ultimos_3_dias": 5,
-   "antes": 1
+   "antes": 0
   },
   {
-   "termo": "Shaun Tan",
+   "termo": "Prêmio Nobel de Literatura",
    "ultimos_3_dias": 3,
    "antes": 0
   },
   {
-   "termo": "Children Booker Prize",
-   "ultimos_3_dias": 7,
-   "antes": 5
+   "termo": "Conceição Evaristo",
+   "ultimos_3_dias": 3,
+   "antes": 1
   },
   {
    "termo": "Anéis de Poder",
-   "ultimos_3_dias": 4,
+   "ultimos_3_dias": 3,
    "antes": 2
   },
   {
-   "termo": "Comissão de Cultura",
-   "ultimos_3_dias": 3,
+   "termo": "Folia Literária Internacional",
+   "ultimos_3_dias": 2,
    "antes": 1
   }
  ],
  "destaques": [
+  "19c182788ef6",
   "b31931315f79",
-  "960a913a8bc1",
   "5979f12b426f",
   "ae4b009e3a24",
   "5cb5ab5b514c",

@@ -1,30 +1,32 @@
 {
- "gerado_em": "2026-11-27T15:42:54-03:00",
+ "gerado_em": "2026-11-28T14:23:42-03:00",
  "dias": [
-  "2026-11-21",
   "2026-11-22",
   "2026-11-23",
   "2026-11-24",
   "2026-11-25",
   "2026-11-26",
-  "2026-11-27"
+  "2026-11-27",
+  "2026-11-28"
  ],
  "termos": [
   {
    "termo": "Children Booker Prize",
-   "fontes": 11,
-   "mencoes": 12,
+   "fontes": 12,
+   "mencoes": 13,
    "por_dia": [
-    1,
     0,
     0,
     4,
     5,
     2,
-    0
+    0,
+    2
    ],
    "novo_hoje": false,
    "itens": [
+    "8a3aa6ce5df8",
+    "343b9b6b941a",
     "0a2464461aae",
     "537ae743987e",
     "5d185b2a9890",
@@ -34,26 +36,26 @@
     "c2812074a2df",
     "771d5853970f",
     "b13c11afcdcc",
-    "b0aa1e94cc40",
-    "691047560441",
-    "caea55f8f9f1"
+    "b0aa1e94cc40"
    ]
   },
   {
    "termo": "Senhor dos Anéis",
-   "fontes": 8,
+   "fontes": 9,
    "mencoes": 14,
    "por_dia": [
-    2,
     0,
     2,
     3,
     2,
     4,
-    1
+    1,
+    2
    ],
    "novo_hoje": false,
    "itens": [
+    "df03aceff2dd",
+    "a2bbcbc357bb",
     "96ae15e96dae",
     "847905d894ec",
     "88cc2149bfdd",
@@ -63,55 +65,29 @@
     "5116350ed8a3",
     "0c3bda4bea23",
     "3748fe0926b3",
-    "f98945088664",
-    "9b9e4ae7c2a6",
-    "055155e4ee72"
+    "f98945088664"
    ]
   },
   {
    "termo": "Anéis de Poder",
-   "fontes": 6,
-   "mencoes": 6,
+   "fontes": 5,
+   "mencoes": 5,
    "por_dia": [
-    2,
     0,
     0,
     0,
     2,
     2,
-    0
+    0,
+    1
    ],
    "novo_hoje": false,
    "itens": [
+    "a2e6389bce6b",
     "c5e60ccf9807",
     "3115423739b2",
     "559c2c1ec9be",
-    "b182e798ec48",
-    "f926fd1aeb8f",
-    "a8df0fe9134c"
-   ]
-  },
-  {
-   "termo": "Bienal do Livro Rio",
-   "fontes": 5,
-   "mencoes": 6,
-   "por_dia": [
-    1,
-    1,
-    0,
-    1,
-    3,
-    0,
-    0
-   ],
-   "novo_hoje": false,
-   "itens": [
-    "812b09c5a9ac",
-    "8b80c7387cba",
-    "84f7ecba1d3c",
-    "307d11071cc2",
-    "703ee019d7cb",
-    "a4d209bbbcb7"
+    "b182e798ec48"
    ]
   },
   {
@@ -121,11 +97,11 @@
    "por_dia": [
     0,
     0,
-    0,
     1,
     2,
     2,
-    1
+    1,
+    0
    ],
    "novo_hoje": false,
    "itens": [
@@ -138,17 +114,82 @@
    ]
   },
   {
-   "termo": "Prêmio Jabuti",
+   "termo": "Black Friday",
+   "fontes": 4,
+   "mencoes": 5,
+   "por_dia": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    3
+   ],
+   "novo_hoje": false,
+   "itens": [
+    "12b274f5b96d",
+    "c30fa982d287",
+    "fa27e98a516a",
+    "25831d8fd746",
+    "84b8dafe8a3d"
+   ]
+  },
+  {
+   "termo": "Bienal do Livro Rio",
+   "fontes": 4,
+   "mencoes": 5,
+   "por_dia": [
+    1,
+    0,
+    1,
+    3,
+    0,
+    0,
+    0
+   ],
+   "novo_hoje": false,
+   "itens": [
+    "812b09c5a9ac",
+    "8b80c7387cba",
+    "84f7ecba1d3c",
+    "307d11071cc2",
+    "703ee019d7cb"
+   ]
+  },
+  {
+   "termo": "Conceição Evaristo",
    "fontes": 4,
    "mencoes": 4,
    "por_dia": [
     0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    2
+   ],
+   "novo_hoje": false,
+   "itens": [
+    "ca3cef02449f",
+    "2eff36f9495c",
+    "831f53cbe755",
+    "b18374ddacd1"
+   ]
+  },
+  {
+   "termo": "Prêmio Jabuti",
+   "fontes": 4,
+   "mencoes": 4,
+   "por_dia": [
     1,
     1,
     1,
     0,
     0,
-    1
+    1,
+    0
    ],
    "novo_hoje": false,
    "itens": [
@@ -165,11 +206,11 @@
    "por_dia": [
     0,
     0,
-    0,
     1,
     2,
     0,
-    1
+    1,
+    0
    ],
    "novo_hoje": false,
    "itens": [
@@ -180,44 +221,23 @@
    ]
   },
   {
-   "termo": "Rick Riordan",
+   "termo": "Prêmio Nobel de Literatura",
    "fontes": 3,
-   "mencoes": 4,
+   "mencoes": 3,
    "por_dia": [
+    0,
+    0,
+    0,
+    0,
     1,
-    0,
-    0,
     2,
-    1,
-    0,
     0
    ],
    "novo_hoje": false,
    "itens": [
-    "84f7ecba1d3c",
-    "307d11071cc2",
-    "5abd77e05735",
-    "a4d209bbbcb7"
-   ]
-  },
-  {
-   "termo": "Nobel de Literatura",
-   "fontes": 3,
-   "mencoes": 3,
-   "por_dia": [
-    1,
-    0,
-    1,
-    0,
-    0,
-    0,
-    1
-   ],
-   "novo_hoje": false,
-   "itens": [
-    "d5c45a34225e",
-    "5aa6ec07d942",
-    "c6d4f7bd0ba9"
+    "61ab99f6561b",
+    "75492c3df252",
+    "a976ffadf805"
    ]
   },
   {
@@ -227,11 +247,11 @@
    "por_dia": [
     0,
     0,
-    0,
     1,
     0,
     1,
-    1
+    1,
+    0
    ],
    "novo_hoje": false,
    "itens": [
@@ -248,9 +268,9 @@
     0,
     0,
     0,
-    0,
     2,
     1,
+    0,
     0
    ],
    "novo_hoje": false,
@@ -261,54 +281,14 @@
    ]
   },
   {
-   "termo": "Dia da Consciência Negra",
-   "fontes": 3,
-   "mencoes": 3,
-   "por_dia": [
-    1,
-    0,
-    0,
-    0,
-    1,
-    1,
-    0
-   ],
-   "novo_hoje": false,
-   "itens": [
-    "a850bbbba720",
-    "386aabe5c288",
-    "c4a318b342f9"
-   ]
-  },
-  {
-   "termo": "Mike Flanagan",
-   "fontes": 3,
-   "mencoes": 3,
-   "por_dia": [
-    1,
-    0,
-    0,
-    0,
-    2,
-    0,
-    0
-   ],
-   "novo_hoje": false,
-   "itens": [
-    "031f0efd219f",
-    "6ab774c9e29b",
-    "8c71bdf3d88b"
-   ]
-  },
-  {
    "termo": "Eoin Colfer",
    "fontes": 3,
    "mencoes": 3,
    "por_dia": [
     0,
     0,
-    0,
     3,
+    0,
     0,
     0,
     0
@@ -318,26 +298,6 @@
     "771d5853970f",
     "b13c11afcdcc",
     "f8320933c0ae"
-   ]
-  },
-  {
-   "termo": "National Book Award",
-   "fontes": 3,
-   "mencoes": 3,
-   "por_dia": [
-    2,
-    0,
-    1,
-    0,
-    0,
-    0,
-    0
-   ],
-   "novo_hoje": false,
-   "itens": [
-    "18c7bc3d0989",
-    "da307f9c0c30",
-    "689eec59b87b"
    ]
   }
  ]

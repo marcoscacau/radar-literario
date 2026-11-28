@@ -1,14 +1,12 @@
 {
- "gerado_em": "2026-11-27T15:42:54-03:00",
+ "gerado_em": "2026-11-28T14:23:42-03:00",
  "autores": [
   {
    "nome": "Rebecca Yarros",
    "noticias": [
     "e0fd406574a7",
     "2aa4683af02b",
-    "3f4e3040b4cf",
-    "e00245545a06",
-    "6c2c6ce14171"
+    "3f4e3040b4cf"
    ],
    "livros": [
     {
@@ -129,9 +127,7 @@
       "11d78da08d77",
       "e0fd406574a7",
       "2aa4683af02b",
-      "3f4e3040b4cf",
-      "e00245545a06",
-      "6c2c6ce14171"
+      "3f4e3040b4cf"
      ]
     },
     {
@@ -184,9 +180,7 @@
   },
   {
    "nome": "Raphael Montes",
-   "noticias": [
-    "3fb59abf6a54"
-   ],
+   "noticias": [],
    "livros": [
     {
      "titulo": "Suicidas",
@@ -197,9 +191,7 @@
      "titulo": "Dias Perfeitos",
      "ano": 2014,
      "ambiguo": true,
-     "noticias": [
-      "3fb59abf6a54"
-     ]
+     "noticias": []
     },
     {
      "titulo": "O Vilarejo",
@@ -259,12 +251,7 @@
     "b31931315f79",
     "1125e8b8c5a3",
     "d911ba39ea15",
-    "66619b42e069",
-    "69fe15c507a3",
-    "9b70886318fa",
-    "ecdd8ca27606",
-    "8c71bdf3d88b",
-    "8f912e48bd9a"
+    "66619b42e069"
    ],
    "livros": [
     {
@@ -273,10 +260,11 @@
      "ano": 1974,
      "unico": true,
      "noticias": [
+      "231d981bc845",
+      "6116741109d2",
       "52138868ad51",
       "031f0efd219f",
-      "6ab774c9e29b",
-      "8c71bdf3d88b"
+      "6ab774c9e29b"
      ]
     },
     {
@@ -293,8 +281,7 @@
      "pt": "O Iluminado",
      "ano": 1977,
      "noticias": [
-      "3f90c3cf87ba",
-      "9b70886318fa"
+      "3f90c3cf87ba"
      ]
     },
     {
@@ -473,7 +460,9 @@
      "titulo": "Needful Things",
      "pt": "Trocas Macabras",
      "ano": 1991,
-     "noticias": []
+     "noticias": [
+      "0f22a16ed899"
+     ]
     },
     {
      "titulo": "Gerald's Game",
@@ -954,6 +943,7 @@
      "ano": 1955,
      "serie": "As Crônicas de Nárnia",
      "noticias": [
+      "2f55c75584e7",
       "667bf7ba618f",
       "3a90a4b25e8f"
      ]
