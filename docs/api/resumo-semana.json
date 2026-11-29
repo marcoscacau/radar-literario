@@ -1,25 +1,25 @@
 {
- "gerado_em": "2026-11-28T14:23:42-03:00",
+ "gerado_em": "2026-11-29T14:27:28-03:00",
  "dias": [
+  "2026-11-29",
   "2026-11-28",
   "2026-11-27",
   "2026-11-26",
   "2026-11-25",
   "2026-11-24",
-  "2026-11-23",
-  "2026-11-22"
+  "2026-11-23"
  ],
- "total": 586,
+ "total": 605,
  "por_grupo": {
-  "internacional": 237,
-  "cadernos": 89,
-  "brasil-portugal": 260
+  "brasil-portugal": 278,
+  "internacional": 234,
+  "cadernos": 93
  },
  "temas": [
   {
    "id": "cadernos",
    "nome": "cadernos e produtividade",
-   "noticias": 52
+   "noticias": 56
   },
   {
    "id": "fantasia",
@@ -29,22 +29,22 @@
   {
    "id": "fe",
    "nome": "fé e teologia",
-   "noticias": 13
+   "noticias": 14
   },
   {
    "id": "fisica",
    "nome": "física e ciência",
-   "noticias": 4
-  },
-  {
-   "id": "suspense",
-   "nome": "suspense e mistério",
-   "noticias": 4
+   "noticias": 5
   },
   {
    "id": "mente",
    "nome": "mente e emoções",
    "noticias": 3
+  },
+  {
+   "id": "suspense",
+   "nome": "suspense e mistério",
+   "noticias": 2
   },
   {
    "id": "filosofia",
@@ -55,19 +55,19 @@
  "autores": [
   {
    "nome": "J. R. R. Tolkien",
-   "noticias": 46
+   "noticias": 49
   },
   {
    "nome": "Stephen King",
-   "noticias": 25
+   "noticias": 24
   },
   {
    "nome": "Rebecca Yarros",
-   "noticias": 12
+   "noticias": 14
   },
   {
    "nome": "C. S. Lewis",
-   "noticias": 7
+   "noticias": 10
   },
   {
    "nome": "Dostoiévski",
@@ -84,54 +84,40 @@
   {
    "nome": "Franz Kafka",
    "noticias": 1
-  },
-  {
-   "nome": "Carl Sagan",
-   "noticias": 1
   }
  ],
  "em_alta": [
   "Children Booker Prize",
   "Senhor dos Anéis",
+  "Conceição Evaristo",
   "Anéis de Poder",
-  "São Paulo",
-  "Black Friday"
+  "São Paulo"
  ],
  "subindo": [
   {
-   "termo": "Black Friday",
-   "ultimos_3_dias": 5,
-   "antes": 0
-  },
-  {
-   "termo": "Prêmio Nobel de Literatura",
-   "ultimos_3_dias": 3,
-   "antes": 0
-  },
-  {
    "termo": "Conceição Evaristo",
-   "ultimos_3_dias": 3,
+   "ultimos_3_dias": 6,
    "antes": 1
   },
   {
-   "termo": "Anéis de Poder",
-   "ultimos_3_dias": 3,
-   "antes": 2
+   "termo": "Black Friday",
+   "ultimos_3_dias": 4,
+   "antes": 1
   },
   {
-   "termo": "Folia Literária Internacional",
+   "termo": "Prêmio Nobel de Literatura",
    "ultimos_3_dias": 2,
    "antes": 1
   }
  ],
  "destaques": [
-  "19c182788ef6",
-  "b31931315f79",
+  "8d80c37e74e6",
   "5979f12b426f",
+  "653a69c54d20",
+  "3acbebfe3630",
   "ae4b009e3a24",
-  "5cb5ab5b514c",
   "b2b2151365f9",
   "8ef16ff2988b",
-  "e2d23b78d290"
+  "a76197871ed2"
  ]
 }

@@ -1,13 +1,13 @@
 {
- "gerado_em": "2026-11-28T14:23:42-03:00",
+ "gerado_em": "2026-11-29T14:27:28-03:00",
  "dias": [
-  "2026-11-22",
   "2026-11-23",
   "2026-11-24",
   "2026-11-25",
   "2026-11-26",
   "2026-11-27",
-  "2026-11-28"
+  "2026-11-28",
+  "2026-11-29"
  ],
  "termos": [
   {
@@ -16,12 +16,12 @@
    "mencoes": 13,
    "por_dia": [
     0,
-    0,
     4,
     5,
     2,
     0,
-    2
+    2,
+    0
    ],
    "novo_hoje": false,
    "itens": [
@@ -41,19 +41,21 @@
   },
   {
    "termo": "Senhor dos Anéis",
-   "fontes": 9,
-   "mencoes": 14,
+   "fontes": 10,
+   "mencoes": 16,
    "por_dia": [
-    0,
     2,
     3,
     2,
     4,
     1,
+    2,
     2
    ],
    "novo_hoje": false,
    "itens": [
+    "869ed31961c3",
+    "939cef662615",
     "df03aceff2dd",
     "a2bbcbc357bb",
     "96ae15e96dae",
@@ -63,9 +65,31 @@
     "3115423739b2",
     "b182e798ec48",
     "5116350ed8a3",
-    "0c3bda4bea23",
-    "3748fe0926b3",
-    "f98945088664"
+    "0c3bda4bea23"
+   ]
+  },
+  {
+   "termo": "Conceição Evaristo",
+   "fontes": 7,
+   "mencoes": 7,
+   "por_dia": [
+    0,
+    1,
+    0,
+    0,
+    1,
+    2,
+    3
+   ],
+   "novo_hoje": false,
+   "itens": [
+    "99c6752445a7",
+    "c8264008a409",
+    "4600abfe8e72",
+    "ca3cef02449f",
+    "2eff36f9495c",
+    "831f53cbe755",
+    "b18374ddacd1"
    ]
   },
   {
@@ -75,11 +99,11 @@
    "por_dia": [
     0,
     0,
-    0,
     2,
     2,
     0,
-    1
+    1,
+    0
    ],
    "novo_hoje": false,
    "itens": [
@@ -96,11 +120,11 @@
    "mencoes": 6,
    "por_dia": [
     0,
+    1,
+    2,
+    2,
+    1,
     0,
-    1,
-    2,
-    2,
-    1,
     0
    ],
    "novo_hoje": false,
@@ -121,10 +145,10 @@
     0,
     0,
     0,
-    0,
     1,
     1,
-    3
+    3,
+    0
    ],
    "novo_hoje": false,
    "itens": [
@@ -136,67 +160,24 @@
    ]
   },
   {
-   "termo": "Bienal do Livro Rio",
-   "fontes": 4,
-   "mencoes": 5,
-   "por_dia": [
-    1,
-    0,
-    1,
-    3,
-    0,
-    0,
-    0
-   ],
-   "novo_hoje": false,
-   "itens": [
-    "812b09c5a9ac",
-    "8b80c7387cba",
-    "84f7ecba1d3c",
-    "307d11071cc2",
-    "703ee019d7cb"
-   ]
-  },
-  {
-   "termo": "Conceição Evaristo",
-   "fontes": 4,
-   "mencoes": 4,
-   "por_dia": [
-    0,
-    0,
-    1,
-    0,
-    0,
-    1,
-    2
-   ],
-   "novo_hoje": false,
-   "itens": [
-    "ca3cef02449f",
-    "2eff36f9495c",
-    "831f53cbe755",
-    "b18374ddacd1"
-   ]
-  },
-  {
    "termo": "Prêmio Jabuti",
    "fontes": 4,
    "mencoes": 4,
    "por_dia": [
     1,
     1,
-    1,
     0,
     0,
     1,
-    0
+    0,
+    1
    ],
    "novo_hoje": false,
    "itens": [
+    "1bb707de8272",
     "e21659011545",
     "8c183b32e2bd",
-    "82d32e1271f4",
-    "0d04ee7613f8"
+    "82d32e1271f4"
    ]
   },
   {
@@ -205,11 +186,11 @@
    "mencoes": 4,
    "por_dia": [
     0,
-    0,
     1,
     2,
     0,
     1,
+    0,
     0
    ],
    "novo_hoje": false,
@@ -221,6 +202,27 @@
    ]
   },
   {
+   "termo": "Bienal do Livro Rio",
+   "fontes": 3,
+   "mencoes": 4,
+   "por_dia": [
+    0,
+    1,
+    3,
+    0,
+    0,
+    0,
+    0
+   ],
+   "novo_hoje": false,
+   "itens": [
+    "812b09c5a9ac",
+    "8b80c7387cba",
+    "84f7ecba1d3c",
+    "307d11071cc2"
+   ]
+  },
+  {
    "termo": "Prêmio Nobel de Literatura",
    "fontes": 3,
    "mencoes": 3,
@@ -228,9 +230,9 @@
     0,
     0,
     0,
-    0,
     1,
     2,
+    0,
     0
    ],
    "novo_hoje": false,
@@ -246,11 +248,11 @@
    "mencoes": 3,
    "por_dia": [
     0,
-    0,
     1,
     0,
     1,
     1,
+    0,
     0
    ],
    "novo_hoje": false,
@@ -267,9 +269,9 @@
    "por_dia": [
     0,
     0,
-    0,
     2,
     1,
+    0,
     0,
     0
    ],
@@ -286,8 +288,8 @@
    "mencoes": 3,
    "por_dia": [
     0,
-    0,
     3,
+    0,
     0,
     0,
     0,
