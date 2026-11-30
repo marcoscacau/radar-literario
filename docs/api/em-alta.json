@@ -1,13 +1,13 @@
 {
- "gerado_em": "2026-11-29T14:27:28-03:00",
+ "gerado_em": "2026-11-30T19:01:43-03:00",
  "dias": [
-  "2026-11-23",
   "2026-11-24",
   "2026-11-25",
   "2026-11-26",
   "2026-11-27",
   "2026-11-28",
-  "2026-11-29"
+  "2026-11-29",
+  "2026-11-30"
  ],
  "termos": [
   {
@@ -15,12 +15,12 @@
    "fontes": 12,
    "mencoes": 13,
    "por_dia": [
-    0,
     4,
     5,
     2,
     0,
     2,
+    0,
     0
    ],
    "novo_hoje": false,
@@ -44,16 +44,18 @@
    "fontes": 10,
    "mencoes": 16,
    "por_dia": [
-    2,
     3,
     2,
     4,
     1,
     2,
+    2,
     2
    ],
    "novo_hoje": false,
    "itens": [
+    "d9e6dbeb63fe",
+    "0aa7d88aeda3",
     "869ed31961c3",
     "939cef662615",
     "df03aceff2dd",
@@ -63,9 +65,7 @@
     "88cc2149bfdd",
     "c5e60ccf9807",
     "3115423739b2",
-    "b182e798ec48",
-    "5116350ed8a3",
-    "0c3bda4bea23"
+    "b182e798ec48"
    ]
   },
   {
@@ -73,13 +73,13 @@
    "fontes": 7,
    "mencoes": 7,
    "por_dia": [
-    0,
     1,
     0,
     0,
     1,
     2,
-    3
+    3,
+    0
    ],
    "novo_hoje": false,
    "itens": [
@@ -98,11 +98,11 @@
    "mencoes": 5,
    "por_dia": [
     0,
-    0,
     2,
     2,
     0,
     1,
+    0,
     0
    ],
    "novo_hoje": false,
@@ -117,18 +117,19 @@
   {
    "termo": "São Paulo",
    "fontes": 4,
-   "mencoes": 6,
+   "mencoes": 7,
    "por_dia": [
-    0,
     1,
     2,
     2,
     1,
     0,
-    0
+    0,
+    1
    ],
    "novo_hoje": false,
    "itens": [
+    "6439dcc72b25",
     "a1b4237175ac",
     "a45ab57e1c78",
     "3388d115210e",
@@ -144,10 +145,10 @@
    "por_dia": [
     0,
     0,
-    0,
     1,
     1,
     3,
+    0,
     0
    ],
    "novo_hoje": false,
@@ -160,24 +161,24 @@
    ]
   },
   {
-   "termo": "Prêmio Jabuti",
+   "termo": "Biblioteca Pública do Amazonas",
    "fontes": 4,
    "mencoes": 4,
    "por_dia": [
-    1,
-    1,
+    0,
+    0,
     0,
     0,
     1,
-    0,
-    1
+    1,
+    2
    ],
    "novo_hoje": false,
    "itens": [
-    "1bb707de8272",
-    "e21659011545",
-    "8c183b32e2bd",
-    "82d32e1271f4"
+    "8fb8c4c1ff8c",
+    "dbb6acaf6bc5",
+    "edde1160e10f",
+    "c4cfe1979e7e"
    ]
   },
   {
@@ -185,11 +186,11 @@
    "fontes": 4,
    "mencoes": 4,
    "por_dia": [
-    0,
     1,
     2,
     0,
     1,
+    0,
     0,
     0
    ],
@@ -206,9 +207,9 @@
    "fontes": 3,
    "mencoes": 4,
    "por_dia": [
-    0,
     1,
     3,
+    0,
     0,
     0,
     0,
@@ -223,15 +224,75 @@
    ]
   },
   {
-   "termo": "Prêmio Nobel de Literatura",
+   "termo": "Morre Ciro Fernandes",
    "fontes": 3,
    "mencoes": 3,
    "por_dia": [
     0,
     0,
     0,
+    0,
+    1,
+    1,
+    1
+   ],
+   "novo_hoje": false,
+   "itens": [
+    "ab34d62734fb",
+    "156fe2b4f825",
+    "78f5f753f6b6"
+   ]
+  },
+  {
+   "termo": "York Times",
+   "fontes": 3,
+   "mencoes": 3,
+   "por_dia": [
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    1
+   ],
+   "novo_hoje": false,
+   "itens": [
+    "1028d740b1f4",
+    "a60b4956e1c4",
+    "78627b48f0bf"
+   ]
+  },
+  {
+   "termo": "Prêmio Jabuti",
+   "fontes": 3,
+   "mencoes": 3,
+   "por_dia": [
+    1,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0
+   ],
+   "novo_hoje": false,
+   "itens": [
+    "1bb707de8272",
+    "e21659011545",
+    "8c183b32e2bd"
+   ]
+  },
+  {
+   "termo": "Prêmio Nobel de Literatura",
+   "fontes": 3,
+   "mencoes": 3,
+   "por_dia": [
+    0,
+    0,
     1,
     2,
+    0,
     0,
     0
    ],
@@ -247,11 +308,11 @@
    "fontes": 3,
    "mencoes": 3,
    "por_dia": [
-    0,
     1,
     0,
     1,
     1,
+    0,
     0,
     0
    ],
@@ -268,9 +329,9 @@
    "mencoes": 3,
    "por_dia": [
     0,
-    0,
     2,
     1,
+    0,
     0,
     0,
     0
@@ -280,26 +341,6 @@
     "303bf0bf273b",
     "eff3752043bc",
     "bbf60e75d557"
-   ]
-  },
-  {
-   "termo": "Eoin Colfer",
-   "fontes": 3,
-   "mencoes": 3,
-   "por_dia": [
-    0,
-    3,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "novo_hoje": false,
-   "itens": [
-    "771d5853970f",
-    "b13c11afcdcc",
-    "f8320933c0ae"
    ]
   }
  ]

@@ -1,25 +1,25 @@
 {
- "gerado_em": "2026-11-29T14:27:28-03:00",
+ "gerado_em": "2026-11-30T19:01:43-03:00",
  "dias": [
+  "2026-11-30",
   "2026-11-29",
   "2026-11-28",
   "2026-11-27",
   "2026-11-26",
   "2026-11-25",
-  "2026-11-24",
-  "2026-11-23"
+  "2026-11-24"
  ],
- "total": 605,
+ "total": 611,
  "por_grupo": {
-  "brasil-portugal": 278,
-  "internacional": 234,
-  "cadernos": 93
+  "brasil-portugal": 289,
+  "internacional": 226,
+  "cadernos": 96
  },
  "temas": [
   {
    "id": "cadernos",
    "nome": "cadernos e produtividade",
-   "noticias": 56
+   "noticias": 57
   },
   {
    "id": "fantasia",
@@ -29,33 +29,33 @@
   {
    "id": "fe",
    "nome": "fé e teologia",
-   "noticias": 14
+   "noticias": 13
   },
   {
    "id": "fisica",
    "nome": "física e ciência",
-   "noticias": 5
+   "noticias": 4
   },
   {
-   "id": "mente",
-   "nome": "mente e emoções",
+   "id": "filosofia",
+   "nome": "filosofia",
    "noticias": 3
   },
   {
    "id": "suspense",
    "nome": "suspense e mistério",
-   "noticias": 2
+   "noticias": 3
   },
   {
-   "id": "filosofia",
-   "nome": "filosofia",
+   "id": "mente",
+   "nome": "mente e emoções",
    "noticias": 2
   }
  ],
  "autores": [
   {
    "nome": "J. R. R. Tolkien",
-   "noticias": 49
+   "noticias": 50
   },
   {
    "nome": "Stephen King",
@@ -67,7 +67,7 @@
   },
   {
    "nome": "C. S. Lewis",
-   "noticias": 10
+   "noticias": 13
   },
   {
    "nome": "Dostoiévski",
@@ -95,29 +95,34 @@
  ],
  "subindo": [
   {
+   "termo": "Biblioteca Pública do Amazonas",
+   "ultimos_3_dias": 4,
+   "antes": 0
+  },
+  {
    "termo": "Conceição Evaristo",
-   "ultimos_3_dias": 6,
-   "antes": 1
+   "ultimos_3_dias": 5,
+   "antes": 2
+  },
+  {
+   "termo": "Morre Ciro Fernandes",
+   "ultimos_3_dias": 3,
+   "antes": 0
   },
   {
    "termo": "Black Friday",
-   "ultimos_3_dias": 4,
-   "antes": 1
-  },
-  {
-   "termo": "Prêmio Nobel de Literatura",
-   "ultimos_3_dias": 2,
-   "antes": 1
+   "ultimos_3_dias": 3,
+   "antes": 2
   }
  ],
  "destaques": [
   "8d80c37e74e6",
-  "5979f12b426f",
-  "653a69c54d20",
+  "4678e792d32c",
+  "dd53fa8aff10",
   "3acbebfe3630",
+  "1028d740b1f4",
   "ae4b009e3a24",
   "b2b2151365f9",
-  "8ef16ff2988b",
-  "a76197871ed2"
+  "8ef16ff2988b"
  ]
 }
