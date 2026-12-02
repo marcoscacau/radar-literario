@@ -1,34 +1,34 @@
 {
- "gerado_em": "2026-11-30T19:01:43-03:00",
+ "gerado_em": "2026-12-02T03:35:57-03:00",
  "dias": [
+  "2026-12-02",
   "2026-11-30",
   "2026-11-29",
   "2026-11-28",
   "2026-11-27",
   "2026-11-26",
-  "2026-11-25",
-  "2026-11-24"
+  "2026-11-25"
  ],
- "total": 611,
+ "total": 615,
  "por_grupo": {
-  "brasil-portugal": 289,
-  "internacional": 226,
-  "cadernos": 96
+  "brasil-portugal": 298,
+  "internacional": 228,
+  "cadernos": 89
  },
  "temas": [
   {
    "id": "cadernos",
    "nome": "cadernos e produtividade",
-   "noticias": 57
-  },
-  {
-   "id": "fantasia",
-   "nome": "fantasia e ficção científica",
-   "noticias": 15
+   "noticias": 59
   },
   {
    "id": "fe",
    "nome": "fé e teologia",
+   "noticias": 15
+  },
+  {
+   "id": "fantasia",
+   "nome": "fantasia e ficção científica",
    "noticias": 13
   },
   {
@@ -55,23 +55,27 @@
  "autores": [
   {
    "nome": "J. R. R. Tolkien",
-   "noticias": 50
+   "noticias": 48
   },
   {
    "nome": "Stephen King",
-   "noticias": 24
+   "noticias": 23
   },
   {
    "nome": "Rebecca Yarros",
-   "noticias": 14
+   "noticias": 15
   },
   {
    "nome": "C. S. Lewis",
-   "noticias": 13
+   "noticias": 14
   },
   {
    "nome": "Dostoiévski",
-   "noticias": 4
+   "noticias": 6
+  },
+  {
+   "nome": "Carl Sagan",
+   "noticias": 1
   },
   {
    "nome": "Dan Brown",
@@ -87,8 +91,8 @@
   }
  ],
  "em_alta": [
-  "Children Booker Prize",
   "Senhor dos Anéis",
+  "Children Booker Prize",
   "Conceição Evaristo",
   "Anéis de Poder",
   "São Paulo"
@@ -97,32 +101,37 @@
   {
    "termo": "Biblioteca Pública do Amazonas",
    "ultimos_3_dias": 4,
+   "antes": 1
+  },
+  {
+   "termo": "Luke Kennard",
+   "ultimos_3_dias": 3,
+   "antes": 0
+  },
+  {
+   "termo": "Black Bag",
+   "ultimos_3_dias": 3,
    "antes": 0
   },
   {
    "termo": "Conceição Evaristo",
-   "ultimos_3_dias": 5,
-   "antes": 2
+   "ultimos_3_dias": 4,
+   "antes": 3
   },
   {
-   "termo": "Morre Ciro Fernandes",
-   "ultimos_3_dias": 3,
-   "antes": 0
-  },
-  {
-   "termo": "Black Friday",
-   "ultimos_3_dias": 3,
-   "antes": 2
+   "termo": "Prêmio Jabuti",
+   "ultimos_3_dias": 2,
+   "antes": 1
   }
  ],
  "destaques": [
   "8d80c37e74e6",
-  "4678e792d32c",
-  "dd53fa8aff10",
-  "3acbebfe3630",
+  "f9c1e4025460",
+  "da732182dffd",
+  "b4f0a64e7ccf",
+  "78b9ed2a1bcb",
   "1028d740b1f4",
   "ae4b009e3a24",
-  "b2b2151365f9",
-  "8ef16ff2988b"
+  "b2b2151365f9"
  ]
 }

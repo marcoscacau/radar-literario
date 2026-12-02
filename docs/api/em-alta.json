@@ -1,25 +1,54 @@
 {
- "gerado_em": "2026-11-30T19:01:43-03:00",
+ "gerado_em": "2026-12-02T03:35:57-03:00",
  "dias": [
-  "2026-11-24",
   "2026-11-25",
   "2026-11-26",
   "2026-11-27",
   "2026-11-28",
   "2026-11-29",
-  "2026-11-30"
+  "2026-11-30",
+  "2026-12-02"
  ],
  "termos": [
   {
-   "termo": "Children Booker Prize",
-   "fontes": 12,
-   "mencoes": 13,
+   "termo": "Senhor dos Anéis",
+   "fontes": 11,
+   "mencoes": 16,
    "por_dia": [
+    2,
     4,
+    1,
+    2,
+    2,
+    2,
+    3
+   ],
+   "novo_hoje": false,
+   "itens": [
+    "ad461e53bbb6",
+    "2233f2d0eae2",
+    "1d4030344652",
+    "d9e6dbeb63fe",
+    "0aa7d88aeda3",
+    "869ed31961c3",
+    "939cef662615",
+    "df03aceff2dd",
+    "a2bbcbc357bb",
+    "96ae15e96dae",
+    "847905d894ec",
+    "88cc2149bfdd"
+   ]
+  },
+  {
+   "termo": "Children Booker Prize",
+   "fontes": 8,
+   "mencoes": 9,
+   "por_dia": [
     5,
     2,
     0,
     2,
+    0,
     0,
     0
    ],
@@ -33,39 +62,7 @@
     "bbf60e75d557",
     "ec87c7d62740",
     "ce18d0ec94a3",
-    "c2812074a2df",
-    "771d5853970f",
-    "b13c11afcdcc",
-    "b0aa1e94cc40"
-   ]
-  },
-  {
-   "termo": "Senhor dos Anéis",
-   "fontes": 10,
-   "mencoes": 16,
-   "por_dia": [
-    3,
-    2,
-    4,
-    1,
-    2,
-    2,
-    2
-   ],
-   "novo_hoje": false,
-   "itens": [
-    "d9e6dbeb63fe",
-    "0aa7d88aeda3",
-    "869ed31961c3",
-    "939cef662615",
-    "df03aceff2dd",
-    "a2bbcbc357bb",
-    "96ae15e96dae",
-    "847905d894ec",
-    "88cc2149bfdd",
-    "c5e60ccf9807",
-    "3115423739b2",
-    "b182e798ec48"
+    "c2812074a2df"
    ]
   },
   {
@@ -73,40 +70,41 @@
    "fontes": 7,
    "mencoes": 7,
    "por_dia": [
-    1,
     0,
     0,
     1,
     2,
     3,
-    0
+    0,
+    1
    ],
    "novo_hoje": false,
    "itens": [
+    "36d001a36000",
     "99c6752445a7",
     "c8264008a409",
     "4600abfe8e72",
     "ca3cef02449f",
     "2eff36f9495c",
-    "831f53cbe755",
-    "b18374ddacd1"
+    "831f53cbe755"
    ]
   },
   {
    "termo": "Anéis de Poder",
-   "fontes": 5,
-   "mencoes": 5,
+   "fontes": 6,
+   "mencoes": 6,
    "por_dia": [
-    0,
     2,
     2,
     0,
     1,
     0,
-    0
+    0,
+    1
    ],
    "novo_hoje": false,
    "itens": [
+    "2233f2d0eae2",
     "a2e6389bce6b",
     "c5e60ccf9807",
     "3115423739b2",
@@ -116,26 +114,48 @@
   },
   {
    "termo": "São Paulo",
-   "fontes": 4,
+   "fontes": 5,
    "mencoes": 7,
    "por_dia": [
-    1,
     2,
     2,
     1,
     0,
     0,
+    1,
     1
    ],
    "novo_hoje": false,
    "itens": [
+    "d582a6942a12",
     "6439dcc72b25",
     "a1b4237175ac",
     "a45ab57e1c78",
     "3388d115210e",
     "273d5d48e296",
-    "48d9750071de",
-    "cef0ffc45be4"
+    "48d9750071de"
+   ]
+  },
+  {
+   "termo": "Biblioteca Pública do Amazonas",
+   "fontes": 5,
+   "mencoes": 5,
+   "por_dia": [
+    0,
+    0,
+    0,
+    1,
+    1,
+    2,
+    1
+   ],
+   "novo_hoje": false,
+   "itens": [
+    "46f4f4860921",
+    "8fb8c4c1ff8c",
+    "dbb6acaf6bc5",
+    "edde1160e10f",
+    "c4cfe1979e7e"
    ]
   },
   {
@@ -144,10 +164,10 @@
    "mencoes": 5,
    "por_dia": [
     0,
-    0,
     1,
     1,
     3,
+    0,
     0,
     0
    ],
@@ -161,66 +181,105 @@
    ]
   },
   {
-   "termo": "Biblioteca Pública do Amazonas",
+   "termo": "York Times",
    "fontes": 4,
    "mencoes": 4,
+   "por_dia": [
+    1,
+    0,
+    1,
+    0,
+    0,
+    1,
+    1
+   ],
+   "novo_hoje": false,
+   "itens": [
+    "9053424772c0",
+    "1028d740b1f4",
+    "a60b4956e1c4",
+    "78627b48f0bf"
+   ]
+  },
+  {
+   "termo": "Prime Video",
+   "fontes": 3,
+   "mencoes": 4,
+   "por_dia": [
+    1,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1
+   ],
+   "novo_hoje": false,
+   "itens": [
+    "c89269dafab8",
+    "14c0edda8bd7",
+    "bae0e67e6ec3",
+    "5116350ed8a3"
+   ]
+  },
+  {
+   "termo": "Prêmio Jabuti",
+   "fontes": 3,
+   "mencoes": 3,
+   "por_dia": [
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1
+   ],
+   "novo_hoje": false,
+   "itens": [
+    "41fb1dd4f701",
+    "1bb707de8272",
+    "e21659011545"
+   ]
+  },
+  {
+   "termo": "Luke Kennard",
+   "fontes": 3,
+   "mencoes": 3,
    "por_dia": [
     0,
     0,
     0,
     0,
-    1,
+    0,
     1,
     2
    ],
    "novo_hoje": false,
    "itens": [
-    "8fb8c4c1ff8c",
-    "dbb6acaf6bc5",
-    "edde1160e10f",
-    "c4cfe1979e7e"
+    "c1ca2e7cedd0",
+    "69a12449f27c",
+    "7d24c92b643c"
    ]
   },
   {
-   "termo": "Comissão de Cultura",
-   "fontes": 4,
-   "mencoes": 4,
-   "por_dia": [
-    1,
-    2,
-    0,
-    1,
-    0,
-    0,
-    0
-   ],
-   "novo_hoje": false,
-   "itens": [
-    "f053add2e5c7",
-    "de6bddc21197",
-    "9d7227e2afa8",
-    "45d98d71a4ee"
-   ]
-  },
-  {
-   "termo": "Bienal do Livro Rio",
+   "termo": "Black Bag",
    "fontes": 3,
-   "mencoes": 4,
+   "mencoes": 3,
    "por_dia": [
+    0,
+    0,
+    0,
+    0,
+    0,
     1,
-    3,
-    0,
-    0,
-    0,
-    0,
-    0
+    2
    ],
    "novo_hoje": false,
    "itens": [
-    "812b09c5a9ac",
-    "8b80c7387cba",
-    "84f7ecba1d3c",
-    "307d11071cc2"
+    "c1ca2e7cedd0",
+    "69a12449f27c",
+    "7d24c92b643c"
    ]
   },
   {
@@ -231,10 +290,10 @@
     0,
     0,
     0,
-    0,
     1,
     1,
-    1
+    1,
+    0
    ],
    "novo_hoje": false,
    "itens": [
@@ -244,54 +303,14 @@
    ]
   },
   {
-   "termo": "York Times",
-   "fontes": 3,
-   "mencoes": 3,
-   "por_dia": [
-    0,
-    1,
-    0,
-    1,
-    0,
-    0,
-    1
-   ],
-   "novo_hoje": false,
-   "itens": [
-    "1028d740b1f4",
-    "a60b4956e1c4",
-    "78627b48f0bf"
-   ]
-  },
-  {
-   "termo": "Prêmio Jabuti",
-   "fontes": 3,
-   "mencoes": 3,
-   "por_dia": [
-    1,
-    0,
-    0,
-    1,
-    0,
-    1,
-    0
-   ],
-   "novo_hoje": false,
-   "itens": [
-    "1bb707de8272",
-    "e21659011545",
-    "8c183b32e2bd"
-   ]
-  },
-  {
    "termo": "Prêmio Nobel de Literatura",
    "fontes": 3,
    "mencoes": 3,
    "por_dia": [
     0,
-    0,
     1,
     2,
+    0,
     0,
     0,
     0
@@ -304,32 +323,12 @@
    ]
   },
   {
-   "termo": "Folia Literária Internacional",
+   "termo": "Comissão de Cultura",
    "fontes": 3,
    "mencoes": 3,
    "por_dia": [
-    1,
-    0,
-    1,
-    1,
-    0,
-    0,
-    0
-   ],
-   "novo_hoje": false,
-   "itens": [
-    "88c8d2280ed0",
-    "a1b85643b349",
-    "f73753af9a4e"
-   ]
-  },
-  {
-   "termo": "Shaun Tan",
-   "fontes": 3,
-   "mencoes": 3,
-   "por_dia": [
-    0,
     2,
+    0,
     1,
     0,
     0,
@@ -338,9 +337,9 @@
    ],
    "novo_hoje": false,
    "itens": [
-    "303bf0bf273b",
-    "eff3752043bc",
-    "bbf60e75d557"
+    "f053add2e5c7",
+    "de6bddc21197",
+    "9d7227e2afa8"
    ]
   }
  ]

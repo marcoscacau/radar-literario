@@ -1,7 +1,32 @@
 {
- "gerado_em": "2026-11-30T19:01:43-03:00",
- "total": 62,
+ "gerado_em": "2026-12-02T03:35:57-03:00",
+ "total": 63,
  "eventos": [
+  {
+   "id": "cddd6dc0e73c",
+   "titulo": "Peixe-boi Astro está de volta ao rio Vaza-Barris, em Aracaju",
+   "link": "https://infonet.com.br/noticias/cidade/peixe-boi-astro-esta-de-volta-ao-rio-vaza-barris-em-aracaju/",
+   "resumo": "Fundação Mamíferos Aquáticos divulgou a localização do animal nesta terça-feira, 1º, e orienta condutores de embarcações sobre os cuidados durante a navegação",
+   "fonte": "Infonet",
+   "fonte_id": "infonet",
+   "grupo": "brasil-portugal",
+   "idioma": "pt",
+   "publicado_em": "2026-12-01T18:53-03:00",
+   "tags": [
+    "sergipe"
+   ],
+   "para_voce": {
+    "pontos": 0,
+    "autores": [],
+    "temas": []
+   },
+   "quando": {
+    "inicio": "2026-12-01",
+    "fim": "2026-12-01",
+    "origem": "texto"
+   },
+   "dia": "2026-12-02"
+  },
   {
    "id": "a3dccc5d09fb",
    "titulo": "No Reload 2026, Bruno Oliveira debate o verdadeiro propósito de empreender",
