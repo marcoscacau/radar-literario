@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-02T03:35:57-03:00",
+ "gerado_em": "2026-12-03T08:00:20-03:00",
  "autores": [
   {
    "nome": "Rebecca Yarros",
@@ -127,8 +127,7 @@
       "cea17aaf8258",
       "84976cea6588",
       "22e77ac4ea77",
-      "e9e60d4e44fc",
-      "b44b4fdcf221"
+      "e9e60d4e44fc"
      ]
     },
     {
@@ -234,6 +233,9 @@
   {
    "nome": "Stephen King",
    "noticias": [
+    "372da8b3600f",
+    "115f43ed1d19",
+    "c409f0ebd094",
     "b4f0a64e7ccf",
     "d50ca0511b0c",
     "269e5e88542f",
@@ -242,10 +244,7 @@
     "7f18248388d3",
     "ca17e8bef59c",
     "7ea2cb4ccd5c",
-    "d622b1a4d542",
-    "031f0efd219f",
-    "a4e1da26133b",
-    "f0f7508771c5"
+    "d622b1a4d542"
    ],
    "livros": [
     {
@@ -259,9 +258,7 @@
       "87de11152c07",
       "231d981bc845",
       "6116741109d2",
-      "52138868ad51",
-      "031f0efd219f",
-      "6ab774c9e29b"
+      "52138868ad51"
      ]
     },
     {
@@ -269,9 +266,7 @@
      "pt": "'Salem",
      "ano": 1975,
      "unico": true,
-     "noticias": [
-      "a4e1da26133b"
-     ]
+     "noticias": []
     },
     {
      "titulo": "The Shining",

@@ -1,49 +1,49 @@
 {
- "gerado_em": "2026-12-02T03:35:57-03:00",
+ "gerado_em": "2026-12-03T08:00:20-03:00",
  "dias": [
+  "2026-12-03",
   "2026-12-02",
   "2026-11-30",
   "2026-11-29",
   "2026-11-28",
   "2026-11-27",
-  "2026-11-26",
-  "2026-11-25"
+  "2026-11-26"
  ],
- "total": 615,
+ "total": 634,
  "por_grupo": {
-  "brasil-portugal": 298,
-  "internacional": 228,
-  "cadernos": 89
+  "brasil-portugal": 304,
+  "cadernos": 90,
+  "internacional": 240
  },
  "temas": [
   {
    "id": "cadernos",
    "nome": "cadernos e produtividade",
-   "noticias": 59
+   "noticias": 68
   },
   {
    "id": "fe",
    "nome": "fé e teologia",
-   "noticias": 15
+   "noticias": 14
   },
   {
    "id": "fantasia",
    "nome": "fantasia e ficção científica",
-   "noticias": 13
+   "noticias": 9
   },
   {
    "id": "fisica",
    "nome": "física e ciência",
+   "noticias": 5
+  },
+  {
+   "id": "suspense",
+   "nome": "suspense e mistério",
    "noticias": 4
   },
   {
    "id": "filosofia",
    "nome": "filosofia",
-   "noticias": 3
-  },
-  {
-   "id": "suspense",
-   "nome": "suspense e mistério",
    "noticias": 3
   },
   {
@@ -55,15 +55,15 @@
  "autores": [
   {
    "nome": "J. R. R. Tolkien",
-   "noticias": 48
+   "noticias": 47
   },
   {
    "nome": "Stephen King",
-   "noticias": 23
+   "noticias": 22
   },
   {
    "nome": "Rebecca Yarros",
-   "noticias": 15
+   "noticias": 14
   },
   {
    "nome": "C. S. Lewis",
@@ -74,11 +74,11 @@
    "noticias": 6
   },
   {
-   "nome": "Carl Sagan",
-   "noticias": 1
+   "nome": "Dan Brown",
+   "noticias": 2
   },
   {
-   "nome": "Dan Brown",
+   "nome": "Stephen Hawking",
    "noticias": 1
   },
   {
@@ -86,26 +86,21 @@
    "noticias": 1
   },
   {
-   "nome": "Franz Kafka",
+   "nome": "Carl Sagan",
    "noticias": 1
   }
  ],
  "em_alta": [
   "Senhor dos Anéis",
-  "Children Booker Prize",
   "Conceição Evaristo",
-  "Anéis de Poder",
+  "Children Booker Prize",
+  "Biblioteca Pública do Amazonas",
   "São Paulo"
  ],
  "subindo": [
   {
-   "termo": "Biblioteca Pública do Amazonas",
-   "ultimos_3_dias": 4,
-   "antes": 1
-  },
-  {
    "termo": "Luke Kennard",
-   "ultimos_3_dias": 3,
+   "ultimos_3_dias": 4,
    "antes": 0
   },
   {
@@ -114,24 +109,29 @@
    "antes": 0
   },
   {
-   "termo": "Conceição Evaristo",
-   "ultimos_3_dias": 4,
-   "antes": 3
+   "termo": "York Times",
+   "ultimos_3_dias": 3,
+   "antes": 1
   },
   {
-   "termo": "Prêmio Jabuti",
+   "termo": "Biblioteca Pública do Amazonas",
+   "ultimos_3_dias": 3,
+   "antes": 2
+  },
+  {
+   "termo": "Prime Video",
    "ultimos_3_dias": 2,
    "antes": 1
   }
  ],
  "destaques": [
   "8d80c37e74e6",
+  "d45fe6df0298",
+  "115f43ed1d19",
+  "c19668a1d7fe",
   "f9c1e4025460",
   "da732182dffd",
-  "b4f0a64e7ccf",
   "78b9ed2a1bcb",
-  "1028d740b1f4",
-  "ae4b009e3a24",
-  "b2b2151365f9"
+  "1028d740b1f4"
  ]
 }
