@@ -1,9 +1,11 @@
 {
- "gerado_em": "2026-12-03T08:00:20-03:00",
+ "gerado_em": "2026-12-04T14:45:00-03:00",
  "autores": [
   {
    "nome": "Rebecca Yarros",
    "noticias": [
+    "d5693d1271b3",
+    "91a639655683",
     "da732182dffd",
     "dd53fa8aff10",
     "37f26cd5a425"
@@ -117,17 +119,13 @@
      "ano": 2023,
      "serie": "O Empyriano #1",
      "noticias": [
+      "8fa6ee3b7610",
       "da732182dffd",
       "24edacbafbd3",
       "f4b77d4e1020",
       "653a69c54d20",
       "6afe374b29e1",
-      "22a47e1e6592",
-      "74961b49bcdc",
-      "cea17aaf8258",
-      "84976cea6588",
-      "22e77ac4ea77",
-      "e9e60d4e44fc"
+      "22a47e1e6592"
      ]
     },
     {
@@ -163,8 +161,9 @@
      "serie": "O Empyriano",
      "pt": "Dia da Ceifa",
      "noticias": [
-      "dd53fa8aff10",
-      "5cb5ab5b514c"
+      "d5693d1271b3",
+      "91a639655683",
+      "dd53fa8aff10"
      ]
     },
     {
@@ -233,6 +232,9 @@
   {
    "nome": "Stephen King",
    "noticias": [
+    "47cc10d3a513",
+    "b077549bc2bc",
+    "c00ba232a891",
     "372da8b3600f",
     "115f43ed1d19",
     "c409f0ebd094",
@@ -242,9 +244,7 @@
     "3acbebfe3630",
     "83f6a55e9e16",
     "7f18248388d3",
-    "ca17e8bef59c",
-    "7ea2cb4ccd5c",
-    "d622b1a4d542"
+    "ca17e8bef59c"
    ],
    "livros": [
     {
@@ -659,7 +659,9 @@
      "titulo": "Doctor Sleep",
      "pt": "Doutor Sono",
      "ano": 2013,
-     "noticias": []
+     "noticias": [
+      "c00ba232a891"
+     ]
     },
     {
      "titulo": "Mr. Mercedes",
@@ -939,9 +941,10 @@
      "ano": 1955,
      "serie": "As Crônicas de Nárnia",
      "noticias": [
+      "cfcae674b89c",
+      "bc32f32de6a7",
       "784cf9fd58e4",
-      "2f55c75584e7",
-      "667bf7ba618f"
+      "2f55c75584e7"
      ]
     },
     {

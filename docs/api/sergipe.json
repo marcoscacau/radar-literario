@@ -1,7 +1,57 @@
 {
- "gerado_em": "2026-12-03T08:00:20-03:00",
- "total": 64,
+ "gerado_em": "2026-12-04T14:45:00-03:00",
+ "total": 66,
  "eventos": [
+  {
+   "id": "dd5bfa498046",
+   "titulo": "Biblioteca Municipal Ivone de Menezes realiza sarau natalino",
+   "link": "https://infonet.com.br/noticias/educacao/biblioteca-municipal-ivone-de-menezes-realiza-sarau-natalino/",
+   "resumo": "Evento acontece na próxima quarta-feira, 9, às 15h, com apresentações musicais de alunos e professores da Escola Oficina de Artes Valdice Teles",
+   "fonte": "Infonet",
+   "fonte_id": "infonet",
+   "grupo": "brasil-portugal",
+   "idioma": "pt",
+   "publicado_em": "2026-12-04T11:22-03:00",
+   "tags": [
+    "sergipe"
+   ],
+   "para_voce": {
+    "pontos": 0,
+    "autores": [],
+    "temas": []
+   },
+   "quando": {
+    "inicio": "2026-12-09",
+    "fim": "2026-12-09",
+    "origem": "texto"
+   },
+   "dia": "2026-12-04"
+  },
+  {
+   "id": "c435b0e3e250",
+   "titulo": "AGENDA MANGUE CULTURAL DE 4 a 10 de Dezembro: “Mostras de cinema e de canto, feira literária, festival gastronômico e muito mais em Sergipe”",
+   "link": "https://manguejornalismo.org/agenda-mangue-cultural-de-4-a-10-de-dezembro-mostras-de-cinema-e-de-canto-feira-literaria-festival-gastronomico-e-muito-mais-em-sergipe/",
+   "resumo": "No sábado, 05, tem a Mostra Subversiva – 4ª Exibição Do Cineclube Fazer Filmes , em Nossa Senhora do Socorro, a 1ª Feira Literária do Leia Mulheres , em Aracaju, e Shows de A Banda dos Corações Partidos com participação de Alex Sant’Anna e DJ Bigjohn , também em Aracaju. ARACAJU — Rua Santa Luzia,…",
+   "fonte": "Mangue Jornalismo (agenda cultural)",
+   "fonte_id": "mangue",
+   "grupo": "brasil-portugal",
+   "idioma": "pt",
+   "publicado_em": "2026-12-04T07:14-03:00",
+   "tags": [
+    "sergipe"
+   ],
+   "para_voce": {
+    "pontos": 0,
+    "autores": [],
+    "temas": []
+   },
+   "quando": {
+    "inicio": "2026-12-04",
+    "fim": "2026-12-10",
+    "origem": "texto"
+   },
+   "dia": "2026-12-04"
+  },
   {
    "id": "ae70a27ecf6a",
    "titulo": "“O povo decidiu: a vaga é de Linda Brasil”",

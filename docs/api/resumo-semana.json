@@ -1,81 +1,90 @@
 {
- "gerado_em": "2026-12-03T08:00:20-03:00",
+ "gerado_em": "2026-12-04T14:45:00-03:00",
  "dias": [
+  "2026-12-04",
   "2026-12-03",
   "2026-12-02",
   "2026-11-30",
   "2026-11-29",
   "2026-11-28",
-  "2026-11-27",
-  "2026-11-26"
+  "2026-11-27"
  ],
- "total": 634,
+ "total": 667,
  "por_grupo": {
-  "brasil-portugal": 304,
-  "cadernos": 90,
-  "internacional": 240
+  "internacional": 268,
+  "brasil-portugal": 309,
+  "cadernos": 90
  },
  "temas": [
   {
    "id": "cadernos",
    "nome": "cadernos e produtividade",
-   "noticias": 68
+   "noticias": 71
   },
   {
    "id": "fe",
    "nome": "fé e teologia",
-   "noticias": 14
+   "noticias": 15
   },
   {
    "id": "fantasia",
    "nome": "fantasia e ficção científica",
-   "noticias": 9
-  },
-  {
-   "id": "fisica",
-   "nome": "física e ciência",
-   "noticias": 5
+   "noticias": 14
   },
   {
    "id": "suspense",
    "nome": "suspense e mistério",
+   "noticias": 6
+  },
+  {
+   "id": "fisica",
+   "nome": "física e ciência",
+   "noticias": 6
+  },
+  {
+   "id": "mente",
+   "nome": "mente e emoções",
    "noticias": 4
   },
   {
    "id": "filosofia",
    "nome": "filosofia",
-   "noticias": 3
+   "noticias": 2
   },
   {
-   "id": "mente",
-   "nome": "mente e emoções",
-   "noticias": 2
+   "id": "russos",
+   "nome": "literatura russa",
+   "noticias": 1
   }
  ],
  "autores": [
   {
    "nome": "J. R. R. Tolkien",
-   "noticias": 47
+   "noticias": 42
   },
   {
    "nome": "Stephen King",
-   "noticias": 22
-  },
-  {
-   "nome": "Rebecca Yarros",
-   "noticias": 14
+   "noticias": 23
   },
   {
    "nome": "C. S. Lewis",
-   "noticias": 14
+   "noticias": 16
+  },
+  {
+   "nome": "Rebecca Yarros",
+   "noticias": 11
   },
   {
    "nome": "Dostoiévski",
-   "noticias": 6
+   "noticias": 5
   },
   {
    "nome": "Dan Brown",
-   "noticias": 2
+   "noticias": 3
+  },
+  {
+   "nome": "Aleksandr Púchkin",
+   "noticias": 1
   },
   {
    "nome": "Stephen Hawking",
@@ -91,47 +100,47 @@
   }
  ],
  "em_alta": [
-  "Senhor dos Anéis",
   "Conceição Evaristo",
-  "Children Booker Prize",
+  "Senhor dos Anéis",
   "Biblioteca Pública do Amazonas",
-  "São Paulo"
+  "York Times",
+  "Goodreads Choice Awards"
  ],
  "subindo": [
   {
-   "termo": "Luke Kennard",
+   "termo": "Goodreads Choice Awards",
    "ultimos_3_dias": 4,
    "antes": 0
   },
   {
-   "termo": "Black Bag",
+   "termo": "Bons Tempos",
    "ultimos_3_dias": 3,
    "antes": 0
   },
   {
-   "termo": "York Times",
+   "termo": "Luke Kennard",
    "ultimos_3_dias": 3,
    "antes": 1
   },
   {
-   "termo": "Biblioteca Pública do Amazonas",
+   "termo": "York Times",
    "ultimos_3_dias": 3,
    "antes": 2
   },
   {
-   "termo": "Prime Video",
+   "termo": "Black Bag",
    "ultimos_3_dias": 2,
    "antes": 1
   }
  ],
  "destaques": [
+  "cfcae674b89c",
+  "e03895b215d5",
   "8d80c37e74e6",
+  "b077549bc2bc",
+  "b9fe7a3dec68",
+  "8fa6ee3b7610",
   "d45fe6df0298",
-  "115f43ed1d19",
-  "c19668a1d7fe",
-  "f9c1e4025460",
-  "da732182dffd",
-  "78b9ed2a1bcb",
-  "1028d740b1f4"
+  "c19668a1d7fe"
  ]
 }
