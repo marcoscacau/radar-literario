@@ -1,45 +1,45 @@
 {
- "gerado_em": "2026-12-04T14:45:00-03:00",
+ "gerado_em": "2026-12-05T14:46:58-03:00",
  "dias": [
+  "2026-12-05",
   "2026-12-04",
   "2026-12-03",
   "2026-12-02",
   "2026-11-30",
   "2026-11-29",
-  "2026-11-28",
-  "2026-11-27"
+  "2026-11-28"
  ],
- "total": 667,
+ "total": 671,
  "por_grupo": {
-  "internacional": 268,
-  "brasil-portugal": 309,
-  "cadernos": 90
+  "brasil-portugal": 303,
+  "cadernos": 89,
+  "internacional": 279
  },
  "temas": [
   {
    "id": "cadernos",
    "nome": "cadernos e produtividade",
-   "noticias": 71
-  },
-  {
-   "id": "fe",
-   "nome": "fé e teologia",
-   "noticias": 15
+   "noticias": 75
   },
   {
    "id": "fantasia",
    "nome": "fantasia e ficção científica",
-   "noticias": 14
+   "noticias": 19
   },
   {
-   "id": "suspense",
-   "nome": "suspense e mistério",
-   "noticias": 6
+   "id": "fe",
+   "nome": "fé e teologia",
+   "noticias": 13
   },
   {
    "id": "fisica",
    "nome": "física e ciência",
-   "noticias": 6
+   "noticias": 7
+  },
+  {
+   "id": "suspense",
+   "nome": "suspense e mistério",
+   "noticias": 5
   },
   {
    "id": "mente",
@@ -60,27 +60,31 @@
  "autores": [
   {
    "nome": "J. R. R. Tolkien",
-   "noticias": 42
+   "noticias": 44
   },
   {
    "nome": "Stephen King",
-   "noticias": 23
+   "noticias": 24
   },
   {
    "nome": "C. S. Lewis",
-   "noticias": 16
+   "noticias": 18
   },
   {
    "nome": "Rebecca Yarros",
-   "noticias": 11
+   "noticias": 12
   },
   {
    "nome": "Dostoiévski",
-   "noticias": 5
+   "noticias": 8
   },
   {
    "nome": "Dan Brown",
-   "noticias": 3
+   "noticias": 2
+  },
+  {
+   "nome": "Ursula K. Le Guin",
+   "noticias": 1
   },
   {
    "nome": "Aleksandr Púchkin",
@@ -93,20 +97,26 @@
   {
    "nome": "Augusto Cury",
    "noticias": 1
-  },
-  {
-   "nome": "Carl Sagan",
-   "noticias": 1
   }
  ],
  "em_alta": [
+  "Míriam Leitão",
   "Conceição Evaristo",
   "Senhor dos Anéis",
   "Biblioteca Pública do Amazonas",
-  "York Times",
-  "Goodreads Choice Awards"
+  "Luke Kennard"
  ],
  "subindo": [
+  {
+   "termo": "Míriam Leitão",
+   "ultimos_3_dias": 10,
+   "antes": 0
+  },
+  {
+   "termo": "Globo e GloboNews",
+   "ultimos_3_dias": 4,
+   "antes": 0
+  },
   {
    "termo": "Goodreads Choice Awards",
    "ultimos_3_dias": 4,
@@ -118,25 +128,15 @@
    "antes": 0
   },
   {
-   "termo": "Luke Kennard",
-   "ultimos_3_dias": 3,
-   "antes": 1
-  },
-  {
-   "termo": "York Times",
-   "ultimos_3_dias": 3,
-   "antes": 2
-  },
-  {
-   "termo": "Black Bag",
+   "termo": "John Harrison",
    "ultimos_3_dias": 2,
    "antes": 1
   }
  ],
  "destaques": [
+  "7b5328034e27",
   "cfcae674b89c",
   "e03895b215d5",
-  "8d80c37e74e6",
   "b077549bc2bc",
   "b9fe7a3dec68",
   "8fa6ee3b7610",

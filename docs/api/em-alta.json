@@ -1,38 +1,66 @@
 {
- "gerado_em": "2026-12-04T14:45:00-03:00",
+ "gerado_em": "2026-12-05T14:46:58-03:00",
  "dias": [
-  "2026-11-27",
   "2026-11-28",
   "2026-11-29",
   "2026-11-30",
   "2026-12-02",
   "2026-12-03",
-  "2026-12-04"
+  "2026-12-04",
+  "2026-12-05"
  ],
  "termos": [
   {
-   "termo": "Conceição Evaristo",
-   "fontes": 8,
-   "mencoes": 8,
+   "termo": "Míriam Leitão",
+   "fontes": 10,
+   "mencoes": 10,
    "por_dia": [
-    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    10
+   ],
+   "novo_hoje": true,
+   "itens": [
+    "adf3e6d269f0",
+    "9a2da94cf126",
+    "0ea607a7053d",
+    "f98fa9d15e8e",
+    "01b2d527c184",
+    "03bf1a7f7742",
+    "e9099c1a3ee8",
+    "5287a9019667",
+    "dad1cd4693b3",
+    "616a1330f0bd"
+   ]
+  },
+  {
+   "termo": "Conceição Evaristo",
+   "fontes": 9,
+   "mencoes": 9,
+   "por_dia": [
     2,
     3,
     0,
     1,
     0,
-    1
+    1,
+    2
    ],
    "novo_hoje": false,
    "itens": [
+    "dc58a94acd7f",
+    "6f6de88a5a4e",
     "c2b6258384a8",
     "36d001a36000",
     "99c6752445a7",
     "c8264008a409",
     "4600abfe8e72",
     "ca3cef02449f",
-    "2eff36f9495c",
-    "831f53cbe755"
+    "2eff36f9495c"
    ]
   },
   {
@@ -40,16 +68,17 @@
    "fontes": 6,
    "mencoes": 10,
    "por_dia": [
-    1,
     2,
     2,
     2,
     3,
     0,
-    0
+    0,
+    1
    ],
    "novo_hoje": false,
    "itens": [
+    "680e5fdebdc2",
     "ad461e53bbb6",
     "2233f2d0eae2",
     "1d4030344652",
@@ -58,8 +87,7 @@
     "869ed31961c3",
     "939cef662615",
     "df03aceff2dd",
-    "a2bbcbc357bb",
-    "96ae15e96dae"
+    "a2bbcbc357bb"
    ]
   },
   {
@@ -67,11 +95,11 @@
    "fontes": 5,
    "mencoes": 5,
    "por_dia": [
-    0,
     1,
     1,
     2,
     1,
+    0,
     0,
     0
    ],
@@ -85,29 +113,29 @@
    ]
   },
   {
-   "termo": "York Times",
+   "termo": "Luke Kennard",
    "fontes": 4,
    "mencoes": 5,
    "por_dia": [
-    1,
     0,
     0,
     1,
+    2,
     1,
-    1,
+    0,
     1
    ],
    "novo_hoje": false,
    "itens": [
-    "3d89003c36c6",
-    "39b2b03d20c9",
-    "9053424772c0",
-    "1028d740b1f4",
-    "a60b4956e1c4"
+    "7bc9e0e00227",
+    "75b395b614d4",
+    "c1ca2e7cedd0",
+    "69a12449f27c",
+    "7d24c92b643c"
    ]
   },
   {
-   "termo": "Goodreads Choice Awards",
+   "termo": "Globo e GloboNews",
    "fontes": 4,
    "mencoes": 4,
    "por_dia": [
@@ -121,6 +149,27 @@
    ],
    "novo_hoje": true,
    "itens": [
+    "0ea607a7053d",
+    "f98fa9d15e8e",
+    "01b2d527c184",
+    "616a1330f0bd"
+   ]
+  },
+  {
+   "termo": "Goodreads Choice Awards",
+   "fontes": 4,
+   "mencoes": 4,
+   "por_dia": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    4,
+    0
+   ],
+   "novo_hoje": false,
+   "itens": [
     "80c27dd7c978",
     "b9b16bcbe4c5",
     "ab16c0331299",
@@ -128,21 +177,42 @@
    ]
   },
   {
-   "termo": "Luke Kennard",
+   "termo": "York Times",
    "fontes": 4,
    "mencoes": 4,
    "por_dia": [
     0,
     0,
-    0,
     1,
-    2,
+    1,
+    1,
     1,
     0
    ],
    "novo_hoje": false,
    "itens": [
-    "75b395b614d4",
+    "3d89003c36c6",
+    "39b2b03d20c9",
+    "9053424772c0",
+    "1028d740b1f4"
+   ]
+  },
+  {
+   "termo": "Black Bag",
+   "fontes": 3,
+   "mencoes": 4,
+   "por_dia": [
+    0,
+    0,
+    1,
+    2,
+    0,
+    0,
+    1
+   ],
+   "novo_hoje": false,
+   "itens": [
+    "7bc9e0e00227",
     "c1ca2e7cedd0",
     "69a12449f27c",
     "7d24c92b643c"
@@ -153,13 +223,13 @@
    "fontes": 3,
    "mencoes": 4,
    "por_dia": [
-    0,
     1,
     0,
     1,
     1,
     0,
-    1
+    1,
+    0
    ],
    "novo_hoje": false,
    "itens": [
@@ -170,34 +240,13 @@
    ]
   },
   {
-   "termo": "Black Friday",
-   "fontes": 3,
-   "mencoes": 4,
-   "por_dia": [
-    1,
-    3,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "novo_hoje": false,
-   "itens": [
-    "12b274f5b96d",
-    "c30fa982d287",
-    "fa27e98a516a",
-    "25831d8fd746"
-   ]
-  },
-  {
-   "termo": "Nobel de Literatura",
+   "termo": "São Paulo",
    "fontes": 3,
    "mencoes": 3,
    "por_dia": [
+    0,
+    0,
     1,
-    0,
-    0,
     1,
     0,
     0,
@@ -205,9 +254,29 @@
    ],
    "novo_hoje": false,
    "itens": [
-    "4dbc6c5e5203",
-    "22f6cf4eef0a",
-    "d5c45a34225e"
+    "2e6cbb6393c3",
+    "d582a6942a12",
+    "6439dcc72b25"
+   ]
+  },
+  {
+   "termo": "John Harrison",
+   "fontes": 3,
+   "mencoes": 3,
+   "por_dia": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1
+   ],
+   "novo_hoje": false,
+   "itens": [
+    "7bc9e0e00227",
+    "7772f6d3147d",
+    "4808a8c52bf4"
    ]
   },
   {
@@ -220,10 +289,10 @@
     0,
     0,
     0,
-    0,
-    3
+    3,
+    0
    ],
-   "novo_hoje": true,
+   "novo_hoje": false,
    "itens": [
     "80c27dd7c978",
     "b9b16bcbe4c5",
@@ -235,12 +304,12 @@
    "fontes": 3,
    "mencoes": 3,
    "por_dia": [
-    0,
     2,
     0,
     0,
     0,
     1,
+    0,
     0
    ],
    "novo_hoje": false,
@@ -251,74 +320,14 @@
    ]
   },
   {
-   "termo": "São Paulo",
-   "fontes": 3,
-   "mencoes": 3,
-   "por_dia": [
-    1,
-    0,
-    0,
-    1,
-    1,
-    0,
-    0
-   ],
-   "novo_hoje": false,
-   "itens": [
-    "d582a6942a12",
-    "6439dcc72b25",
-    "a1b4237175ac"
-   ]
-  },
-  {
-   "termo": "Prêmio Jabuti",
-   "fontes": 3,
-   "mencoes": 3,
-   "por_dia": [
-    1,
-    0,
-    1,
-    0,
-    1,
-    0,
-    0
-   ],
-   "novo_hoje": false,
-   "itens": [
-    "41fb1dd4f701",
-    "1bb707de8272",
-    "e21659011545"
-   ]
-  },
-  {
-   "termo": "Black Bag",
-   "fontes": 3,
-   "mencoes": 3,
-   "por_dia": [
-    0,
-    0,
-    0,
-    1,
-    2,
-    0,
-    0
-   ],
-   "novo_hoje": false,
-   "itens": [
-    "c1ca2e7cedd0",
-    "69a12449f27c",
-    "7d24c92b643c"
-   ]
-  },
-  {
    "termo": "Morre Ciro Fernandes",
    "fontes": 3,
    "mencoes": 3,
    "por_dia": [
+    1,
+    1,
+    1,
     0,
-    1,
-    1,
-    1,
     0,
     0,
     0

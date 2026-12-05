@@ -1,9 +1,10 @@
 {
- "gerado_em": "2026-12-04T14:45:00-03:00",
+ "gerado_em": "2026-12-05T14:46:58-03:00",
  "autores": [
   {
    "nome": "Rebecca Yarros",
    "noticias": [
+    "2e50aa7a4012",
     "d5693d1271b3",
     "91a639655683",
     "da732182dffd",
@@ -119,6 +120,7 @@
      "ano": 2023,
      "serie": "O Empyriano #1",
      "noticias": [
+      "2e50aa7a4012",
       "8fa6ee3b7610",
       "da732182dffd",
       "24edacbafbd3",
@@ -232,6 +234,9 @@
   {
    "nome": "Stephen King",
    "noticias": [
+    "67f9abae4f0e",
+    "a94723b6e55e",
+    "5a2c6d5e0fdc",
     "47cc10d3a513",
     "b077549bc2bc",
     "c00ba232a891",
@@ -257,8 +262,7 @@
       "ba3103e07e5a",
       "87de11152c07",
       "231d981bc845",
-      "6116741109d2",
-      "52138868ad51"
+      "6116741109d2"
      ]
     },
     {
@@ -326,9 +330,7 @@
      "titulo": "Cujo",
      "ano": 1981,
      "unico": true,
-     "noticias": [
-      "8ed56b96c72c"
-     ]
+     "noticias": []
     },
     {
      "titulo": "Danse Macabre",
@@ -586,7 +588,9 @@
      "pt": "A Torre Negra",
      "ano": 2004,
      "serie": "A Torre Negra #7",
-     "noticias": []
+     "noticias": [
+      "67f9abae4f0e"
+     ]
     },
     {
      "titulo": "The Colorado Kid",
@@ -842,7 +846,9 @@
      "titulo": "The Screwtape Letters",
      "pt": "Cartas de um Diabo a seu Aprendiz",
      "ano": 1942,
-     "noticias": []
+     "noticias": [
+      "5ada9fc678e1"
+     ]
     },
     {
      "titulo": "A Preface to Paradise Lost",
