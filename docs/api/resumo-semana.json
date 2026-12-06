@@ -1,19 +1,19 @@
 {
- "gerado_em": "2026-12-05T14:46:58-03:00",
+ "gerado_em": "2026-12-06T14:40:56-03:00",
  "dias": [
+  "2026-12-06",
   "2026-12-05",
   "2026-12-04",
   "2026-12-03",
   "2026-12-02",
   "2026-11-30",
-  "2026-11-29",
-  "2026-11-28"
+  "2026-11-29"
  ],
- "total": 671,
+ "total": 656,
  "por_grupo": {
-  "brasil-portugal": 303,
   "cadernos": 89,
-  "internacional": 279
+  "internacional": 271,
+  "brasil-portugal": 296
  },
  "temas": [
   {
@@ -32,14 +32,14 @@
    "noticias": 13
   },
   {
-   "id": "fisica",
-   "nome": "física e ciência",
-   "noticias": 7
-  },
-  {
    "id": "suspense",
    "nome": "suspense e mistério",
    "noticias": 5
+  },
+  {
+   "id": "fisica",
+   "nome": "física e ciência",
+   "noticias": 4
   },
   {
    "id": "mente",
@@ -60,23 +60,27 @@
  "autores": [
   {
    "nome": "J. R. R. Tolkien",
-   "noticias": 44
+   "noticias": 41
   },
   {
    "nome": "Stephen King",
-   "noticias": 24
+   "noticias": 21
   },
   {
    "nome": "C. S. Lewis",
-   "noticias": 18
+   "noticias": 17
   },
   {
    "nome": "Rebecca Yarros",
-   "noticias": 12
+   "noticias": 14
   },
   {
    "nome": "Dostoiévski",
    "noticias": 8
+  },
+  {
+   "nome": "Augusto Cury",
+   "noticias": 2
   },
   {
    "nome": "Dan Brown",
@@ -93,23 +97,19 @@
   {
    "nome": "Stephen Hawking",
    "noticias": 1
-  },
-  {
-   "nome": "Augusto Cury",
-   "noticias": 1
   }
  ],
  "em_alta": [
-  "Míriam Leitão",
+  "Miriam Leitão",
   "Conceição Evaristo",
   "Senhor dos Anéis",
-  "Biblioteca Pública do Amazonas",
-  "Luke Kennard"
+  "Luke Kennard",
+  "Globo e GloboNews"
  ],
  "subindo": [
   {
-   "termo": "Míriam Leitão",
-   "ultimos_3_dias": 10,
+   "termo": "Miriam Leitão",
+   "ultimos_3_dias": 17,
    "antes": 0
   },
   {
@@ -123,14 +123,14 @@
    "antes": 0
   },
   {
-   "termo": "Bons Tempos",
+   "termo": "John Harrison",
    "ultimos_3_dias": 3,
    "antes": 0
   },
   {
-   "termo": "John Harrison",
-   "ultimos_3_dias": 2,
-   "antes": 1
+   "termo": "Bons Tempos",
+   "ultimos_3_dias": 3,
+   "antes": 0
   }
  ],
  "destaques": [
@@ -139,8 +139,8 @@
   "e03895b215d5",
   "b077549bc2bc",
   "b9fe7a3dec68",
-  "8fa6ee3b7610",
-  "d45fe6df0298",
+  "5a7707658f33",
+  "2056ad2b1e1d",
   "c19668a1d7fe"
  ]
 }

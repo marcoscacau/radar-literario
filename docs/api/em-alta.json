@@ -1,54 +1,56 @@
 {
- "gerado_em": "2026-12-05T14:46:58-03:00",
+ "gerado_em": "2026-12-06T14:40:56-03:00",
  "dias": [
-  "2026-11-28",
   "2026-11-29",
   "2026-11-30",
   "2026-12-02",
   "2026-12-03",
   "2026-12-04",
-  "2026-12-05"
+  "2026-12-05",
+  "2026-12-06"
  ],
  "termos": [
   {
-   "termo": "Míriam Leitão",
-   "fontes": 10,
-   "mencoes": 10,
+   "termo": "Miriam Leitão",
+   "fontes": 17,
+   "mencoes": 17,
    "por_dia": [
     0,
     0,
     0,
     0,
     0,
-    0,
-    10
+    10,
+    7
    ],
-   "novo_hoje": true,
+   "novo_hoje": false,
    "itens": [
+    "a7902eb9ed8a",
+    "2be2bdc6f7f1",
+    "52c9f54155e2",
+    "8f68d25771b7",
+    "0e81086e8988",
+    "a06128c3de95",
+    "e43f190c5859",
     "adf3e6d269f0",
     "9a2da94cf126",
     "0ea607a7053d",
     "f98fa9d15e8e",
-    "01b2d527c184",
-    "03bf1a7f7742",
-    "e9099c1a3ee8",
-    "5287a9019667",
-    "dad1cd4693b3",
-    "616a1330f0bd"
+    "01b2d527c184"
    ]
   },
   {
    "termo": "Conceição Evaristo",
-   "fontes": 9,
-   "mencoes": 9,
+   "fontes": 7,
+   "mencoes": 7,
    "por_dia": [
-    2,
     3,
     0,
     1,
     0,
     1,
-    2
+    2,
+    0
    ],
    "novo_hoje": false,
    "itens": [
@@ -58,26 +60,25 @@
     "36d001a36000",
     "99c6752445a7",
     "c8264008a409",
-    "4600abfe8e72",
-    "ca3cef02449f",
-    "2eff36f9495c"
+    "4600abfe8e72"
    ]
   },
   {
    "termo": "Senhor dos Anéis",
    "fontes": 6,
-   "mencoes": 10,
+   "mencoes": 9,
    "por_dia": [
-    2,
     2,
     2,
     3,
     0,
     0,
+    1,
     1
    ],
    "novo_hoje": false,
    "itens": [
+    "0a43dcbc5ae0",
     "680e5fdebdc2",
     "ad461e53bbb6",
     "2233f2d0eae2",
@@ -85,31 +86,7 @@
     "d9e6dbeb63fe",
     "0aa7d88aeda3",
     "869ed31961c3",
-    "939cef662615",
-    "df03aceff2dd",
-    "a2bbcbc357bb"
-   ]
-  },
-  {
-   "termo": "Biblioteca Pública do Amazonas",
-   "fontes": 5,
-   "mencoes": 5,
-   "por_dia": [
-    1,
-    1,
-    2,
-    1,
-    0,
-    0,
-    0
-   ],
-   "novo_hoje": false,
-   "itens": [
-    "46f4f4860921",
-    "8fb8c4c1ff8c",
-    "dbb6acaf6bc5",
-    "edde1160e10f",
-    "c4cfe1979e7e"
+    "939cef662615"
    ]
   },
   {
@@ -118,12 +95,12 @@
    "mencoes": 5,
    "por_dia": [
     0,
-    0,
     1,
     2,
     1,
     0,
-    1
+    1,
+    0
    ],
    "novo_hoje": false,
    "itens": [
@@ -144,10 +121,10 @@
     0,
     0,
     0,
-    0,
-    4
+    4,
+    0
    ],
-   "novo_hoje": true,
+   "novo_hoje": false,
    "itens": [
     "0ea607a7053d",
     "f98fa9d15e8e",
@@ -164,8 +141,8 @@
     0,
     0,
     0,
-    0,
     4,
+    0,
     0
    ],
    "novo_hoje": false,
@@ -182,11 +159,11 @@
    "mencoes": 4,
    "por_dia": [
     0,
+    1,
+    1,
+    1,
+    1,
     0,
-    1,
-    1,
-    1,
-    1,
     0
    ],
    "novo_hoje": false,
@@ -198,17 +175,38 @@
    ]
   },
   {
+   "termo": "Biblioteca Pública do Amazonas",
+   "fontes": 4,
+   "mencoes": 4,
+   "por_dia": [
+    1,
+    2,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "novo_hoje": false,
+   "itens": [
+    "46f4f4860921",
+    "8fb8c4c1ff8c",
+    "dbb6acaf6bc5",
+    "edde1160e10f"
+   ]
+  },
+  {
    "termo": "Black Bag",
    "fontes": 3,
    "mencoes": 4,
    "por_dia": [
     0,
-    0,
     1,
     2,
     0,
     0,
-    1
+    1,
+    0
    ],
    "novo_hoje": false,
    "itens": [
@@ -219,24 +217,43 @@
    ]
   },
   {
-   "termo": "Prime Video",
+   "termo": "John Harrison",
    "fontes": 3,
-   "mencoes": 4,
+   "mencoes": 3,
    "por_dia": [
-    1,
+    0,
+    0,
+    0,
     0,
     1,
     1,
-    0,
-    1,
-    0
+    1
    ],
    "novo_hoje": false,
    "itens": [
-    "47cc10d3a513",
-    "c89269dafab8",
-    "14c0edda8bd7",
-    "bae0e67e6ec3"
+    "640ae00ddd48",
+    "7bc9e0e00227",
+    "7772f6d3147d"
+   ]
+  },
+  {
+   "termo": "Nobel de Literatura",
+   "fontes": 3,
+   "mencoes": 3,
+   "por_dia": [
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    1
+   ],
+   "novo_hoje": false,
+   "itens": [
+    "7b37fd30aaff",
+    "4dbc6c5e5203",
+    "22f6cf4eef0a"
    ]
   },
   {
@@ -245,38 +262,18 @@
    "mencoes": 3,
    "por_dia": [
     0,
-    0,
     1,
     1,
     0,
     0,
-    1
+    1,
+    0
    ],
    "novo_hoje": false,
    "itens": [
     "2e6cbb6393c3",
     "d582a6942a12",
     "6439dcc72b25"
-   ]
-  },
-  {
-   "termo": "John Harrison",
-   "fontes": 3,
-   "mencoes": 3,
-   "por_dia": [
-    1,
-    0,
-    0,
-    0,
-    0,
-    1,
-    1
-   ],
-   "novo_hoje": false,
-   "itens": [
-    "7bc9e0e00227",
-    "7772f6d3147d",
-    "4808a8c52bf4"
    ]
   },
   {
@@ -288,8 +285,8 @@
     0,
     0,
     0,
-    0,
     3,
+    0,
     0
    ],
    "novo_hoje": false,
@@ -297,46 +294,6 @@
     "80c27dd7c978",
     "b9b16bcbe4c5",
     "ab16c0331299"
-   ]
-  },
-  {
-   "termo": "Children Booker Prize",
-   "fontes": 3,
-   "mencoes": 3,
-   "por_dia": [
-    2,
-    0,
-    0,
-    0,
-    1,
-    0,
-    0
-   ],
-   "novo_hoje": false,
-   "itens": [
-    "82e67da49435",
-    "8a3aa6ce5df8",
-    "343b9b6b941a"
-   ]
-  },
-  {
-   "termo": "Morre Ciro Fernandes",
-   "fontes": 3,
-   "mencoes": 3,
-   "por_dia": [
-    1,
-    1,
-    1,
-    0,
-    0,
-    0,
-    0
-   ],
-   "novo_hoje": false,
-   "itens": [
-    "ab34d62734fb",
-    "156fe2b4f825",
-    "78f5f753f6b6"
    ]
   }
  ]
