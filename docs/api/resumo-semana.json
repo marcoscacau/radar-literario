@@ -1,49 +1,49 @@
 {
- "gerado_em": "2026-12-06T14:40:56-03:00",
+ "gerado_em": "2026-12-07T19:33:02-03:00",
  "dias": [
+  "2026-12-07",
   "2026-12-06",
   "2026-12-05",
   "2026-12-04",
   "2026-12-03",
   "2026-12-02",
-  "2026-11-30",
-  "2026-11-29"
+  "2026-11-30"
  ],
- "total": 656,
+ "total": 702,
  "por_grupo": {
-  "cadernos": 89,
-  "internacional": 271,
-  "brasil-portugal": 296
+  "brasil-portugal": 302,
+  "cadernos": 100,
+  "internacional": 300
  },
  "temas": [
   {
    "id": "cadernos",
    "nome": "cadernos e produtividade",
-   "noticias": 75
+   "noticias": 80
   },
   {
    "id": "fantasia",
    "nome": "fantasia e ficção científica",
-   "noticias": 19
+   "noticias": 21
   },
   {
    "id": "fe",
    "nome": "fé e teologia",
-   "noticias": 13
+   "noticias": 16
   },
   {
    "id": "suspense",
    "nome": "suspense e mistério",
-   "noticias": 5
-  },
-  {
-   "id": "fisica",
-   "nome": "física e ciência",
-   "noticias": 4
+   "noticias": 7
   },
   {
    "id": "mente",
    "nome": "mente e emoções",
+   "noticias": 6
+  },
+  {
+   "id": "fisica",
+   "nome": "física e ciência",
    "noticias": 4
   },
   {
@@ -60,19 +60,19 @@
  "autores": [
   {
    "nome": "J. R. R. Tolkien",
-   "noticias": 41
+   "noticias": 44
   },
   {
    "nome": "Stephen King",
-   "noticias": 21
-  },
-  {
-   "nome": "C. S. Lewis",
-   "noticias": 17
+   "noticias": 22
   },
   {
    "nome": "Rebecca Yarros",
-   "noticias": 14
+   "noticias": 12
+  },
+  {
+   "nome": "C. S. Lewis",
+   "noticias": 12
   },
   {
    "nome": "Dostoiévski",
@@ -87,29 +87,29 @@
    "noticias": 2
   },
   {
+   "nome": "Franz Kafka",
+   "noticias": 1
+  },
+  {
    "nome": "Ursula K. Le Guin",
    "noticias": 1
   },
   {
    "nome": "Aleksandr Púchkin",
    "noticias": 1
-  },
-  {
-   "nome": "Stephen Hawking",
-   "noticias": 1
   }
  ],
  "em_alta": [
   "Miriam Leitão",
-  "Conceição Evaristo",
   "Senhor dos Anéis",
   "Luke Kennard",
-  "Globo e GloboNews"
+  "São Paulo",
+  "Último Pistoleiro"
  ],
  "subindo": [
   {
    "termo": "Miriam Leitão",
-   "ultimos_3_dias": 17,
+   "ultimos_3_dias": 18,
    "antes": 0
   },
   {
@@ -118,29 +118,29 @@
    "antes": 0
   },
   {
-   "termo": "Goodreads Choice Awards",
-   "ultimos_3_dias": 4,
-   "antes": 0
+   "termo": "Último Pistoleiro",
+   "ultimos_3_dias": 3,
+   "antes": 1
+  },
+  {
+   "termo": "Rio de Janeiro",
+   "ultimos_3_dias": 2,
+   "antes": 1
   },
   {
    "termo": "John Harrison",
-   "ultimos_3_dias": 3,
-   "antes": 0
-  },
-  {
-   "termo": "Bons Tempos",
-   "ultimos_3_dias": 3,
-   "antes": 0
+   "ultimos_3_dias": 2,
+   "antes": 1
   }
  ],
  "destaques": [
   "7b5328034e27",
   "cfcae674b89c",
   "e03895b215d5",
-  "b077549bc2bc",
+  "fadad05d12fe",
   "b9fe7a3dec68",
-  "5a7707658f33",
-  "2056ad2b1e1d",
-  "c19668a1d7fe"
+  "e175607707c5",
+  "7c5f88f4d5cd",
+  "5a7707658f33"
  ]
 }
