@@ -1,16 +1,17 @@
 {
- "gerado_em": "2026-12-07T19:33:02-03:00",
+ "gerado_em": "2026-12-08T18:11:06-03:00",
  "autores": [
   {
    "nome": "Rebecca Yarros",
    "noticias": [
+    "de6a6625bc35",
+    "210ac2f931ff",
     "7c5f88f4d5cd",
     "2056ad2b1e1d",
     "2e50aa7a4012",
     "d5693d1271b3",
     "91a639655683",
-    "da732182dffd",
-    "dd53fa8aff10"
+    "da732182dffd"
    ],
    "livros": [
     {
@@ -156,7 +157,10 @@
      "pt": "Tempestade de Ônix",
      "ano": 2025,
      "serie": "O Empyriano #3",
-     "noticias": []
+     "noticias": [
+      "de6a6625bc35",
+      "210ac2f931ff"
+     ]
     },
     {
      "titulo": "Threshing Day",
@@ -165,8 +169,7 @@
      "pt": "Dia da Ceifa",
      "noticias": [
       "d5693d1271b3",
-      "91a639655683",
-      "dd53fa8aff10"
+      "91a639655683"
      ]
     },
     {
@@ -235,6 +238,8 @@
   {
    "nome": "Stephen King",
    "noticias": [
+    "07f9e759b8bb",
+    "fec1176e3ca6",
     "ea68b15d542e",
     "1f438dcc3996",
     "f8be9439d119",
@@ -252,8 +257,7 @@
     "115f43ed1d19",
     "c409f0ebd094",
     "b4f0a64e7ccf",
-    "d50ca0511b0c",
-    "269e5e88542f"
+    "d50ca0511b0c"
    ],
    "livros": [
     {
@@ -262,9 +266,7 @@
      "ano": 1974,
      "unico": true,
      "noticias": [
-      "537654ab9c7b",
-      "5d4204c44d0d",
-      "ba3103e07e5a"
+      "537654ab9c7b"
      ]
     },
     {
@@ -371,9 +373,7 @@
      "titulo": "Pet Sematary",
      "pt": "O Cemitério",
      "ano": 1983,
-     "noticias": [
-      "269e5e88542f"
-     ]
+     "noticias": []
     },
     {
      "titulo": "Cycle of the Werewolf",
@@ -424,7 +424,9 @@
      "titulo": "Misery",
      "pt": "Misery: Louca Obsessão",
      "ano": 1987,
-     "noticias": []
+     "noticias": [
+      "fec1176e3ca6"
+     ]
     },
     {
      "titulo": "The Tommyknockers",
@@ -456,9 +458,7 @@
      "titulo": "Needful Things",
      "pt": "Trocas Macabras",
      "ano": 1991,
-     "noticias": [
-      "d2655353b5cf"
-     ]
+     "noticias": []
     },
     {
      "titulo": "Gerald's Game",
@@ -789,8 +789,7 @@
   {
    "nome": "C. S. Lewis",
    "noticias": [
-    "78b9ed2a1bcb",
-    "f24093cb51e2"
+    "78b9ed2a1bcb"
    ],
    "livros": [
     {
@@ -941,8 +940,7 @@
      "serie": "As Crônicas de Nárnia",
      "noticias": [
       "cfcae674b89c",
-      "bc32f32de6a7",
-      "784cf9fd58e4"
+      "bc32f32de6a7"
      ]
     },
     {

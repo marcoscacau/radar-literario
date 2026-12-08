@@ -1,13 +1,13 @@
 {
- "gerado_em": "2026-12-07T19:33:02-03:00",
+ "gerado_em": "2026-12-08T18:11:06-03:00",
  "dias": [
-  "2026-11-30",
   "2026-12-02",
   "2026-12-03",
   "2026-12-04",
   "2026-12-05",
   "2026-12-06",
-  "2026-12-07"
+  "2026-12-07",
+  "2026-12-08"
  ],
  "termos": [
   {
@@ -18,10 +18,10 @@
     0,
     0,
     0,
-    0,
     10,
     7,
-    1
+    1,
+    0
    ],
    "novo_hoje": false,
    "itens": [
@@ -40,70 +40,45 @@
    ]
   },
   {
-   "termo": "Senhor dos Anéis",
-   "fontes": 5,
-   "mencoes": 7,
-   "por_dia": [
-    2,
-    3,
-    0,
-    0,
-    1,
-    1,
-    0
-   ],
-   "novo_hoje": false,
-   "itens": [
-    "0a43dcbc5ae0",
-    "680e5fdebdc2",
-    "ad461e53bbb6",
-    "2233f2d0eae2",
-    "1d4030344652",
-    "d9e6dbeb63fe",
-    "0aa7d88aeda3"
-   ]
-  },
-  {
-   "termo": "Luke Kennard",
-   "fontes": 4,
-   "mencoes": 5,
-   "por_dia": [
-    1,
-    2,
-    1,
-    0,
-    1,
-    0,
-    0
-   ],
-   "novo_hoje": false,
-   "itens": [
-    "7bc9e0e00227",
-    "75b395b614d4",
-    "c1ca2e7cedd0",
-    "69a12449f27c",
-    "7d24c92b643c"
-   ]
-  },
-  {
-   "termo": "São Paulo",
+   "termo": "Prêmio Jabuti",
    "fontes": 4,
    "mencoes": 4,
    "por_dia": [
     1,
-    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    3
+   ],
+   "novo_hoje": false,
+   "itens": [
+    "b0ab568920b1",
+    "0be5c9d42f19",
+    "57303be4424a",
+    "41fb1dd4f701"
+   ]
+  },
+  {
+   "termo": "Nobel de Literatura",
+   "fontes": 4,
+   "mencoes": 4,
+   "por_dia": [
     0,
     0,
     1,
     0,
+    1,
+    1,
     1
    ],
    "novo_hoje": false,
    "itens": [
-    "5c600fba1b16",
-    "2e6cbb6393c3",
-    "d582a6942a12",
-    "6439dcc72b25"
+    "5bde251fde4f",
+    "8108683f809b",
+    "7b37fd30aaff",
+    "4dbc6c5e5203"
    ]
   },
   {
@@ -113,11 +88,11 @@
    "por_dia": [
     0,
     0,
-    0,
     1,
     1,
     0,
-    2
+    2,
+    0
    ],
    "novo_hoje": false,
    "itens": [
@@ -128,27 +103,6 @@
    ]
   },
   {
-   "termo": "Nobel de Literatura",
-   "fontes": 4,
-   "mencoes": 4,
-   "por_dia": [
-    1,
-    0,
-    0,
-    1,
-    0,
-    1,
-    1
-   ],
-   "novo_hoje": false,
-   "itens": [
-    "8108683f809b",
-    "7b37fd30aaff",
-    "4dbc6c5e5203",
-    "22f6cf4eef0a"
-   ]
-  },
-  {
    "termo": "Globo e GloboNews",
    "fontes": 4,
    "mencoes": 4,
@@ -156,8 +110,8 @@
     0,
     0,
     0,
-    0,
     4,
+    0,
     0,
     0
    ],
@@ -170,15 +124,36 @@
    ]
   },
   {
+   "termo": "Luke Kennard",
+   "fontes": 4,
+   "mencoes": 4,
+   "por_dia": [
+    2,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "novo_hoje": false,
+   "itens": [
+    "7bc9e0e00227",
+    "75b395b614d4",
+    "c1ca2e7cedd0",
+    "69a12449f27c"
+   ]
+  },
+  {
    "termo": "Conceição Evaristo",
    "fontes": 4,
    "mencoes": 4,
    "por_dia": [
-    0,
     1,
     0,
     1,
     2,
+    0,
     0,
     0
    ],
@@ -197,8 +172,8 @@
    "por_dia": [
     0,
     0,
-    0,
     4,
+    0,
     0,
     0,
     0
@@ -212,45 +187,65 @@
    ]
   },
   {
-   "termo": "York Times",
-   "fontes": 4,
-   "mencoes": 4,
+   "termo": "Senhor dos Anéis",
+   "fontes": 3,
+   "mencoes": 5,
    "por_dia": [
-    1,
-    1,
-    1,
-    1,
+    3,
     0,
+    0,
+    1,
+    1,
     0,
     0
    ],
    "novo_hoje": false,
    "itens": [
-    "3d89003c36c6",
-    "39b2b03d20c9",
-    "9053424772c0",
-    "1028d740b1f4"
+    "0a43dcbc5ae0",
+    "680e5fdebdc2",
+    "ad461e53bbb6",
+    "2233f2d0eae2",
+    "1d4030344652"
    ]
   },
   {
-   "termo": "Black Bag",
+   "termo": "Michel Houellebecq",
    "fontes": 3,
-   "mencoes": 4,
+   "mencoes": 3,
+   "por_dia": [
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    1
+   ],
+   "novo_hoje": false,
+   "itens": [
+    "5bed4b2ad2ae",
+    "b7dd19900fc4",
+    "822aac0e2688"
+   ]
+  },
+  {
+   "termo": "São Paulo",
+   "fontes": 3,
+   "mencoes": 3,
    "por_dia": [
     1,
-    2,
     0,
     0,
     1,
     0,
+    1,
     0
    ],
    "novo_hoje": false,
    "itens": [
-    "7bc9e0e00227",
-    "c1ca2e7cedd0",
-    "69a12449f27c",
-    "7d24c92b643c"
+    "5c600fba1b16",
+    "2e6cbb6393c3",
+    "d582a6942a12"
    ]
   },
   {
@@ -259,12 +254,12 @@
    "mencoes": 3,
    "por_dia": [
     0,
-    0,
     1,
     0,
     0,
     1,
-    1
+    1,
+    0
    ],
    "novo_hoje": false,
    "itens": [
@@ -279,12 +274,12 @@
    "mencoes": 3,
    "por_dia": [
     0,
-    0,
     2,
     0,
     0,
     0,
-    1
+    1,
+    0
    ],
    "novo_hoje": false,
    "itens": [
@@ -300,10 +295,10 @@
    "por_dia": [
     0,
     0,
+    1,
+    1,
+    1,
     0,
-    1,
-    1,
-    1,
     0
    ],
    "novo_hoje": false,
@@ -314,23 +309,23 @@
    ]
   },
   {
-   "termo": "Bons Tempos",
+   "termo": "Black Bag",
    "fontes": 3,
    "mencoes": 3,
    "por_dia": [
+    2,
     0,
     0,
-    0,
-    3,
+    1,
     0,
     0,
     0
    ],
    "novo_hoje": false,
    "itens": [
-    "80c27dd7c978",
-    "b9b16bcbe4c5",
-    "ab16c0331299"
+    "7bc9e0e00227",
+    "c1ca2e7cedd0",
+    "69a12449f27c"
    ]
   }
  ]

@@ -1,45 +1,45 @@
 {
- "gerado_em": "2026-12-07T19:33:02-03:00",
+ "gerado_em": "2026-12-08T18:11:06-03:00",
  "dias": [
+  "2026-12-08",
   "2026-12-07",
   "2026-12-06",
   "2026-12-05",
   "2026-12-04",
   "2026-12-03",
-  "2026-12-02",
-  "2026-11-30"
+  "2026-12-02"
  ],
- "total": 702,
+ "total": 706,
  "por_grupo": {
-  "brasil-portugal": 302,
-  "cadernos": 100,
-  "internacional": 300
+  "brasil-portugal": 295,
+  "internacional": 316,
+  "cadernos": 95
  },
  "temas": [
   {
    "id": "cadernos",
    "nome": "cadernos e produtividade",
-   "noticias": 80
+   "noticias": 78
   },
   {
    "id": "fantasia",
    "nome": "fantasia e ficção científica",
-   "noticias": 21
+   "noticias": 24
   },
   {
    "id": "fe",
    "nome": "fé e teologia",
-   "noticias": 16
+   "noticias": 15
   },
   {
    "id": "suspense",
    "nome": "suspense e mistério",
-   "noticias": 7
+   "noticias": 9
   },
   {
    "id": "mente",
    "nome": "mente e emoções",
-   "noticias": 6
+   "noticias": 7
   },
   {
    "id": "fisica",
@@ -60,23 +60,23 @@
  "autores": [
   {
    "nome": "J. R. R. Tolkien",
-   "noticias": 44
+   "noticias": 43
   },
   {
    "nome": "Stephen King",
-   "noticias": 22
+   "noticias": 20
   },
   {
    "nome": "Rebecca Yarros",
-   "noticias": 12
-  },
-  {
-   "nome": "C. S. Lewis",
-   "noticias": 12
+   "noticias": 13
   },
   {
    "nome": "Dostoiévski",
-   "noticias": 8
+   "noticias": 7
+  },
+  {
+   "nome": "C. S. Lewis",
+   "noticias": 6
   },
   {
    "nome": "Augusto Cury",
@@ -101,24 +101,19 @@
  ],
  "em_alta": [
   "Miriam Leitão",
-  "Senhor dos Anéis",
-  "Luke Kennard",
-  "São Paulo",
-  "Último Pistoleiro"
+  "Prêmio Jabuti",
+  "Nobel de Literatura",
+  "Último Pistoleiro",
+  "Globo e GloboNews"
  ],
  "subindo": [
   {
-   "termo": "Miriam Leitão",
-   "ultimos_3_dias": 18,
-   "antes": 0
+   "termo": "Prêmio Jabuti",
+   "ultimos_3_dias": 3,
+   "antes": 1
   },
   {
-   "termo": "Globo e GloboNews",
-   "ultimos_3_dias": 4,
-   "antes": 0
-  },
-  {
-   "termo": "Último Pistoleiro",
+   "termo": "Nobel de Literatura",
    "ultimos_3_dias": 3,
    "antes": 1
   },
@@ -126,21 +121,16 @@
    "termo": "Rio de Janeiro",
    "ultimos_3_dias": 2,
    "antes": 1
-  },
-  {
-   "termo": "John Harrison",
-   "ultimos_3_dias": 2,
-   "antes": 1
   }
  ],
  "destaques": [
-  "7b5328034e27",
+  "be4be8484803",
   "cfcae674b89c",
   "e03895b215d5",
-  "fadad05d12fe",
+  "fec1176e3ca6",
   "b9fe7a3dec68",
+  "de6a6625bc35",
   "e175607707c5",
-  "7c5f88f4d5cd",
   "5a7707658f33"
  ]
 }
