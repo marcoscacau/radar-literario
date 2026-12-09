@@ -1,25 +1,25 @@
 {
- "gerado_em": "2026-12-08T18:11:06-03:00",
+ "gerado_em": "2026-12-09T20:54:46-03:00",
  "dias": [
+  "2026-12-09",
   "2026-12-08",
   "2026-12-07",
   "2026-12-06",
   "2026-12-05",
   "2026-12-04",
-  "2026-12-03",
-  "2026-12-02"
+  "2026-12-03"
  ],
- "total": 706,
+ "total": 702,
  "por_grupo": {
-  "brasil-portugal": 295,
-  "internacional": 316,
+  "brasil-portugal": 293,
+  "internacional": 314,
   "cadernos": 95
  },
  "temas": [
   {
    "id": "cadernos",
    "nome": "cadernos e produtividade",
-   "noticias": 78
+   "noticias": 76
   },
   {
    "id": "fantasia",
@@ -27,19 +27,19 @@
    "noticias": 24
   },
   {
-   "id": "fe",
-   "nome": "fé e teologia",
-   "noticias": 15
-  },
-  {
    "id": "suspense",
    "nome": "suspense e mistério",
-   "noticias": 9
+   "noticias": 14
+  },
+  {
+   "id": "fe",
+   "nome": "fé e teologia",
+   "noticias": 11
   },
   {
    "id": "mente",
    "nome": "mente e emoções",
-   "noticias": 7
+   "noticias": 9
   },
   {
    "id": "fisica",
@@ -60,77 +60,87 @@
  "autores": [
   {
    "nome": "J. R. R. Tolkien",
-   "noticias": 43
+   "noticias": 38
   },
   {
    "nome": "Stephen King",
-   "noticias": 20
+   "noticias": 19
   },
   {
    "nome": "Rebecca Yarros",
    "noticias": 13
   },
   {
-   "nome": "Dostoiévski",
-   "noticias": 7
+   "nome": "C. S. Lewis",
+   "noticias": 9
   },
   {
-   "nome": "C. S. Lewis",
-   "noticias": 6
+   "nome": "Raphael Montes",
+   "noticias": 9
+  },
+  {
+   "nome": "Dostoiévski",
+   "noticias": 5
+  },
+  {
+   "nome": "Dan Brown",
+   "noticias": 3
   },
   {
    "nome": "Augusto Cury",
    "noticias": 2
   },
   {
-   "nome": "Dan Brown",
-   "noticias": 2
+   "nome": "Tolstói",
+   "noticias": 1
   },
   {
    "nome": "Franz Kafka",
-   "noticias": 1
-  },
-  {
-   "nome": "Ursula K. Le Guin",
-   "noticias": 1
-  },
-  {
-   "nome": "Aleksandr Púchkin",
    "noticias": 1
   }
  ],
  "em_alta": [
   "Miriam Leitão",
-  "Prêmio Jabuti",
+  "Booker Prize",
   "Nobel de Literatura",
-  "Último Pistoleiro",
-  "Globo e GloboNews"
+  "Bella Campos",
+  "Lena Dunham"
  ],
  "subindo": [
   {
-   "termo": "Prêmio Jabuti",
-   "ultimos_3_dias": 3,
+   "termo": "Bella Campos",
+   "ultimos_3_dias": 7,
+   "antes": 0
+  },
+  {
+   "termo": "Booker Prize",
+   "ultimos_3_dias": 7,
    "antes": 1
+  },
+  {
+   "termo": "Lena Dunham",
+   "ultimos_3_dias": 6,
+   "antes": 0
   },
   {
    "termo": "Nobel de Literatura",
-   "ultimos_3_dias": 3,
-   "antes": 1
+   "ultimos_3_dias": 6,
+   "antes": 2
   },
   {
-   "termo": "Rio de Janeiro",
-   "ultimos_3_dias": 2,
-   "antes": 1
+   "termo": "Raphael Montes",
+   "ultimos_3_dias": 4,
+   "antes": 0
   }
  ],
  "destaques": [
+  "f9213aaf113c",
   "be4be8484803",
   "cfcae674b89c",
   "e03895b215d5",
   "fec1176e3ca6",
   "b9fe7a3dec68",
-  "de6a6625bc35",
-  "e175607707c5",
-  "5a7707658f33"
+  "626e2a1a9124",
+  "63ef521b53f2"
  ]
 }

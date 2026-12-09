@@ -1,17 +1,19 @@
 {
- "gerado_em": "2026-12-08T18:11:06-03:00",
+ "gerado_em": "2026-12-09T20:54:46-03:00",
  "autores": [
   {
    "nome": "Rebecca Yarros",
    "noticias": [
+    "63ef521b53f2",
+    "83c15ebe6ab6",
+    "2581d1245ee3",
     "de6a6625bc35",
     "210ac2f931ff",
     "7c5f88f4d5cd",
     "2056ad2b1e1d",
     "2e50aa7a4012",
     "d5693d1271b3",
-    "91a639655683",
-    "da732182dffd"
+    "91a639655683"
    ],
    "livros": [
     {
@@ -122,14 +124,12 @@
      "ano": 2023,
      "serie": "O Empyriano #1",
      "noticias": [
+      "83c15ebe6ab6",
       "ce40abdede6b",
       "2056ad2b1e1d",
       "beb81f4d9f2f",
       "2e50aa7a4012",
-      "8fa6ee3b7610",
-      "da732182dffd",
-      "24edacbafbd3",
-      "f4b77d4e1020"
+      "8fa6ee3b7610"
      ]
     },
     {
@@ -168,6 +168,7 @@
      "serie": "O Empyriano",
      "pt": "Dia da Ceifa",
      "noticias": [
+      "63ef521b53f2",
       "d5693d1271b3",
       "91a639655683"
      ]
@@ -177,6 +178,8 @@
      "ano": null,
      "anunciado": true,
      "noticias": [
+      "63ef521b53f2",
+      "2581d1245ee3",
       "7c5f88f4d5cd"
      ]
     }
@@ -184,7 +187,13 @@
   },
   {
    "nome": "Raphael Montes",
-   "noticias": [],
+   "noticias": [
+    "c4120f99a33e",
+    "47a7463fc609",
+    "a89ef50d1a80",
+    "b0ea1a689fff",
+    "6402a0696ea3"
+   ],
    "livros": [
     {
      "titulo": "Suicidas",
@@ -216,7 +225,9 @@
     {
      "titulo": "Uma Mulher no Escuro",
      "ano": 2019,
-     "noticias": []
+     "noticias": [
+      "f9213aaf113c"
+     ]
     },
     {
      "titulo": "A Mágica Mortal",
@@ -231,13 +242,21 @@
     {
      "titulo": "A Estranha na Cama",
      "ano": 2026,
-     "noticias": []
+     "noticias": [
+      "a89ef50d1a80",
+      "e412ea489597",
+      "5fe511649b8a",
+      "b0ea1a689fff",
+      "1c0f4d79120b",
+      "6402a0696ea3"
+     ]
     }
    ]
   },
   {
    "nome": "Stephen King",
    "noticias": [
+    "cc66c1defa5f",
     "07f9e759b8bb",
     "fec1176e3ca6",
     "ea68b15d542e",
@@ -255,9 +274,7 @@
     "c00ba232a891",
     "372da8b3600f",
     "115f43ed1d19",
-    "c409f0ebd094",
-    "b4f0a64e7ccf",
-    "d50ca0511b0c"
+    "c409f0ebd094"
    ],
    "livros": [
     {
@@ -624,7 +641,9 @@
      "pt": "Ao Cair da Noite",
      "ano": 2008,
      "ambiguo": true,
-     "noticias": []
+     "noticias": [
+      "cc66c1defa5f"
+     ]
     },
     {
      "titulo": "Under the Dome",
@@ -788,9 +807,7 @@
   },
   {
    "nome": "C. S. Lewis",
-   "noticias": [
-    "78b9ed2a1bcb"
-   ],
+   "noticias": [],
    "livros": [
     {
      "titulo": "Spirits in Bondage",
@@ -939,6 +956,7 @@
      "ano": 1955,
      "serie": "As Crônicas de Nárnia",
      "noticias": [
+      "1757c93fbd23",
       "cfcae674b89c",
       "bc32f32de6a7"
      ]

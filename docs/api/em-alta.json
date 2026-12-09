@@ -1,13 +1,13 @@
 {
- "gerado_em": "2026-12-08T18:11:06-03:00",
+ "gerado_em": "2026-12-09T20:54:46-03:00",
  "dias": [
-  "2026-12-02",
   "2026-12-03",
   "2026-12-04",
   "2026-12-05",
   "2026-12-06",
   "2026-12-07",
-  "2026-12-08"
+  "2026-12-08",
+  "2026-12-09"
  ],
  "termos": [
   {
@@ -17,10 +17,10 @@
    "por_dia": [
     0,
     0,
-    0,
     10,
     7,
     1,
+    0,
     0
    ],
    "novo_hoje": false,
@@ -40,9 +40,9 @@
    ]
   },
   {
-   "termo": "Prêmio Jabuti",
-   "fontes": 4,
-   "mencoes": 4,
+   "termo": "Booker Prize",
+   "fontes": 7,
+   "mencoes": 8,
    "por_dia": [
     1,
     0,
@@ -50,35 +50,153 @@
     0,
     0,
     0,
-    3
+    7
    ],
    "novo_hoje": false,
    "itens": [
-    "b0ab568920b1",
-    "0be5c9d42f19",
-    "57303be4424a",
-    "41fb1dd4f701"
+    "54496694b04a",
+    "05742e6d23fb",
+    "b27d1ba8ccdb",
+    "1dd94b4ac19b",
+    "9c633b04365a",
+    "3d0d0fb7514e",
+    "ba27654c47bd",
+    "ffe768f1d540"
    ]
   },
   {
    "termo": "Nobel de Literatura",
+   "fontes": 7,
+   "mencoes": 8,
+   "por_dia": [
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    4
+   ],
+   "novo_hoje": false,
+   "itens": [
+    "e298b94142e1",
+    "f507de8695fb",
+    "f402a8877d3a",
+    "4e20a8d5478f",
+    "5bde251fde4f",
+    "8108683f809b",
+    "7b37fd30aaff",
+    "4dbc6c5e5203"
+   ]
+  },
+  {
+   "termo": "Bella Campos",
+   "fontes": 7,
+   "mencoes": 7,
+   "por_dia": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    7
+   ],
+   "novo_hoje": true,
+   "itens": [
+    "c4120f99a33e",
+    "cfa542b7486f",
+    "c2ad5331266f",
+    "2eb360ca7342",
+    "1c0f4d79120b",
+    "b6fa8b2fae5f",
+    "6402a0696ea3"
+   ]
+  },
+  {
+   "termo": "Lena Dunham",
+   "fontes": 6,
+   "mencoes": 6,
+   "por_dia": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    6
+   ],
+   "novo_hoje": true,
+   "itens": [
+    "05742e6d23fb",
+    "b27d1ba8ccdb",
+    "98b367121c8e",
+    "9c633b04365a",
+    "7505ab89290b",
+    "ba27654c47bd"
+   ]
+  },
+  {
+   "termo": "Raphael Montes",
    "fontes": 4,
    "mencoes": 4,
    "por_dia": [
     0,
     0,
-    1,
     0,
-    1,
-    1,
+    0,
+    0,
+    0,
+    4
+   ],
+   "novo_hoje": true,
+   "itens": [
+    "c4120f99a33e",
+    "a89ef50d1a80",
+    "b0ea1a689fff",
+    "6402a0696ea3"
+   ]
+  },
+  {
+   "termo": "Lorrie Moore",
+   "fontes": 4,
+   "mencoes": 4,
+   "por_dia": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    4
+   ],
+   "novo_hoje": true,
+   "itens": [
+    "05742e6d23fb",
+    "b27d1ba8ccdb",
+    "7505ab89290b",
+    "3d0d0fb7514e"
+   ]
+  },
+  {
+   "termo": "Prêmio Jabuti",
+   "fontes": 4,
+   "mencoes": 4,
+   "por_dia": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    3,
     1
    ],
    "novo_hoje": false,
    "itens": [
-    "5bde251fde4f",
-    "8108683f809b",
-    "7b37fd30aaff",
-    "4dbc6c5e5203"
+    "031f42458486",
+    "b0ab568920b1",
+    "0be5c9d42f19",
+    "57303be4424a"
    ]
   },
   {
@@ -87,11 +205,11 @@
    "mencoes": 4,
    "por_dia": [
     0,
-    0,
     1,
     1,
     0,
     2,
+    0,
     0
    ],
    "novo_hoje": false,
@@ -109,8 +227,8 @@
    "por_dia": [
     0,
     0,
-    0,
     4,
+    0,
     0,
     0,
     0
@@ -124,55 +242,13 @@
    ]
   },
   {
-   "termo": "Luke Kennard",
-   "fontes": 4,
-   "mencoes": 4,
-   "por_dia": [
-    2,
-    1,
-    0,
-    1,
-    0,
-    0,
-    0
-   ],
-   "novo_hoje": false,
-   "itens": [
-    "7bc9e0e00227",
-    "75b395b614d4",
-    "c1ca2e7cedd0",
-    "69a12449f27c"
-   ]
-  },
-  {
-   "termo": "Conceição Evaristo",
-   "fontes": 4,
-   "mencoes": 4,
-   "por_dia": [
-    1,
-    0,
-    1,
-    2,
-    0,
-    0,
-    0
-   ],
-   "novo_hoje": false,
-   "itens": [
-    "dc58a94acd7f",
-    "6f6de88a5a4e",
-    "c2b6258384a8",
-    "36d001a36000"
-   ]
-  },
-  {
    "termo": "Goodreads Choice Awards",
    "fontes": 4,
    "mencoes": 4,
    "por_dia": [
     0,
-    0,
     4,
+    0,
     0,
     0,
     0,
@@ -187,25 +263,63 @@
    ]
   },
   {
-   "termo": "Senhor dos Anéis",
+   "termo": "Paolla e Emílio Dantas",
    "fontes": 3,
-   "mencoes": 5,
+   "mencoes": 3,
    "por_dia": [
-    3,
     0,
     0,
-    1,
-    1,
     0,
-    0
+    0,
+    0,
+    0,
+    3
    ],
-   "novo_hoje": false,
+   "novo_hoje": true,
    "itens": [
-    "0a43dcbc5ae0",
-    "680e5fdebdc2",
-    "ad461e53bbb6",
-    "2233f2d0eae2",
-    "1d4030344652"
+    "cfa542b7486f",
+    "c2ad5331266f",
+    "2eb360ca7342"
+   ]
+  },
+  {
+   "termo": "Anne Carson",
+   "fontes": 3,
+   "mencoes": 3,
+   "por_dia": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    3
+   ],
+   "novo_hoje": true,
+   "itens": [
+    "56f175644495",
+    "7eca1dcb32db",
+    "0f944f6d4e95"
+   ]
+  },
+  {
+   "termo": "Paolla Oliveira",
+   "fontes": 3,
+   "mencoes": 3,
+   "por_dia": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    3
+   ],
+   "novo_hoje": true,
+   "itens": [
+    "7dcc75a8824a",
+    "b6fa8b2fae5f",
+    "42b261e525fa"
    ]
   },
   {
@@ -214,118 +328,18 @@
    "mencoes": 3,
    "por_dia": [
     0,
-    0,
     1,
     1,
     0,
     0,
-    1
+    1,
+    0
    ],
    "novo_hoje": false,
    "itens": [
     "5bed4b2ad2ae",
     "b7dd19900fc4",
     "822aac0e2688"
-   ]
-  },
-  {
-   "termo": "São Paulo",
-   "fontes": 3,
-   "mencoes": 3,
-   "por_dia": [
-    1,
-    0,
-    0,
-    1,
-    0,
-    1,
-    0
-   ],
-   "novo_hoje": false,
-   "itens": [
-    "5c600fba1b16",
-    "2e6cbb6393c3",
-    "d582a6942a12"
-   ]
-  },
-  {
-   "termo": "Rio de Janeiro",
-   "fontes": 3,
-   "mencoes": 3,
-   "por_dia": [
-    0,
-    1,
-    0,
-    0,
-    1,
-    1,
-    0
-   ],
-   "novo_hoje": false,
-   "itens": [
-    "5c600fba1b16",
-    "b0635ce34b0b",
-    "4a929b6e403b"
-   ]
-  },
-  {
-   "termo": "Biblioteca Pública do Paraná",
-   "fontes": 3,
-   "mencoes": 3,
-   "por_dia": [
-    0,
-    2,
-    0,
-    0,
-    0,
-    1,
-    0
-   ],
-   "novo_hoje": false,
-   "itens": [
-    "51c7d2793fc7",
-    "bd021a66d44a",
-    "fffacebcc856"
-   ]
-  },
-  {
-   "termo": "John Harrison",
-   "fontes": 3,
-   "mencoes": 3,
-   "por_dia": [
-    0,
-    0,
-    1,
-    1,
-    1,
-    0,
-    0
-   ],
-   "novo_hoje": false,
-   "itens": [
-    "640ae00ddd48",
-    "7bc9e0e00227",
-    "7772f6d3147d"
-   ]
-  },
-  {
-   "termo": "Black Bag",
-   "fontes": 3,
-   "mencoes": 3,
-   "por_dia": [
-    2,
-    0,
-    0,
-    1,
-    0,
-    0,
-    0
-   ],
-   "novo_hoje": false,
-   "itens": [
-    "7bc9e0e00227",
-    "c1ca2e7cedd0",
-    "69a12449f27c"
    ]
   }
  ]
