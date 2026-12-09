@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-09T03:00:42-03:00",
+ "gerado_em": "2026-12-09T18:32:08-03:00",
  "fontes": [
   {
    "fonte": "Pelando",
@@ -17,11 +17,29 @@
    "fonte": "Imprensa",
    "ok": true,
    "erro": null,
-   "ofertas": 0
+   "ofertas": 1
   }
  ],
  "total": 48,
  "ofertas": [
+  {
+   "id": "fa93bfd14629",
+   "titulo": "E-book grátis reúne 20 receitas com palmito",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRlR3WmJyeUJMel9OZHVsWkctbkNGWkhvX2pKaWFGeHNZejRwUzR5WGd3eTlHdXdzREdmay15eXRzdW9JQ002SUNDRDlEMU4zQ2hOLUc3RHBtM1JQY1licFl0alVyWWlFTkI0UEVobzJyTkxZWi1wbjB6bkZhaWVTV2FraFdFck1BakVkVDVBWQ?oc=5",
+   "fonte": "www.guairanews.com",
+   "loja": "",
+   "preco": null,
+   "tipo": "imprensa",
+   "nota": "",
+   "postado_em": "2026-12-09T18:25+00:00",
+   "visto_em": "2026-12-09T18:32-03:00",
+   "ultima_vez": "2026-12-09T18:32-03:00",
+   "para_voce": {
+    "pontos": 0,
+    "autores": [],
+    "temas": []
+   }
+  },
   {
    "id": "076a1245fdf7",
    "titulo": "SuperVarejo lança e-book gratuito com guia completo de estratégias e melhores práticas para promoções no supermercado",
@@ -866,24 +884,6 @@
    "postado_em": "2026-11-11T10:02-03:00",
    "visto_em": "2026-11-11T13:55-03:00",
    "ultima_vez": "2026-11-11T13:55-03:00",
-   "para_voce": {
-    "pontos": 0,
-    "autores": [],
-    "temas": []
-   }
-  },
-  {
-   "id": "8d441a19639f",
-   "titulo": "‘Encha Seu Kindle’ é antecipado para esta semana; saiba nova data",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObUxELVJhTzljTExlclBqM0xpcU8zb2F1bUR4SUlpcUlRcWxHcmZiRVVzVWFzVmRKX1hlV09fak5fdk8wS2lmdWw0eU5JZjFRZHBvS1RySHpUczk4ZTFZTmVRejR0WlI0NVdvOTd1YS1LT1ZUdjM3ZER6NVluZ2wza3plUjR5MXF5UE9iSTBn?oc=5",
-   "fonte": "Fast Company Brasil",
-   "loja": "",
-   "preco": null,
-   "tipo": "imprensa",
-   "nota": "",
-   "postado_em": "2026-11-09T08:09+00:00",
-   "visto_em": "2026-11-08T12:49-03:00",
-   "ultima_vez": "2026-11-09T16:57-03:00",
    "para_voce": {
     "pontos": 0,
     "autores": [],
