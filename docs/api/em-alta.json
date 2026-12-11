@@ -1,13 +1,13 @@
 {
- "gerado_em": "2026-12-09T20:54:46-03:00",
+ "gerado_em": "2026-12-10T23:22:35-03:00",
  "dias": [
-  "2026-12-03",
   "2026-12-04",
   "2026-12-05",
   "2026-12-06",
   "2026-12-07",
   "2026-12-08",
-  "2026-12-09"
+  "2026-12-09",
+  "2026-12-10"
  ],
  "termos": [
   {
@@ -16,10 +16,10 @@
    "mencoes": 18,
    "por_dia": [
     0,
-    0,
     10,
     7,
     1,
+    0,
     0,
     0
    ],
@@ -40,28 +40,55 @@
    ]
   },
   {
-   "termo": "Booker Prize",
-   "fontes": 7,
-   "mencoes": 8,
+   "termo": "Academia Brasileira de Letras",
+   "fontes": 10,
+   "mencoes": 10,
    "por_dia": [
+    0,
+    0,
     1,
     0,
     0,
     0,
-    0,
-    0,
-    7
+    9
    ],
    "novo_hoje": false,
    "itens": [
+    "da29f7592dad",
+    "74e45c63af2e",
+    "e0aaad17393d",
+    "79e2e60c4eb4",
+    "65b1ef243be3",
+    "57697687ce90",
+    "67808c78bfa2",
+    "47ab4e69eefa",
+    "e324483c274b",
+    "586b95641c64"
+   ]
+  },
+  {
+   "termo": "Booker Prize",
+   "fontes": 7,
+   "mencoes": 8,
+   "por_dia": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    7,
+    1
+   ],
+   "novo_hoje": false,
+   "itens": [
+    "831f169d90dc",
     "54496694b04a",
     "05742e6d23fb",
     "b27d1ba8ccdb",
     "1dd94b4ac19b",
     "9c633b04365a",
     "3d0d0fb7514e",
-    "ba27654c47bd",
-    "ffe768f1d540"
+    "ba27654c47bd"
    ]
   },
   {
@@ -69,13 +96,13 @@
    "fontes": 7,
    "mencoes": 8,
    "por_dia": [
-    0,
     1,
     0,
     1,
     1,
     1,
-    4
+    4,
+    0
    ],
    "novo_hoje": false,
    "itens": [
@@ -90,6 +117,54 @@
    ]
   },
   {
+   "termo": "Raphael Montes",
+   "fontes": 7,
+   "mencoes": 7,
+   "por_dia": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    4,
+    3
+   ],
+   "novo_hoje": false,
+   "itens": [
+    "6be85c5bcb31",
+    "7a7fa9acecb7",
+    "d2c847992bc9",
+    "c4120f99a33e",
+    "a89ef50d1a80",
+    "b0ea1a689fff",
+    "6402a0696ea3"
+   ]
+  },
+  {
+   "termo": "Lena Dunham",
+   "fontes": 7,
+   "mencoes": 7,
+   "por_dia": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    6,
+    1
+   ],
+   "novo_hoje": false,
+   "itens": [
+    "831f169d90dc",
+    "05742e6d23fb",
+    "b27d1ba8ccdb",
+    "98b367121c8e",
+    "9c633b04365a",
+    "7505ab89290b",
+    "ba27654c47bd"
+   ]
+  },
+  {
    "termo": "Bella Campos",
    "fontes": 7,
    "mencoes": 7,
@@ -99,10 +174,10 @@
     0,
     0,
     0,
-    0,
-    7
+    7,
+    0
    ],
-   "novo_hoje": true,
+   "novo_hoje": false,
    "itens": [
     "c4120f99a33e",
     "cfa542b7486f",
@@ -114,53 +189,53 @@
    ]
   },
   {
-   "termo": "Lena Dunham",
-   "fontes": 6,
-   "mencoes": 6,
+   "termo": "Paolla Oliveira",
+   "fontes": 5,
+   "mencoes": 5,
    "por_dia": [
     0,
     0,
     0,
     0,
     0,
-    0,
-    6
+    3,
+    2
    ],
-   "novo_hoje": true,
+   "novo_hoje": false,
    "itens": [
-    "05742e6d23fb",
-    "b27d1ba8ccdb",
-    "98b367121c8e",
-    "9c633b04365a",
-    "7505ab89290b",
-    "ba27654c47bd"
-   ]
-  },
-  {
-   "termo": "Raphael Montes",
-   "fontes": 4,
-   "mencoes": 4,
-   "por_dia": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    4
-   ],
-   "novo_hoje": true,
-   "itens": [
-    "c4120f99a33e",
-    "a89ef50d1a80",
-    "b0ea1a689fff",
-    "6402a0696ea3"
+    "525f9e04803b",
+    "2e0164518ba6",
+    "7dcc75a8824a",
+    "b6fa8b2fae5f",
+    "42b261e525fa"
    ]
   },
   {
    "termo": "Lorrie Moore",
+   "fontes": 5,
+   "mencoes": 5,
+   "por_dia": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    4,
+    1
+   ],
+   "novo_hoje": false,
+   "itens": [
+    "831f169d90dc",
+    "05742e6d23fb",
+    "b27d1ba8ccdb",
+    "7505ab89290b",
+    "3d0d0fb7514e"
+   ]
+  },
+  {
+   "termo": "Antonio Carlos Secchin",
    "fontes": 4,
-   "mencoes": 4,
+   "mencoes": 5,
    "por_dia": [
     0,
     0,
@@ -168,14 +243,15 @@
     0,
     0,
     0,
-    4
+    5
    ],
    "novo_hoje": true,
    "itens": [
-    "05742e6d23fb",
-    "b27d1ba8ccdb",
-    "7505ab89290b",
-    "3d0d0fb7514e"
+    "da29f7592dad",
+    "dd3582fef13c",
+    "65b1ef243be3",
+    "81239377a1f8",
+    "47ab4e69eefa"
    ]
   },
   {
@@ -187,9 +263,9 @@
     0,
     0,
     0,
-    0,
     3,
-    1
+    1,
+    0
    ],
    "novo_hoje": false,
    "itens": [
@@ -204,11 +280,11 @@
    "fontes": 4,
    "mencoes": 4,
    "por_dia": [
-    0,
     1,
     1,
     0,
     2,
+    0,
     0,
     0
    ],
@@ -226,8 +302,8 @@
    "mencoes": 4,
    "por_dia": [
     0,
-    0,
     4,
+    0,
     0,
     0,
     0,
@@ -246,8 +322,8 @@
    "fontes": 4,
    "mencoes": 4,
    "por_dia": [
-    0,
     4,
+    0,
     0,
     0,
     0,
@@ -263,83 +339,23 @@
    ]
   },
   {
-   "termo": "Paolla e Emílio Dantas",
+   "termo": "Miguel D’Alte",
    "fontes": 3,
    "mencoes": 3,
    "por_dia": [
     0,
     0,
-    0,
-    0,
-    0,
-    0,
-    3
-   ],
-   "novo_hoje": true,
-   "itens": [
-    "cfa542b7486f",
-    "c2ad5331266f",
-    "2eb360ca7342"
-   ]
-  },
-  {
-   "termo": "Anne Carson",
-   "fontes": 3,
-   "mencoes": 3,
-   "por_dia": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    3
-   ],
-   "novo_hoje": true,
-   "itens": [
-    "56f175644495",
-    "7eca1dcb32db",
-    "0f944f6d4e95"
-   ]
-  },
-  {
-   "termo": "Paolla Oliveira",
-   "fontes": 3,
-   "mencoes": 3,
-   "por_dia": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    3
-   ],
-   "novo_hoje": true,
-   "itens": [
-    "7dcc75a8824a",
-    "b6fa8b2fae5f",
-    "42b261e525fa"
-   ]
-  },
-  {
-   "termo": "Michel Houellebecq",
-   "fontes": 3,
-   "mencoes": 3,
-   "por_dia": [
-    0,
-    1,
-    1,
     0,
     0,
     1,
-    0
+    0,
+    2
    ],
    "novo_hoje": false,
    "itens": [
-    "5bed4b2ad2ae",
-    "b7dd19900fc4",
-    "822aac0e2688"
+    "d7faf0d5dc76",
+    "c767cb0e6011",
+    "25c762ac8a85"
    ]
   }
  ]

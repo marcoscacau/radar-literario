@@ -1,14 +1,14 @@
 {
- "gerado_em": "2026-12-09T20:54:46-03:00",
+ "gerado_em": "2026-12-10T23:22:35-03:00",
  "fontes": [
   {
    "id": "rascunho",
    "nome": "Rascunho",
    "grupo": "brasil-portugal",
-   "ok": false,
-   "erro": "HTTPError: HTTP Error 503: Service Unavailable",
-   "itens_no_feed": 0,
-   "novos_hoje": 0
+   "ok": true,
+   "erro": null,
+   "itens_no_feed": 10,
+   "novos_hoje": 1
   },
   {
    "id": "quatrocincoum",
@@ -17,7 +17,7 @@
    "ok": true,
    "erro": null,
    "itens_no_feed": 10,
-   "novos_hoje": 2
+   "novos_hoje": 4
   },
   {
    "id": "folha",
@@ -25,8 +25,8 @@
    "grupo": "brasil-portugal",
    "ok": true,
    "erro": null,
-   "itens_no_feed": 6,
-   "novos_hoje": 2
+   "itens_no_feed": 7,
+   "novos_hoje": 4
   },
   {
    "id": "estadao",
@@ -34,8 +34,8 @@
    "grupo": "brasil-portugal",
    "ok": true,
    "erro": null,
-   "itens_no_feed": 5,
-   "novos_hoje": 4
+   "itens_no_feed": 3,
+   "novos_hoje": 2
   },
   {
    "id": "publico",
@@ -43,8 +43,8 @@
    "grupo": "brasil-portugal",
    "ok": true,
    "erro": null,
-   "itens_no_feed": 1,
-   "novos_hoje": 1
+   "itens_no_feed": 0,
+   "novos_hoje": 0
   },
   {
    "id": "observador",
@@ -61,8 +61,8 @@
    "grupo": "brasil-portugal",
    "ok": true,
    "erro": null,
-   "itens_no_feed": 52,
-   "novos_hoje": 9
+   "itens_no_feed": 49,
+   "novos_hoje": 12
   },
   {
    "id": "gn-mercado-br",
@@ -70,7 +70,7 @@
    "grupo": "brasil-portugal",
    "ok": true,
    "erro": null,
-   "itens_no_feed": 39,
+   "itens_no_feed": 27,
    "novos_hoje": 12
   },
   {
@@ -79,7 +79,7 @@
    "grupo": "brasil-portugal",
    "ok": true,
    "erro": null,
-   "itens_no_feed": 39,
+   "itens_no_feed": 45,
    "novos_hoje": 10
   },
   {
@@ -88,7 +88,7 @@
    "grupo": "brasil-portugal",
    "ok": true,
    "erro": null,
-   "itens_no_feed": 37,
+   "itens_no_feed": 40,
    "novos_hoje": 10
   },
   {
@@ -106,7 +106,7 @@
    "grupo": "brasil-portugal",
    "ok": true,
    "erro": null,
-   "itens_no_feed": 42,
+   "itens_no_feed": 43,
    "novos_hoje": 0
   },
   {
@@ -170,7 +170,7 @@
    "ok": true,
    "erro": null,
    "itens_no_feed": 10,
-   "novos_hoje": 9
+   "novos_hoje": 10
   },
   {
    "id": "guardian",
@@ -178,8 +178,8 @@
    "grupo": "internacional",
    "ok": true,
    "erro": null,
-   "itens_no_feed": 29,
-   "novos_hoje": 4
+   "itens_no_feed": 28,
+   "novos_hoje": 3
   },
   {
    "id": "nyt",
@@ -187,8 +187,8 @@
    "grupo": "internacional",
    "ok": true,
    "erro": null,
-   "itens_no_feed": 38,
-   "novos_hoje": 4
+   "itens_no_feed": 37,
+   "novos_hoje": 6
   },
   {
    "id": "guardian-ciencia",
@@ -206,7 +206,7 @@
    "ok": true,
    "erro": null,
    "itens_no_feed": 20,
-   "novos_hoje": 1
+   "novos_hoje": 0
   },
   {
    "id": "guardian-religiao",
@@ -224,7 +224,7 @@
    "ok": true,
    "erro": null,
    "itens_no_feed": 60,
-   "novos_hoje": 1
+   "novos_hoje": 3
   },
   {
    "id": "ct",
@@ -232,8 +232,8 @@
    "grupo": "internacional",
    "ok": true,
    "erro": null,
-   "itens_no_feed": 2,
-   "novos_hoje": 1
+   "itens_no_feed": 1,
+   "novos_hoje": 0
   },
   {
    "id": "reactor",
@@ -241,8 +241,8 @@
    "grupo": "internacional",
    "ok": true,
    "erro": null,
-   "itens_no_feed": 3,
-   "novos_hoje": 0
+   "itens_no_feed": 6,
+   "novos_hoje": 3
   },
   {
    "id": "gn-estante-en",
@@ -250,7 +250,7 @@
    "grupo": "internacional",
    "ok": true,
    "erro": null,
-   "itens_no_feed": 55,
+   "itens_no_feed": 53,
    "novos_hoje": 8
   },
   {
@@ -260,7 +260,7 @@
    "ok": true,
    "erro": null,
    "itens_no_feed": 15,
-   "novos_hoje": 6
+   "novos_hoje": 3
   },
   {
    "id": "gn-king-en",
@@ -268,8 +268,8 @@
    "grupo": "internacional",
    "ok": true,
    "erro": null,
-   "itens_no_feed": 16,
-   "novos_hoje": 4
+   "itens_no_feed": 17,
+   "novos_hoje": 2
   },
   {
    "id": "parisreview",
@@ -278,7 +278,7 @@
    "ok": true,
    "erro": null,
    "itens_no_feed": 10,
-   "novos_hoje": 1
+   "novos_hoje": 0
   },
   {
    "id": "gn-prizes",
@@ -286,8 +286,8 @@
    "grupo": "internacional",
    "ok": true,
    "erro": null,
-   "itens_no_feed": 23,
-   "novos_hoje": 11
+   "itens_no_feed": 25,
+   "novos_hoje": 5
   },
   {
    "id": "bujo",
@@ -314,7 +314,7 @@
    "ok": true,
    "erro": null,
    "itens_no_feed": 20,
-   "novos_hoje": 0
+   "novos_hoje": 2
   },
   {
    "id": "wellappointed",
@@ -350,7 +350,7 @@
    "ok": true,
    "erro": null,
    "itens_no_feed": 10,
-   "novos_hoje": 1
+   "novos_hoje": 0
   },
   {
    "id": "nesslabs",
@@ -376,8 +376,8 @@
    "grupo": "cadernos",
    "ok": true,
    "erro": null,
-   "itens_no_feed": 8,
-   "novos_hoje": 2
+   "itens_no_feed": 6,
+   "novos_hoje": 1
   },
   {
    "id": "gn-produtividade-pt",
@@ -394,7 +394,7 @@
    "grupo": "cadernos",
    "ok": true,
    "erro": null,
-   "itens_no_feed": 41,
+   "itens_no_feed": 46,
    "novos_hoje": 6
   },
   {
@@ -403,8 +403,8 @@
    "grupo": "cadernos",
    "ok": true,
    "erro": null,
-   "itens_no_feed": 12,
-   "novos_hoje": 1
+   "itens_no_feed": 15,
+   "novos_hoje": 4
   }
  ]
 }

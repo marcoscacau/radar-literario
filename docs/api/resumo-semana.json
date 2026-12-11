@@ -1,55 +1,55 @@
 {
- "gerado_em": "2026-12-09T20:54:46-03:00",
+ "gerado_em": "2026-12-10T23:22:35-03:00",
  "dias": [
+  "2026-12-10",
   "2026-12-09",
   "2026-12-08",
   "2026-12-07",
   "2026-12-06",
   "2026-12-05",
-  "2026-12-04",
-  "2026-12-03"
+  "2026-12-04"
  ],
- "total": 702,
+ "total": 697,
  "por_grupo": {
-  "brasil-portugal": 293,
-  "internacional": 314,
-  "cadernos": 95
+  "cadernos": 91,
+  "internacional": 296,
+  "brasil-portugal": 310
  },
  "temas": [
   {
    "id": "cadernos",
    "nome": "cadernos e produtividade",
-   "noticias": 76
+   "noticias": 70
   },
   {
    "id": "fantasia",
    "nome": "fantasia e ficção científica",
-   "noticias": 24
+   "noticias": 25
   },
   {
    "id": "suspense",
    "nome": "suspense e mistério",
-   "noticias": 14
+   "noticias": 18
   },
   {
    "id": "fe",
    "nome": "fé e teologia",
-   "noticias": 11
+   "noticias": 9
   },
   {
    "id": "mente",
    "nome": "mente e emoções",
-   "noticias": 9
+   "noticias": 8
   },
   {
    "id": "fisica",
    "nome": "física e ciência",
-   "noticias": 4
+   "noticias": 3
   },
   {
    "id": "filosofia",
    "nome": "filosofia",
-   "noticias": 2
+   "noticias": 1
   },
   {
    "id": "russos",
@@ -60,11 +60,15 @@
  "autores": [
   {
    "nome": "J. R. R. Tolkien",
-   "noticias": 38
+   "noticias": 39
   },
   {
    "nome": "Stephen King",
-   "noticias": 19
+   "noticias": 18
+  },
+  {
+   "nome": "Raphael Montes",
+   "noticias": 18
   },
   {
    "nome": "Rebecca Yarros",
@@ -72,11 +76,7 @@
   },
   {
    "nome": "C. S. Lewis",
-   "noticias": 9
-  },
-  {
-   "nome": "Raphael Montes",
-   "noticias": 9
+   "noticias": 12
   },
   {
    "nome": "Dostoiévski",
@@ -84,10 +84,6 @@
   },
   {
    "nome": "Dan Brown",
-   "noticias": 3
-  },
-  {
-   "nome": "Augusto Cury",
    "noticias": 2
   },
   {
@@ -97,39 +93,43 @@
   {
    "nome": "Franz Kafka",
    "noticias": 1
+  },
+  {
+   "nome": "Augusto Cury",
+   "noticias": 1
   }
  ],
  "em_alta": [
   "Miriam Leitão",
+  "Academia Brasileira de Letras",
   "Booker Prize",
   "Nobel de Literatura",
-  "Bella Campos",
-  "Lena Dunham"
+  "Raphael Montes"
  ],
  "subindo": [
   {
-   "termo": "Bella Campos",
-   "ultimos_3_dias": 7,
-   "antes": 0
-  },
-  {
-   "termo": "Booker Prize",
-   "ultimos_3_dias": 7,
+   "termo": "Academia Brasileira de Letras",
+   "ultimos_3_dias": 9,
    "antes": 1
   },
   {
-   "termo": "Lena Dunham",
-   "ultimos_3_dias": 6,
+   "termo": "Booker Prize",
+   "ultimos_3_dias": 8,
    "antes": 0
   },
   {
-   "termo": "Nobel de Literatura",
-   "ultimos_3_dias": 6,
-   "antes": 2
+   "termo": "Raphael Montes",
+   "ultimos_3_dias": 7,
+   "antes": 0
   },
   {
-   "termo": "Raphael Montes",
-   "ultimos_3_dias": 4,
+   "termo": "Lena Dunham",
+   "ultimos_3_dias": 7,
+   "antes": 0
+  },
+  {
+   "termo": "Bella Campos",
+   "ultimos_3_dias": 7,
    "antes": 0
   }
  ],

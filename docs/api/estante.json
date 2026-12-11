@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-09T20:54:46-03:00",
+ "gerado_em": "2026-12-10T23:22:35-03:00",
  "autores": [
   {
    "nome": "Rebecca Yarros",
@@ -188,6 +188,11 @@
   {
    "nome": "Raphael Montes",
    "noticias": [
+    "6be85c5bcb31",
+    "368f4d419594",
+    "7a7fa9acecb7",
+    "5110e5e2d72a",
+    "d2c847992bc9",
     "c4120f99a33e",
     "47a7463fc609",
     "a89ef50d1a80",
@@ -243,6 +248,14 @@
      "titulo": "A Estranha na Cama",
      "ano": 2026,
      "noticias": [
+      "525f9e04803b",
+      "2e0164518ba6",
+      "aecdae4eb659",
+      "368f4d419594",
+      "7a7fa9acecb7",
+      "85137e1b8e8b",
+      "5110e5e2d72a",
+      "d2c847992bc9",
       "a89ef50d1a80",
       "e412ea489597",
       "5fe511649b8a",
@@ -256,6 +269,8 @@
   {
    "nome": "Stephen King",
    "noticias": [
+    "05bc9a347ede",
+    "1e6eb7b404e5",
     "cc66c1defa5f",
     "07f9e759b8bb",
     "fec1176e3ca6",
@@ -271,10 +286,7 @@
     "5a2c6d5e0fdc",
     "47cc10d3a513",
     "b077549bc2bc",
-    "c00ba232a891",
-    "372da8b3600f",
-    "115f43ed1d19",
-    "c409f0ebd094"
+    "c00ba232a891"
    ],
    "livros": [
     {
@@ -462,7 +474,9 @@
      "titulo": "Four Past Midnight",
      "ano": 1990,
      "pt": "Depois da Meia-Noite",
-     "noticias": []
+     "noticias": [
+      "1e6eb7b404e5"
+     ]
     },
     {
      "titulo": "The Waste Lands",
@@ -807,7 +821,9 @@
   },
   {
    "nome": "C. S. Lewis",
-   "noticias": [],
+   "noticias": [
+    "8de8cdd1b811"
+   ],
    "livros": [
     {
      "titulo": "Spirits in Bondage",
