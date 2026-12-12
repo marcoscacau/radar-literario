@@ -1,13 +1,13 @@
 {
- "gerado_em": "2026-12-10T23:22:35-03:00",
+ "gerado_em": "2026-12-11T23:12:29-03:00",
  "dias": [
-  "2026-12-04",
   "2026-12-05",
   "2026-12-06",
   "2026-12-07",
   "2026-12-08",
   "2026-12-09",
-  "2026-12-10"
+  "2026-12-10",
+  "2026-12-11"
  ],
  "termos": [
   {
@@ -15,10 +15,10 @@
    "fontes": 18,
    "mencoes": 18,
    "por_dia": [
-    0,
     10,
     7,
     1,
+    0,
     0,
     0,
     0
@@ -40,17 +40,46 @@
    ]
   },
   {
+   "termo": "Prêmio Oceanos",
+   "fontes": 13,
+   "mencoes": 13,
+   "por_dia": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    12
+   ],
+   "novo_hoje": false,
+   "itens": [
+    "d95731fdd0b9",
+    "ccadc5ab521f",
+    "c63d2a50d3fc",
+    "995565b156ff",
+    "0234abfd7ddd",
+    "5770e197fe73",
+    "a57947d11acf",
+    "d3b5c8d385b6",
+    "f8e7a44ea5b7",
+    "841122c4301f",
+    "3101805412cb",
+    "188b314f9df4"
+   ]
+  },
+  {
    "termo": "Academia Brasileira de Letras",
    "fontes": 10,
    "mencoes": 10,
    "por_dia": [
     0,
-    0,
     1,
     0,
     0,
     0,
-    9
+    9,
+    0
    ],
    "novo_hoje": false,
    "itens": [
@@ -67,20 +96,47 @@
    ]
   },
   {
-   "termo": "Booker Prize",
-   "fontes": 7,
-   "mencoes": 8,
+   "termo": "Sobrinho do Mago",
+   "fontes": 8,
+   "mencoes": 9,
    "por_dia": [
     0,
     0,
     0,
     0,
+    1,
+    0,
+    8
+   ],
+   "novo_hoje": false,
+   "itens": [
+    "951c89fd4436",
+    "5bb2cbe85998",
+    "9abe088f9338",
+    "cef252b11f5a",
+    "ed326b6ccab3",
+    "d480753d0f83",
+    "807738fe44c8",
+    "d47a7ab2e998",
+    "1757c93fbd23"
+   ]
+  },
+  {
+   "termo": "Booker Prize",
+   "fontes": 8,
+   "mencoes": 9,
+   "por_dia": [
+    0,
+    0,
+    0,
     0,
     7,
+    1,
     1
    ],
    "novo_hoje": false,
    "itens": [
+    "c928d418e5ae",
     "831f169d90dc",
     "54496694b04a",
     "05742e6d23fb",
@@ -96,24 +152,97 @@
    "fontes": 7,
    "mencoes": 8,
    "por_dia": [
-    1,
     0,
     1,
     1,
     1,
     4,
-    0
+    0,
+    1
    ],
    "novo_hoje": false,
    "itens": [
+    "2123974f042f",
     "e298b94142e1",
     "f507de8695fb",
     "f402a8877d3a",
     "4e20a8d5478f",
     "5bde251fde4f",
     "8108683f809b",
-    "7b37fd30aaff",
-    "4dbc6c5e5203"
+    "7b37fd30aaff"
+   ]
+  },
+  {
+   "termo": "Bella Campos",
+   "fontes": 7,
+   "mencoes": 8,
+   "por_dia": [
+    0,
+    0,
+    0,
+    0,
+    7,
+    0,
+    1
+   ],
+   "novo_hoje": false,
+   "itens": [
+    "e9dafbe51f5c",
+    "c4120f99a33e",
+    "cfa542b7486f",
+    "c2ad5331266f",
+    "2eb360ca7342",
+    "1c0f4d79120b",
+    "b6fa8b2fae5f",
+    "6402a0696ea3"
+   ]
+  },
+  {
+   "termo": "Greta Gerwig",
+   "fontes": 7,
+   "mencoes": 7,
+   "por_dia": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    6
+   ],
+   "novo_hoje": false,
+   "itens": [
+    "951c89fd4436",
+    "b17e2642a379",
+    "6237ce2e2e72",
+    "9afb02ac67af",
+    "d480753d0f83",
+    "d47a7ab2e998",
+    "3610f65cbafa"
+   ]
+  },
+  {
+   "termo": "Paolla Oliveira",
+   "fontes": 7,
+   "mencoes": 7,
+   "por_dia": [
+    0,
+    0,
+    0,
+    0,
+    3,
+    2,
+    2
+   ],
+   "novo_hoje": false,
+   "itens": [
+    "a86209e3b8e8",
+    "e9dafbe51f5c",
+    "525f9e04803b",
+    "2e0164518ba6",
+    "7dcc75a8824a",
+    "b6fa8b2fae5f",
+    "42b261e525fa"
    ]
   },
   {
@@ -125,9 +254,9 @@
     0,
     0,
     0,
-    0,
     4,
-    3
+    3,
+    0
    ],
    "novo_hoje": false,
    "itens": [
@@ -149,9 +278,9 @@
     0,
     0,
     0,
-    0,
     6,
-    1
+    1,
+    0
    ],
    "novo_hoje": false,
    "itens": [
@@ -165,66 +294,44 @@
    ]
   },
   {
-   "termo": "Bella Campos",
-   "fontes": 7,
-   "mencoes": 7,
+   "termo": "Edimilson de Almeida Pereira",
+   "fontes": 6,
+   "mencoes": 6,
    "por_dia": [
     0,
     0,
     0,
     0,
     0,
-    7,
-    0
+    0,
+    6
    ],
-   "novo_hoje": false,
+   "novo_hoje": true,
    "itens": [
-    "c4120f99a33e",
-    "cfa542b7486f",
-    "c2ad5331266f",
-    "2eb360ca7342",
-    "1c0f4d79120b",
-    "b6fa8b2fae5f",
-    "6402a0696ea3"
-   ]
-  },
-  {
-   "termo": "Paolla Oliveira",
-   "fontes": 5,
-   "mencoes": 5,
-   "por_dia": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    3,
-    2
-   ],
-   "novo_hoje": false,
-   "itens": [
-    "525f9e04803b",
-    "2e0164518ba6",
-    "7dcc75a8824a",
-    "b6fa8b2fae5f",
-    "42b261e525fa"
+    "d95731fdd0b9",
+    "995565b156ff",
+    "0234abfd7ddd",
+    "dc7a96191beb",
+    "188b314f9df4",
+    "8a6911023068"
    ]
   },
   {
    "termo": "Lorrie Moore",
-   "fontes": 5,
-   "mencoes": 5,
+   "fontes": 6,
+   "mencoes": 6,
    "por_dia": [
-    0,
     0,
     0,
     0,
     0,
     4,
+    1,
     1
    ],
    "novo_hoje": false,
    "itens": [
+    "c928d418e5ae",
     "831f169d90dc",
     "05742e6d23fb",
     "b27d1ba8ccdb",
@@ -242,10 +349,10 @@
     0,
     0,
     0,
-    0,
-    5
+    5,
+    0
    ],
-   "novo_hoje": true,
+   "novo_hoje": false,
    "itens": [
     "da29f7592dad",
     "dd3582fef13c",
@@ -255,7 +362,7 @@
    ]
   },
   {
-   "termo": "Prêmio Jabuti",
+   "termo": "Porte Étoile",
    "fontes": 4,
    "mencoes": 4,
    "por_dia": [
@@ -263,99 +370,16 @@
     0,
     0,
     0,
-    3,
-    1,
-    0
+    0,
+    0,
+    4
    ],
-   "novo_hoje": false,
+   "novo_hoje": true,
    "itens": [
-    "031f42458486",
-    "b0ab568920b1",
-    "0be5c9d42f19",
-    "57303be4424a"
-   ]
-  },
-  {
-   "termo": "Último Pistoleiro",
-   "fontes": 4,
-   "mencoes": 4,
-   "por_dia": [
-    1,
-    1,
-    0,
-    2,
-    0,
-    0,
-    0
-   ],
-   "novo_hoje": false,
-   "itens": [
-    "f8be9439d119",
-    "fadad05d12fe",
-    "67f9abae4f0e",
-    "b077549bc2bc"
-   ]
-  },
-  {
-   "termo": "Globo e GloboNews",
-   "fontes": 4,
-   "mencoes": 4,
-   "por_dia": [
-    0,
-    4,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "novo_hoje": false,
-   "itens": [
-    "0ea607a7053d",
-    "f98fa9d15e8e",
-    "01b2d527c184",
-    "616a1330f0bd"
-   ]
-  },
-  {
-   "termo": "Goodreads Choice Awards",
-   "fontes": 4,
-   "mencoes": 4,
-   "por_dia": [
-    4,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "novo_hoje": false,
-   "itens": [
-    "80c27dd7c978",
-    "b9b16bcbe4c5",
-    "ab16c0331299",
-    "7897b3cc802a"
-   ]
-  },
-  {
-   "termo": "Miguel D’Alte",
-   "fontes": 3,
-   "mencoes": 3,
-   "por_dia": [
-    0,
-    0,
-    0,
-    0,
-    1,
-    0,
-    2
-   ],
-   "novo_hoje": false,
-   "itens": [
-    "d7faf0d5dc76",
-    "c767cb0e6011",
-    "25c762ac8a85"
+    "3101805412cb",
+    "dc7a96191beb",
+    "188b314f9df4",
+    "8a6911023068"
    ]
   }
  ]

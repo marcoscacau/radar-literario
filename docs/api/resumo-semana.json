@@ -1,93 +1,88 @@
 {
- "gerado_em": "2026-12-10T23:22:35-03:00",
+ "gerado_em": "2026-12-11T23:12:29-03:00",
  "dias": [
+  "2026-12-11",
   "2026-12-10",
   "2026-12-09",
   "2026-12-08",
   "2026-12-07",
   "2026-12-06",
-  "2026-12-05",
-  "2026-12-04"
+  "2026-12-05"
  ],
- "total": 697,
+ "total": 698,
  "por_grupo": {
-  "cadernos": 91,
-  "internacional": 296,
-  "brasil-portugal": 310
+  "brasil-portugal": 320,
+  "cadernos": 85,
+  "internacional": 293
  },
  "temas": [
   {
    "id": "cadernos",
    "nome": "cadernos e produtividade",
-   "noticias": 70
+   "noticias": 66
   },
   {
    "id": "fantasia",
    "nome": "fantasia e ficção científica",
-   "noticias": 25
+   "noticias": 27
   },
   {
    "id": "suspense",
    "nome": "suspense e mistério",
-   "noticias": 18
+   "noticias": 17
   },
   {
    "id": "fe",
    "nome": "fé e teologia",
-   "noticias": 9
+   "noticias": 10
   },
   {
    "id": "mente",
    "nome": "mente e emoções",
-   "noticias": 8
+   "noticias": 7
   },
   {
    "id": "fisica",
    "nome": "física e ciência",
-   "noticias": 3
+   "noticias": 2
   },
   {
    "id": "filosofia",
    "nome": "filosofia",
-   "noticias": 1
-  },
-  {
-   "id": "russos",
-   "nome": "literatura russa",
    "noticias": 1
   }
  ],
  "autores": [
   {
    "nome": "J. R. R. Tolkien",
-   "noticias": 39
+   "noticias": 38
+  },
+  {
+   "nome": "C. S. Lewis",
+   "noticias": 27
+  },
+  {
+   "nome": "Raphael Montes",
+   "noticias": 19
   },
   {
    "nome": "Stephen King",
    "noticias": 18
   },
   {
-   "nome": "Raphael Montes",
-   "noticias": 18
-  },
-  {
    "nome": "Rebecca Yarros",
-   "noticias": 13
-  },
-  {
-   "nome": "C. S. Lewis",
    "noticias": 12
   },
   {
    "nome": "Dostoiévski",
-   "noticias": 5
-  },
-  {
-   "nome": "Dan Brown",
-   "noticias": 2
+   "noticias": 4
   },
   {
    "nome": "Tolstói",
+   "noticias": 1
+  },
+  {
+   "nome": "Dan Brown",
    "noticias": 1
   },
   {
@@ -101,46 +96,46 @@
  ],
  "em_alta": [
   "Miriam Leitão",
+  "Prêmio Oceanos",
   "Academia Brasileira de Letras",
-  "Booker Prize",
-  "Nobel de Literatura",
-  "Raphael Montes"
+  "Sobrinho do Mago",
+  "Booker Prize"
  ],
  "subindo": [
+  {
+   "termo": "Prêmio Oceanos",
+   "ultimos_3_dias": 13,
+   "antes": 0
+  },
+  {
+   "termo": "Sobrinho do Mago",
+   "ultimos_3_dias": 9,
+   "antes": 0
+  },
+  {
+   "termo": "Booker Prize",
+   "ultimos_3_dias": 9,
+   "antes": 0
+  },
   {
    "termo": "Academia Brasileira de Letras",
    "ultimos_3_dias": 9,
    "antes": 1
   },
   {
-   "termo": "Booker Prize",
-   "ultimos_3_dias": 8,
-   "antes": 0
-  },
-  {
-   "termo": "Raphael Montes",
-   "ultimos_3_dias": 7,
-   "antes": 0
-  },
-  {
-   "termo": "Lena Dunham",
-   "ultimos_3_dias": 7,
-   "antes": 0
-  },
-  {
    "termo": "Bella Campos",
-   "ultimos_3_dias": 7,
+   "ultimos_3_dias": 8,
    "antes": 0
   }
  ],
  "destaques": [
   "f9213aaf113c",
   "be4be8484803",
-  "cfcae674b89c",
-  "e03895b215d5",
+  "bc7cda837471",
   "fec1176e3ca6",
-  "b9fe7a3dec68",
+  "951c89fd4436",
   "626e2a1a9124",
-  "63ef521b53f2"
+  "e175607707c5",
+  "5a7707658f33"
  ]
 }
