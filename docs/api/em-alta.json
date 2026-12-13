@@ -1,88 +1,90 @@
 {
- "gerado_em": "2026-12-11T23:12:29-03:00",
+ "gerado_em": "2026-12-12T21:56:13-03:00",
  "dias": [
-  "2026-12-05",
   "2026-12-06",
   "2026-12-07",
   "2026-12-08",
   "2026-12-09",
   "2026-12-10",
-  "2026-12-11"
+  "2026-12-11",
+  "2026-12-12"
  ],
  "termos": [
   {
-   "termo": "Miriam Leitão",
-   "fontes": 18,
-   "mencoes": 18,
+   "termo": "Prêmio Oceanos",
+   "fontes": 22,
+   "mencoes": 22,
    "por_dia": [
-    10,
-    7,
+    0,
+    0,
+    0,
+    0,
     1,
-    0,
-    0,
-    0,
-    0
+    12,
+    9
    ],
    "novo_hoje": false,
    "itens": [
-    "64566e4811cb",
-    "a7902eb9ed8a",
-    "2be2bdc6f7f1",
-    "52c9f54155e2",
-    "8f68d25771b7",
-    "0e81086e8988",
-    "a06128c3de95",
-    "e43f190c5859",
-    "adf3e6d269f0",
-    "9a2da94cf126",
-    "0ea607a7053d",
-    "f98fa9d15e8e"
+    "6760441baf13",
+    "70fb78ae0efe",
+    "4d5f57130b94",
+    "c1b0f4fa8784",
+    "93180da7d7c7",
+    "30faf49f1f41",
+    "8456f9605242",
+    "badcb32dba17",
+    "caa57c6714e4",
+    "d95731fdd0b9",
+    "ccadc5ab521f",
+    "c63d2a50d3fc"
    ]
   },
   {
-   "termo": "Prêmio Oceanos",
-   "fontes": 13,
-   "mencoes": 13,
+   "termo": "Sobrinho do Mago",
+   "fontes": 14,
+   "mencoes": 16,
    "por_dia": [
     0,
     0,
     0,
-    0,
-    0,
     1,
-    12
+    0,
+    8,
+    7
    ],
    "novo_hoje": false,
    "itens": [
-    "d95731fdd0b9",
-    "ccadc5ab521f",
-    "c63d2a50d3fc",
-    "995565b156ff",
-    "0234abfd7ddd",
-    "5770e197fe73",
-    "a57947d11acf",
-    "d3b5c8d385b6",
-    "f8e7a44ea5b7",
-    "841122c4301f",
-    "3101805412cb",
-    "188b314f9df4"
+    "802c4c15d7ac",
+    "527c7a3a078b",
+    "85abc2b1c7a3",
+    "b7245fef1d7e",
+    "50427d4210f9",
+    "4ac381cbc305",
+    "ff54458b33fa",
+    "951c89fd4436",
+    "5bb2cbe85998",
+    "9abe088f9338",
+    "cef252b11f5a",
+    "ed326b6ccab3"
    ]
   },
   {
    "termo": "Academia Brasileira de Letras",
-   "fontes": 10,
-   "mencoes": 10,
+   "fontes": 12,
+   "mencoes": 12,
    "por_dia": [
-    0,
     1,
     0,
     0,
     0,
     9,
-    0
+    0,
+    2
    ],
    "novo_hoje": false,
    "itens": [
+    "5365078cd40e",
+    "925b3c9b69d9",
     "da29f7592dad",
     "74e45c63af2e",
     "e0aaad17393d",
@@ -96,29 +98,57 @@
    ]
   },
   {
-   "termo": "Sobrinho do Mago",
-   "fontes": 8,
-   "mencoes": 9,
+   "termo": "Edimilson de Almeida Pereira",
+   "fontes": 10,
+   "mencoes": 10,
    "por_dia": [
     0,
     0,
     0,
     0,
-    1,
     0,
-    8
+    6,
+    4
    ],
    "novo_hoje": false,
    "itens": [
+    "f659739da547",
+    "70fb78ae0efe",
+    "93180da7d7c7",
+    "badcb32dba17",
+    "d95731fdd0b9",
+    "995565b156ff",
+    "0234abfd7ddd",
+    "dc7a96191beb",
+    "188b314f9df4",
+    "8a6911023068"
+   ]
+  },
+  {
+   "termo": "Greta Gerwig",
+   "fontes": 9,
+   "mencoes": 10,
+   "por_dia": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    6,
+    4
+   ],
+   "novo_hoje": false,
+   "itens": [
+    "802c4c15d7ac",
+    "85abc2b1c7a3",
+    "b7245fef1d7e",
+    "1aaf9549aaf3",
     "951c89fd4436",
-    "5bb2cbe85998",
-    "9abe088f9338",
-    "cef252b11f5a",
-    "ed326b6ccab3",
+    "b17e2642a379",
+    "6237ce2e2e72",
+    "9afb02ac67af",
     "d480753d0f83",
-    "807738fe44c8",
-    "d47a7ab2e998",
-    "1757c93fbd23"
+    "d47a7ab2e998"
    ]
   },
   {
@@ -129,10 +159,10 @@
     0,
     0,
     0,
-    0,
     7,
     1,
-    1
+    1,
+    0
    ],
    "novo_hoje": false,
    "itens": [
@@ -148,17 +178,42 @@
    ]
   },
   {
+   "termo": "Miriam Leitão",
+   "fontes": 8,
+   "mencoes": 8,
+   "por_dia": [
+    7,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "novo_hoje": false,
+   "itens": [
+    "64566e4811cb",
+    "a7902eb9ed8a",
+    "2be2bdc6f7f1",
+    "52c9f54155e2",
+    "8f68d25771b7",
+    "0e81086e8988",
+    "a06128c3de95",
+    "e43f190c5859"
+   ]
+  },
+  {
    "termo": "Nobel de Literatura",
    "fontes": 7,
    "mencoes": 8,
    "por_dia": [
-    0,
     1,
     1,
     1,
     4,
     0,
-    1
+    1,
+    0
    ],
    "novo_hoje": false,
    "itens": [
@@ -180,10 +235,10 @@
     0,
     0,
     0,
-    0,
     7,
     0,
-    1
+    1,
+    0
    ],
    "novo_hoje": false,
    "itens": [
@@ -198,30 +253,6 @@
    ]
   },
   {
-   "termo": "Greta Gerwig",
-   "fontes": 7,
-   "mencoes": 7,
-   "por_dia": [
-    1,
-    0,
-    0,
-    0,
-    0,
-    0,
-    6
-   ],
-   "novo_hoje": false,
-   "itens": [
-    "951c89fd4436",
-    "b17e2642a379",
-    "6237ce2e2e72",
-    "9afb02ac67af",
-    "d480753d0f83",
-    "d47a7ab2e998",
-    "3610f65cbafa"
-   ]
-  },
-  {
    "termo": "Paolla Oliveira",
    "fontes": 7,
    "mencoes": 7,
@@ -229,10 +260,10 @@
     0,
     0,
     0,
-    0,
     3,
     2,
-    2
+    2,
+    0
    ],
    "novo_hoje": false,
    "itens": [
@@ -253,9 +284,9 @@
     0,
     0,
     0,
-    0,
     4,
     3,
+    0,
     0
    ],
    "novo_hoje": false,
@@ -277,9 +308,9 @@
     0,
     0,
     0,
-    0,
     6,
     1,
+    0,
     0
    ],
    "novo_hoje": false,
@@ -294,26 +325,27 @@
    ]
   },
   {
-   "termo": "Edimilson de Almeida Pereira",
+   "termo": "Antonio Carlos Secchin",
    "fontes": 6,
-   "mencoes": 6,
+   "mencoes": 7,
    "por_dia": [
     0,
     0,
     0,
     0,
+    5,
     0,
-    0,
-    6
+    2
    ],
-   "novo_hoje": true,
+   "novo_hoje": false,
    "itens": [
-    "d95731fdd0b9",
-    "995565b156ff",
-    "0234abfd7ddd",
-    "dc7a96191beb",
-    "188b314f9df4",
-    "8a6911023068"
+    "5365078cd40e",
+    "925b3c9b69d9",
+    "da29f7592dad",
+    "dd3582fef13c",
+    "65b1ef243be3",
+    "81239377a1f8",
+    "47ab4e69eefa"
    ]
   },
   {
@@ -324,10 +356,10 @@
     0,
     0,
     0,
-    0,
     4,
     1,
-    1
+    1,
+    0
    ],
    "novo_hoje": false,
    "itens": [
@@ -340,8 +372,8 @@
    ]
   },
   {
-   "termo": "Antonio Carlos Secchin",
-   "fontes": 4,
+   "termo": "Porte Étoile",
+   "fontes": 5,
    "mencoes": 5,
    "por_dia": [
     0,
@@ -349,33 +381,12 @@
     0,
     0,
     0,
-    5,
-    0
+    4,
+    1
    ],
    "novo_hoje": false,
    "itens": [
-    "da29f7592dad",
-    "dd3582fef13c",
-    "65b1ef243be3",
-    "81239377a1f8",
-    "47ab4e69eefa"
-   ]
-  },
-  {
-   "termo": "Porte Étoile",
-   "fontes": 4,
-   "mencoes": 4,
-   "por_dia": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    4
-   ],
-   "novo_hoje": true,
-   "itens": [
+    "c1b0f4fa8784",
     "3101805412cb",
     "dc7a96191beb",
     "188b314f9df4",

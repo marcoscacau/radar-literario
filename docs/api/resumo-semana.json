@@ -1,30 +1,30 @@
 {
- "gerado_em": "2026-12-11T23:12:29-03:00",
+ "gerado_em": "2026-12-12T21:56:13-03:00",
  "dias": [
+  "2026-12-12",
   "2026-12-11",
   "2026-12-10",
   "2026-12-09",
   "2026-12-08",
   "2026-12-07",
-  "2026-12-06",
-  "2026-12-05"
+  "2026-12-06"
  ],
- "total": 698,
+ "total": 682,
  "por_grupo": {
-  "brasil-portugal": 320,
-  "cadernos": 85,
-  "internacional": 293
+  "brasil-portugal": 317,
+  "internacional": 279,
+  "cadernos": 86
  },
  "temas": [
   {
    "id": "cadernos",
    "nome": "cadernos e produtividade",
-   "noticias": 66
+   "noticias": 69
   },
   {
    "id": "fantasia",
    "nome": "fantasia e ficção científica",
-   "noticias": 27
+   "noticias": 25
   },
   {
    "id": "suspense",
@@ -34,32 +34,32 @@
   {
    "id": "fe",
    "nome": "fé e teologia",
-   "noticias": 10
+   "noticias": 11
   },
   {
    "id": "mente",
    "nome": "mente e emoções",
-   "noticias": 7
-  },
-  {
-   "id": "fisica",
-   "nome": "física e ciência",
-   "noticias": 2
+   "noticias": 6
   },
   {
    "id": "filosofia",
    "nome": "filosofia",
    "noticias": 1
+  },
+  {
+   "id": "fisica",
+   "nome": "física e ciência",
+   "noticias": 1
   }
  ],
  "autores": [
   {
-   "nome": "J. R. R. Tolkien",
-   "noticias": 38
+   "nome": "C. S. Lewis",
+   "noticias": 36
   },
   {
-   "nome": "C. S. Lewis",
-   "noticias": 27
+   "nome": "J. R. R. Tolkien",
+   "noticias": 31
   },
   {
    "nome": "Raphael Montes",
@@ -71,15 +71,15 @@
   },
   {
    "nome": "Rebecca Yarros",
-   "noticias": 12
+   "noticias": 13
   },
   {
    "nome": "Dostoiévski",
-   "noticias": 4
+   "noticias": 2
   },
   {
    "nome": "Tolstói",
-   "noticias": 1
+   "noticias": 2
   },
   {
    "nome": "Dan Brown",
@@ -95,45 +95,45 @@
   }
  ],
  "em_alta": [
-  "Miriam Leitão",
   "Prêmio Oceanos",
-  "Academia Brasileira de Letras",
   "Sobrinho do Mago",
-  "Booker Prize"
+  "Academia Brasileira de Letras",
+  "Edimilson de Almeida Pereira",
+  "Greta Gerwig"
  ],
  "subindo": [
   {
    "termo": "Prêmio Oceanos",
-   "ultimos_3_dias": 13,
+   "ultimos_3_dias": 22,
    "antes": 0
   },
   {
    "termo": "Sobrinho do Mago",
-   "ultimos_3_dias": 9,
-   "antes": 0
-  },
-  {
-   "termo": "Booker Prize",
-   "ultimos_3_dias": 9,
-   "antes": 0
-  },
-  {
-   "termo": "Academia Brasileira de Letras",
-   "ultimos_3_dias": 9,
+   "ultimos_3_dias": 15,
    "antes": 1
   },
   {
-   "termo": "Bella Campos",
-   "ultimos_3_dias": 8,
+   "termo": "Academia Brasileira de Letras",
+   "ultimos_3_dias": 11,
+   "antes": 1
+  },
+  {
+   "termo": "Edimilson de Almeida Pereira",
+   "ultimos_3_dias": 10,
+   "antes": 0
+  },
+  {
+   "termo": "Greta Gerwig",
+   "ultimos_3_dias": 10,
    "antes": 0
   }
  ],
  "destaques": [
   "f9213aaf113c",
   "be4be8484803",
+  "1aaf9549aaf3",
   "bc7cda837471",
   "fec1176e3ca6",
-  "951c89fd4436",
   "626e2a1a9124",
   "e175607707c5",
   "5a7707658f33"
