@@ -1,30 +1,32 @@
 {
- "gerado_em": "2026-12-13T21:35:57-03:00",
+ "gerado_em": "2026-12-15T03:12:57-03:00",
  "dias": [
-  "2026-12-07",
   "2026-12-08",
   "2026-12-09",
   "2026-12-10",
   "2026-12-11",
   "2026-12-12",
-  "2026-12-13"
+  "2026-12-13",
+  "2026-12-15"
  ],
  "termos": [
   {
    "termo": "Prêmio Oceanos",
-   "fontes": 25,
-   "mencoes": 27,
+   "fontes": 26,
+   "mencoes": 29,
    "por_dia": [
-    0,
     0,
     0,
     1,
     12,
     9,
-    5
+    5,
+    2
    ],
    "novo_hoje": false,
    "itens": [
+    "1ece0f26193e",
+    "5aae90cee861",
     "c535b35f9047",
     "381d30150efb",
     "dbf8a8c86ea8",
@@ -34,26 +36,25 @@
     "70fb78ae0efe",
     "4d5f57130b94",
     "c1b0f4fa8784",
-    "93180da7d7c7",
-    "30faf49f1f41",
-    "8456f9605242"
+    "93180da7d7c7"
    ]
   },
   {
    "termo": "Sobrinho do Mago",
    "fontes": 16,
-   "mencoes": 18,
+   "mencoes": 19,
    "por_dia": [
-    0,
     0,
     1,
     0,
     8,
     7,
-    2
+    2,
+    1
    ],
    "novo_hoje": false,
    "itens": [
+    "a8c4f833e471",
     "32628f11fb0d",
     "3d24bde7b9f9",
     "802c4c15d7ac",
@@ -64,25 +65,55 @@
     "4ac381cbc305",
     "ff54458b33fa",
     "951c89fd4436",
-    "5bb2cbe85998",
-    "9abe088f9338"
+    "5bb2cbe85998"
+   ]
+  },
+  {
+   "termo": "Academia Brasileira de Letras",
+   "fontes": 16,
+   "mencoes": 17,
+   "por_dia": [
+    0,
+    0,
+    9,
+    0,
+    2,
+    2,
+    4
+   ],
+   "novo_hoje": false,
+   "itens": [
+    "a3efdadc37ed",
+    "e5d79b15a339",
+    "0a13b54e76f2",
+    "f05099eeafcd",
+    "0eef770ced39",
+    "ad75d1005614",
+    "5365078cd40e",
+    "925b3c9b69d9",
+    "da29f7592dad",
+    "74e45c63af2e",
+    "e0aaad17393d",
+    "79e2e60c4eb4"
    ]
   },
   {
    "termo": "Edimilson de Almeida Pereira",
-   "fontes": 12,
-   "mencoes": 13,
+   "fontes": 13,
+   "mencoes": 15,
    "por_dia": [
-    0,
     0,
     0,
     0,
     6,
     4,
-    3
+    3,
+    2
    ],
    "novo_hoje": false,
    "itens": [
+    "1ece0f26193e",
+    "5aae90cee861",
     "c535b35f9047",
     "381d30150efb",
     "d77dd2d83978",
@@ -92,38 +123,7 @@
     "badcb32dba17",
     "d95731fdd0b9",
     "995565b156ff",
-    "0234abfd7ddd",
-    "dc7a96191beb",
-    "188b314f9df4"
-   ]
-  },
-  {
-   "termo": "Academia Brasileira de Letras",
-   "fontes": 12,
-   "mencoes": 13,
-   "por_dia": [
-    0,
-    0,
-    0,
-    9,
-    0,
-    2,
-    2
-   ],
-   "novo_hoje": false,
-   "itens": [
-    "0eef770ced39",
-    "ad75d1005614",
-    "5365078cd40e",
-    "925b3c9b69d9",
-    "da29f7592dad",
-    "74e45c63af2e",
-    "e0aaad17393d",
-    "79e2e60c4eb4",
-    "65b1ef243be3",
-    "57697687ce90",
-    "67808c78bfa2",
-    "47ab4e69eefa"
+    "0234abfd7ddd"
    ]
   },
   {
@@ -134,10 +134,10 @@
     0,
     0,
     0,
-    0,
     6,
     4,
-    2
+    2,
+    0
    ],
    "novo_hoje": false,
    "itens": [
@@ -156,46 +156,22 @@
    ]
   },
   {
-   "termo": "Nobel de Literatura",
-   "fontes": 8,
-   "mencoes": 9,
-   "por_dia": [
-    1,
-    1,
-    4,
-    0,
-    1,
-    0,
-    2
-   ],
-   "novo_hoje": false,
-   "itens": [
-    "ac720a3a8c93",
-    "7731ffbc6188",
-    "2123974f042f",
-    "e298b94142e1",
-    "f507de8695fb",
-    "f402a8877d3a",
-    "4e20a8d5478f",
-    "5bde251fde4f",
-    "8108683f809b"
-   ]
-  },
-  {
    "termo": "Booker Prize",
-   "fontes": 8,
-   "mencoes": 9,
+   "fontes": 10,
+   "mencoes": 11,
    "por_dia": [
-    0,
     0,
     7,
     1,
     1,
     0,
-    0
+    0,
+    2
    ],
    "novo_hoje": false,
    "itens": [
+    "925f6eabea1e",
+    "50614ae7bee1",
     "c928d418e5ae",
     "831f169d90dc",
     "54496694b04a",
@@ -213,12 +189,12 @@
    "mencoes": 8,
    "por_dia": [
     0,
-    0,
     4,
     3,
     0,
     0,
-    1
+    1,
+    0
    ],
    "novo_hoje": false,
    "itens": [
@@ -233,17 +209,43 @@
    ]
   },
   {
+   "termo": "Nobel de Literatura",
+   "fontes": 7,
+   "mencoes": 9,
+   "por_dia": [
+    1,
+    4,
+    0,
+    1,
+    0,
+    2,
+    1
+   ],
+   "novo_hoje": false,
+   "itens": [
+    "238e0d1803d1",
+    "ac720a3a8c93",
+    "7731ffbc6188",
+    "2123974f042f",
+    "e298b94142e1",
+    "f507de8695fb",
+    "f402a8877d3a",
+    "4e20a8d5478f",
+    "5bde251fde4f"
+   ]
+  },
+  {
    "termo": "Antonio Carlos Secchin",
    "fontes": 7,
    "mencoes": 9,
    "por_dia": [
     0,
     0,
-    0,
     5,
     0,
     2,
-    2
+    2,
+    0
    ],
    "novo_hoje": false,
    "itens": [
@@ -264,10 +266,10 @@
    "mencoes": 8,
    "por_dia": [
     0,
-    0,
     7,
     0,
     1,
+    0,
     0,
     0
    ],
@@ -289,10 +291,10 @@
    "mencoes": 7,
    "por_dia": [
     0,
-    0,
     3,
     2,
     2,
+    0,
     0,
     0
    ],
@@ -313,9 +315,9 @@
    "mencoes": 7,
    "por_dia": [
     0,
-    0,
     6,
     1,
+    0,
     0,
     0,
     0
@@ -339,10 +341,10 @@
     0,
     0,
     0,
-    0,
     4,
     1,
-    1
+    1,
+    0
    ],
    "novo_hoje": false,
    "itens": [
@@ -360,12 +362,12 @@
    "mencoes": 6,
    "por_dia": [
     0,
-    0,
     3,
     0,
     1,
     0,
-    2
+    2,
+    0
    ],
    "novo_hoje": false,
    "itens": [
@@ -383,10 +385,10 @@
    "mencoes": 6,
    "por_dia": [
     0,
-    0,
     4,
     1,
     1,
+    0,
     0,
     0
    ],

@@ -1,81 +1,77 @@
 {
- "gerado_em": "2026-12-13T21:35:57-03:00",
+ "gerado_em": "2026-12-15T03:12:57-03:00",
  "dias": [
+  "2026-12-15",
   "2026-12-13",
   "2026-12-12",
   "2026-12-11",
   "2026-12-10",
   "2026-12-09",
-  "2026-12-08",
-  "2026-12-07"
+  "2026-12-08"
  ],
- "total": 684,
+ "total": 676,
  "por_grupo": {
-  "internacional": 279,
-  "brasil-portugal": 321,
-  "cadernos": 84
+  "cadernos": 86,
+  "internacional": 274,
+  "brasil-portugal": 316
  },
  "temas": [
   {
    "id": "cadernos",
    "nome": "cadernos e produtividade",
-   "noticias": 68
+   "noticias": 70
   },
   {
    "id": "fantasia",
    "nome": "fantasia e ficção científica",
-   "noticias": 23
+   "noticias": 22
   },
   {
    "id": "suspense",
    "nome": "suspense e mistério",
-   "noticias": 16
+   "noticias": 15
   },
   {
    "id": "fe",
    "nome": "fé e teologia",
-   "noticias": 12
+   "noticias": 11
   },
   {
    "id": "mente",
    "nome": "mente e emoções",
-   "noticias": 6
-  },
-  {
-   "id": "filosofia",
-   "nome": "filosofia",
-   "noticias": 1
+   "noticias": 4
   },
   {
    "id": "fisica",
    "nome": "física e ciência",
+   "noticias": 2
+  },
+  {
+   "id": "filosofia",
+   "nome": "filosofia",
    "noticias": 1
   }
  ],
  "autores": [
   {
    "nome": "C. S. Lewis",
-   "noticias": 40
+   "noticias": 43
   },
   {
    "nome": "J. R. R. Tolkien",
-   "noticias": 30
-  },
-  {
-   "nome": "Stephen King",
-   "noticias": 20
+   "noticias": 33
   },
   {
    "nome": "Raphael Montes",
    "noticias": 20
   },
   {
-   "nome": "Rebecca Yarros",
-   "noticias": 12
+   "nome": "Stephen King",
+   "noticias": 14
   },
   {
-   "nome": "Franz Kafka",
-   "noticias": 2
+   "nome": "Rebecca Yarros",
+   "noticias": 10
   },
   {
    "nome": "Dostoiévski",
@@ -86,6 +82,10 @@
    "noticias": 2
   },
   {
+   "nome": "Franz Kafka",
+   "noticias": 1
+  },
+  {
    "nome": "Dan Brown",
    "noticias": 1
   }
@@ -93,45 +93,35 @@
  "em_alta": [
   "Prêmio Oceanos",
   "Sobrinho do Mago",
-  "Edimilson de Almeida Pereira",
   "Academia Brasileira de Letras",
+  "Edimilson de Almeida Pereira",
   "Greta Gerwig"
  ],
  "subindo": [
   {
    "termo": "Prêmio Oceanos",
-   "ultimos_3_dias": 26,
-   "antes": 1
-  },
-  {
-   "termo": "Sobrinho do Mago",
-   "ultimos_3_dias": 17,
-   "antes": 1
+   "ultimos_3_dias": 16,
+   "antes": 13
   },
   {
    "termo": "Edimilson de Almeida Pereira",
-   "ultimos_3_dias": 13,
-   "antes": 0
+   "ultimos_3_dias": 9,
+   "antes": 6
   },
   {
-   "termo": "Greta Gerwig",
-   "ultimos_3_dias": 12,
-   "antes": 0
-  },
-  {
-   "termo": "Porte Étoile",
-   "ultimos_3_dias": 6,
-   "antes": 0
+   "termo": "Sobrinho do Mago",
+   "ultimos_3_dias": 10,
+   "antes": 9
   }
  ],
  "destaques": [
+  "a8770f78bae2",
   "f9213aaf113c",
-  "be4be8484803",
   "1aaf9549aaf3",
   "bc7cda837471",
   "fec1176e3ca6",
   "339a4298bc60",
   "626e2a1a9124",
-  "5658d024eb0c"
+  "925f6eabea1e"
  ]
 }
