@@ -1,14 +1,14 @@
 {
- "gerado_em": "2026-12-16T01:09:06-03:00",
+ "gerado_em": "2026-12-16T16:18:51-03:00",
  "fontes": [
   {
    "id": "rascunho",
    "nome": "Rascunho",
    "grupo": "brasil-portugal",
-   "ok": true,
-   "erro": null,
-   "itens_no_feed": 10,
-   "novos_hoje": 1
+   "ok": false,
+   "erro": "HTTPError: HTTP Error 403: Forbidden",
+   "itens_no_feed": 0,
+   "novos_hoje": 0
   },
   {
    "id": "quatrocincoum",
@@ -25,8 +25,8 @@
    "grupo": "brasil-portugal",
    "ok": true,
    "erro": null,
-   "itens_no_feed": 15,
-   "novos_hoje": 2
+   "itens_no_feed": 9,
+   "novos_hoje": 1
   },
   {
    "id": "estadao",
@@ -34,8 +34,8 @@
    "grupo": "brasil-portugal",
    "ok": true,
    "erro": null,
-   "itens_no_feed": 3,
-   "novos_hoje": 2
+   "itens_no_feed": 2,
+   "novos_hoje": 1
   },
   {
    "id": "publico",
@@ -44,7 +44,7 @@
    "ok": true,
    "erro": null,
    "itens_no_feed": 2,
-   "novos_hoje": 1
+   "novos_hoje": 2
   },
   {
    "id": "observador",
@@ -52,8 +52,8 @@
    "grupo": "brasil-portugal",
    "ok": true,
    "erro": null,
-   "itens_no_feed": 1,
-   "novos_hoje": 1
+   "itens_no_feed": 0,
+   "novos_hoje": 0
   },
   {
    "id": "gn-premios-br",
@@ -61,8 +61,8 @@
    "grupo": "brasil-portugal",
    "ok": true,
    "erro": null,
-   "itens_no_feed": 85,
-   "novos_hoje": 6
+   "itens_no_feed": 66,
+   "novos_hoje": 0
   },
   {
    "id": "gn-mercado-br",
@@ -70,8 +70,8 @@
    "grupo": "brasil-portugal",
    "ok": true,
    "erro": null,
-   "itens_no_feed": 40,
-   "novos_hoje": 5
+   "itens_no_feed": 48,
+   "novos_hoje": 7
   },
   {
    "id": "gn-estante-br",
@@ -79,8 +79,8 @@
    "grupo": "brasil-portugal",
    "ok": true,
    "erro": null,
-   "itens_no_feed": 46,
-   "novos_hoje": 10
+   "itens_no_feed": 45,
+   "novos_hoje": 0
   },
   {
    "id": "gn-acompanhados-br",
@@ -88,8 +88,8 @@
    "grupo": "brasil-portugal",
    "ok": true,
    "erro": null,
-   "itens_no_feed": 43,
-   "novos_hoje": 10
+   "itens_no_feed": 45,
+   "novos_hoje": 0
   },
   {
    "id": "gn-sergipe-eventos",
@@ -107,7 +107,7 @@
    "ok": true,
    "erro": null,
    "itens_no_feed": 46,
-   "novos_hoje": 1
+   "novos_hoje": 0
   },
   {
    "id": "mangue",
@@ -170,7 +170,7 @@
    "ok": true,
    "erro": null,
    "itens_no_feed": 10,
-   "novos_hoje": 7
+   "novos_hoje": 8
   },
   {
    "id": "guardian",
@@ -187,7 +187,7 @@
    "grupo": "internacional",
    "ok": true,
    "erro": null,
-   "itens_no_feed": 30,
+   "itens_no_feed": 29,
    "novos_hoje": 2
   },
   {
@@ -224,7 +224,7 @@
    "ok": true,
    "erro": null,
    "itens_no_feed": 60,
-   "novos_hoje": 0
+   "novos_hoje": 4
   },
   {
    "id": "ct",
@@ -241,8 +241,8 @@
    "grupo": "internacional",
    "ok": true,
    "erro": null,
-   "itens_no_feed": 4,
-   "novos_hoje": 3
+   "itens_no_feed": 5,
+   "novos_hoje": 1
   },
   {
    "id": "gn-estante-en",
@@ -251,7 +251,7 @@
    "ok": true,
    "erro": null,
    "itens_no_feed": 57,
-   "novos_hoje": 8
+   "novos_hoje": 0
   },
   {
    "id": "gn-yarros-en",
@@ -259,7 +259,7 @@
    "grupo": "internacional",
    "ok": true,
    "erro": null,
-   "itens_no_feed": 26,
+   "itens_no_feed": 24,
    "novos_hoje": 3
   },
   {
@@ -268,8 +268,8 @@
    "grupo": "internacional",
    "ok": true,
    "erro": null,
-   "itens_no_feed": 21,
-   "novos_hoje": 6
+   "itens_no_feed": 20,
+   "novos_hoje": 0
   },
   {
    "id": "parisreview",
@@ -286,8 +286,8 @@
    "grupo": "internacional",
    "ok": true,
    "erro": null,
-   "itens_no_feed": 39,
-   "novos_hoje": 8
+   "itens_no_feed": 41,
+   "novos_hoje": 4
   },
   {
    "id": "bujo",
@@ -329,18 +329,18 @@
    "id": "notebookstories",
    "nome": "Notebook Stories",
    "grupo": "cadernos",
-   "ok": true,
-   "erro": null,
-   "itens_no_feed": 5,
-   "novos_hoje": 1
+   "ok": false,
+   "erro": "URLError: <urlopen error timed out>",
+   "itens_no_feed": 0,
+   "novos_hoje": 0
   },
   {
    "id": "calnewport",
    "nome": "Cal Newport",
    "grupo": "cadernos",
-   "ok": true,
-   "erro": null,
-   "itens_no_feed": 8,
+   "ok": false,
+   "erro": "HTTPError: HTTP Error 403: Forbidden",
+   "itens_no_feed": 0,
    "novos_hoje": 0
   },
   {
@@ -350,15 +350,15 @@
    "ok": true,
    "erro": null,
    "itens_no_feed": 10,
-   "novos_hoje": 0
+   "novos_hoje": 1
   },
   {
    "id": "nesslabs",
    "nome": "Ness Labs",
    "grupo": "cadernos",
-   "ok": true,
-   "erro": null,
-   "itens_no_feed": 10,
+   "ok": false,
+   "erro": "URLError: <urlopen error timed out>",
+   "itens_no_feed": 0,
    "novos_hoje": 0
   },
   {
@@ -376,8 +376,8 @@
    "grupo": "cadernos",
    "ok": true,
    "erro": null,
-   "itens_no_feed": 10,
-   "novos_hoje": 0
+   "itens_no_feed": 11,
+   "novos_hoje": 2
   },
   {
    "id": "gn-produtividade-pt",
@@ -386,7 +386,7 @@
    "ok": true,
    "erro": null,
    "itens_no_feed": 1,
-   "novos_hoje": 1
+   "novos_hoje": 0
   },
   {
    "id": "gn-cadernos-en",
@@ -394,8 +394,8 @@
    "grupo": "cadernos",
    "ok": true,
    "erro": null,
-   "itens_no_feed": 45,
-   "novos_hoje": 6
+   "itens_no_feed": 47,
+   "novos_hoje": 0
   },
   {
    "id": "gn-produtividade-en",
@@ -403,8 +403,8 @@
    "grupo": "cadernos",
    "ok": true,
    "erro": null,
-   "itens_no_feed": 14,
-   "novos_hoje": 0
+   "itens_no_feed": 19,
+   "novos_hoje": 5
   }
  ]
 }

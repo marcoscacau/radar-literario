@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-16T01:09:06-03:00",
+ "gerado_em": "2026-12-16T16:18:51-03:00",
  "dias": [
   "2026-12-16",
   "2026-12-15",
@@ -9,22 +9,22 @@
   "2026-12-10",
   "2026-12-09"
  ],
- "total": 668,
+ "total": 717,
  "por_grupo": {
-  "internacional": 267,
-  "brasil-portugal": 318,
-  "cadernos": 83
+  "brasil-portugal": 333,
+  "internacional": 292,
+  "cadernos": 92
  },
  "temas": [
   {
    "id": "cadernos",
    "nome": "cadernos e produtividade",
-   "noticias": 67
+   "noticias": 74
   },
   {
    "id": "fantasia",
    "nome": "fantasia e ficção científica",
-   "noticias": 19
+   "noticias": 20
   },
   {
    "id": "suspense",
@@ -34,7 +34,7 @@
   {
    "id": "fe",
    "nome": "fé e teologia",
-   "noticias": 11
+   "noticias": 14
   },
   {
    "id": "fisica",
@@ -62,11 +62,11 @@
   },
   {
    "nome": "Stephen King",
-   "noticias": 12
+   "noticias": 13
   },
   {
    "nome": "Rebecca Yarros",
-   "noticias": 8
+   "noticias": 9
   },
   {
    "nome": "Dostoiévski",
@@ -98,9 +98,9 @@
   "f9213aaf113c",
   "1aaf9549aaf3",
   "bc7cda837471",
-  "66d22ead3eec",
+  "deb2a567e670",
   "339a4298bc60",
   "626e2a1a9124",
-  "925f6eabea1e"
+  "d1b3a070fae6"
  ]
 }
