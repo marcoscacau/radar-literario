@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-15T03:12:57-03:00",
+ "gerado_em": "2026-12-16T01:09:06-03:00",
  "autores": [
   {
    "nome": "Rebecca Yarros",
@@ -7,9 +7,7 @@
     "12e6d29cf1f0",
     "63ef521b53f2",
     "83c15ebe6ab6",
-    "2581d1245ee3",
-    "de6a6625bc35",
-    "210ac2f931ff"
+    "2581d1245ee3"
    ],
    "livros": [
     {
@@ -152,10 +150,7 @@
      "pt": "Tempestade de Ônix",
      "ano": 2025,
      "serie": "O Empyriano #3",
-     "noticias": [
-      "de6a6625bc35",
-      "210ac2f931ff"
-     ]
+     "noticias": []
     },
     {
      "titulo": "Threshing Day",
@@ -181,6 +176,9 @@
   {
    "nome": "Raphael Montes",
    "noticias": [
+    "a71adc48cb25",
+    "f9834d171f6a",
+    "3d098ea7c3ba",
     "51d3918e572c",
     "6be85c5bcb31",
     "368f4d419594",
@@ -213,7 +211,9 @@
     {
      "titulo": "Jantar Secreto",
      "ano": 2016,
-     "noticias": []
+     "noticias": [
+      "a71adc48cb25"
+     ]
     },
     {
      "titulo": "Bom Dia, Verônica",
@@ -242,6 +242,11 @@
      "titulo": "A Estranha na Cama",
      "ano": 2026,
      "noticias": [
+      "74e82aaa39e3",
+      "96ceb1a45d04",
+      "f9834d171f6a",
+      "c5e9b019c1cd",
+      "3d098ea7c3ba",
       "51d3918e572c",
       "a86209e3b8e8",
       "525f9e04803b",
@@ -275,9 +280,7 @@
     "1b937c8d9691",
     "05bc9a347ede",
     "1e6eb7b404e5",
-    "cc66c1defa5f",
-    "07f9e759b8bb",
-    "fec1176e3ca6"
+    "cc66c1defa5f"
    ],
    "livros": [
     {
@@ -445,9 +448,7 @@
      "titulo": "Misery",
      "pt": "Misery: Louca Obsessão",
      "ano": 1987,
-     "noticias": [
-      "fec1176e3ca6"
-     ]
+     "noticias": []
     },
     {
      "titulo": "The Tommyknockers",
@@ -812,6 +813,9 @@
   {
    "nome": "C. S. Lewis",
    "noticias": [
+    "bf7d7eae7514",
+    "4c4e2fb7ec83",
+    "673268837072",
     "ab14a7bf6462",
     "8de8cdd1b811"
    ],
@@ -862,7 +866,9 @@
      "titulo": "The Screwtape Letters",
      "pt": "Cartas de um Diabo a seu Aprendiz",
      "ano": 1942,
-     "noticias": []
+     "noticias": [
+      "673268837072"
+     ]
     },
     {
      "titulo": "A Preface to Paradise Lost",
@@ -961,6 +967,15 @@
      "ano": 1955,
      "serie": "As Crônicas de Nárnia",
      "noticias": [
+      "bf7d7eae7514",
+      "244e59443057",
+      "5e419140defa",
+      "e4a1e3eac74a",
+      "b7d50afc355b",
+      "1a00b9bc707c",
+      "f1c115f50c6d",
+      "b82b8cb6a5e7",
+      "a715196cc195",
       "a8c4f833e471",
       "32628f11fb0d",
       "3d24bde7b9f9",

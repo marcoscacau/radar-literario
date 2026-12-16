@@ -1,35 +1,35 @@
 {
- "gerado_em": "2026-12-15T03:12:57-03:00",
+ "gerado_em": "2026-12-16T01:09:06-03:00",
  "dias": [
+  "2026-12-16",
   "2026-12-15",
   "2026-12-13",
   "2026-12-12",
   "2026-12-11",
   "2026-12-10",
-  "2026-12-09",
-  "2026-12-08"
+  "2026-12-09"
  ],
- "total": 676,
+ "total": 668,
  "por_grupo": {
-  "cadernos": 86,
-  "internacional": 274,
-  "brasil-portugal": 316
+  "internacional": 267,
+  "brasil-portugal": 318,
+  "cadernos": 83
  },
  "temas": [
   {
    "id": "cadernos",
    "nome": "cadernos e produtividade",
-   "noticias": 70
+   "noticias": 67
   },
   {
    "id": "fantasia",
    "nome": "fantasia e ficção científica",
-   "noticias": 22
+   "noticias": 19
   },
   {
    "id": "suspense",
    "nome": "suspense e mistério",
-   "noticias": 15
+   "noticias": 17
   },
   {
    "id": "fe",
@@ -37,41 +37,36 @@
    "noticias": 11
   },
   {
-   "id": "mente",
-   "nome": "mente e emoções",
-   "noticias": 4
-  },
-  {
    "id": "fisica",
    "nome": "física e ciência",
-   "noticias": 2
+   "noticias": 3
   },
   {
-   "id": "filosofia",
-   "nome": "filosofia",
-   "noticias": 1
+   "id": "mente",
+   "nome": "mente e emoções",
+   "noticias": 3
   }
  ],
  "autores": [
   {
    "nome": "C. S. Lewis",
-   "noticias": 43
+   "noticias": 59
   },
   {
    "nome": "J. R. R. Tolkien",
-   "noticias": 33
+   "noticias": 31
   },
   {
    "nome": "Raphael Montes",
-   "noticias": 20
+   "noticias": 26
   },
   {
    "nome": "Stephen King",
-   "noticias": 14
+   "noticias": 12
   },
   {
    "nome": "Rebecca Yarros",
-   "noticias": 10
+   "noticias": 8
   },
   {
    "nome": "Dostoiévski",
@@ -97,29 +92,13 @@
   "Edimilson de Almeida Pereira",
   "Greta Gerwig"
  ],
- "subindo": [
-  {
-   "termo": "Prêmio Oceanos",
-   "ultimos_3_dias": 16,
-   "antes": 13
-  },
-  {
-   "termo": "Edimilson de Almeida Pereira",
-   "ultimos_3_dias": 9,
-   "antes": 6
-  },
-  {
-   "termo": "Sobrinho do Mago",
-   "ultimos_3_dias": 10,
-   "antes": 9
-  }
- ],
+ "subindo": [],
  "destaques": [
   "a8770f78bae2",
   "f9213aaf113c",
   "1aaf9549aaf3",
   "bc7cda837471",
-  "fec1176e3ca6",
+  "66d22ead3eec",
   "339a4298bc60",
   "626e2a1a9124",
   "925f6eabea1e"
