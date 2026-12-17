@@ -1,35 +1,35 @@
 {
- "gerado_em": "2026-12-16T16:18:51-03:00",
+ "gerado_em": "2026-12-17T12:38:48-03:00",
  "dias": [
+  "2026-12-17",
   "2026-12-16",
   "2026-12-15",
   "2026-12-13",
   "2026-12-12",
   "2026-12-11",
-  "2026-12-10",
-  "2026-12-09"
+  "2026-12-10"
  ],
- "total": 717,
+ "total": 710,
  "por_grupo": {
-  "brasil-portugal": 333,
-  "internacional": 292,
+  "internacional": 286,
+  "brasil-portugal": 332,
   "cadernos": 92
  },
  "temas": [
   {
    "id": "cadernos",
    "nome": "cadernos e produtividade",
-   "noticias": 74
+   "noticias": 75
   },
   {
    "id": "fantasia",
    "nome": "fantasia e ficção científica",
-   "noticias": 20
+   "noticias": 23
   },
   {
    "id": "suspense",
    "nome": "suspense e mistério",
-   "noticias": 17
+   "noticias": 14
   },
   {
    "id": "fe",
@@ -39,49 +39,50 @@
   {
    "id": "fisica",
    "nome": "física e ciência",
-   "noticias": 3
+   "noticias": 4
+  },
+  {
+   "id": "filosofia",
+   "nome": "filosofia",
+   "noticias": 1
   },
   {
    "id": "mente",
    "nome": "mente e emoções",
-   "noticias": 3
+   "noticias": 1
   }
  ],
  "autores": [
   {
    "nome": "C. S. Lewis",
-   "noticias": 59
+   "noticias": 67
   },
   {
    "nome": "J. R. R. Tolkien",
-   "noticias": 31
+   "noticias": 34
   },
   {
    "nome": "Raphael Montes",
-   "noticias": 26
+   "noticias": 17
   },
   {
    "nome": "Stephen King",
-   "noticias": 13
+   "noticias": 14
   },
   {
    "nome": "Rebecca Yarros",
-   "noticias": 9
-  },
-  {
-   "nome": "Dostoiévski",
-   "noticias": 2
-  },
-  {
-   "nome": "Tolstói",
-   "noticias": 2
+   "noticias": 8
   },
   {
    "nome": "Franz Kafka",
+   "noticias": 3
+  },
+  {
+   "nome": "Dostoiévski",
    "noticias": 1
   },
   {
-   "nome": "Dan Brown",
+   "nome": "Tolstói",
    "noticias": 1
   }
  ],
@@ -92,15 +93,26 @@
   "Edimilson de Almeida Pereira",
   "Greta Gerwig"
  ],
- "subindo": [],
+ "subindo": [
+  {
+   "termo": "Meryl Streep",
+   "ultimos_3_dias": 4,
+   "antes": 0
+  },
+  {
+   "termo": "Booker Prize",
+   "ultimos_3_dias": 3,
+   "antes": 2
+  }
+ ],
  "destaques": [
+  "e187d6e41fd7",
+  "7f048b2929bb",
   "a8770f78bae2",
-  "f9213aaf113c",
-  "1aaf9549aaf3",
-  "bc7cda837471",
-  "deb2a567e670",
-  "339a4298bc60",
-  "626e2a1a9124",
-  "d1b3a070fae6"
+  "96ceb1a45d04",
+  "952f1e42b0a9",
+  "9b4d9cd25ab4",
+  "ade5f280a830",
+  "5b67e07d0838"
  ]
 }

@@ -1,30 +1,31 @@
 {
- "gerado_em": "2026-12-16T16:18:51-03:00",
+ "gerado_em": "2026-12-17T12:38:48-03:00",
  "dias": [
-  "2026-12-09",
   "2026-12-10",
   "2026-12-11",
   "2026-12-12",
   "2026-12-13",
   "2026-12-15",
-  "2026-12-16"
+  "2026-12-16",
+  "2026-12-17"
  ],
  "termos": [
   {
    "termo": "Prêmio Oceanos",
-   "fontes": 27,
-   "mencoes": 30,
+   "fontes": 28,
+   "mencoes": 31,
    "por_dia": [
-    0,
     1,
     12,
     9,
     5,
     2,
+    1,
     1
    ],
    "novo_hoje": false,
    "itens": [
+    "a4bf377c6cbc",
     "4c6cb075535a",
     "1ece0f26193e",
     "5aae90cee861",
@@ -35,54 +36,54 @@
     "d36c3fa2867a",
     "6760441baf13",
     "70fb78ae0efe",
-    "4d5f57130b94",
-    "c1b0f4fa8784"
+    "4d5f57130b94"
    ]
   },
   {
    "termo": "Sobrinho do Mago",
-   "fontes": 19,
-   "mencoes": 25,
+   "fontes": 23,
+   "mencoes": 31,
    "por_dia": [
-    1,
     0,
     8,
     7,
     2,
     1,
-    6
+    6,
+    7
    ],
    "novo_hoje": false,
    "itens": [
+    "183538983880",
+    "029db2bd5491",
+    "351bdf9d3203",
+    "e6dd405800eb",
+    "a729782d5755",
+    "c7baa4e28a53",
+    "463bdfe9277c",
     "bf7d7eae7514",
     "e4a1e3eac74a",
     "b7d50afc355b",
     "1a00b9bc707c",
-    "f1c115f50c6d",
-    "b82b8cb6a5e7",
-    "a8c4f833e471",
-    "32628f11fb0d",
-    "3d24bde7b9f9",
-    "802c4c15d7ac",
-    "527c7a3a078b",
-    "85abc2b1c7a3"
+    "f1c115f50c6d"
    ]
   },
   {
    "termo": "Academia Brasileira de Letras",
-   "fontes": 16,
-   "mencoes": 17,
+   "fontes": 17,
+   "mencoes": 18,
    "por_dia": [
-    0,
     9,
     0,
     2,
     2,
     4,
-    0
+    0,
+    1
    ],
    "novo_hoje": false,
    "itens": [
+    "36b4847b1b21",
     "a3efdadc37ed",
     "e5d79b15a339",
     "0a13b54e76f2",
@@ -93,25 +94,25 @@
     "925b3c9b69d9",
     "da29f7592dad",
     "74e45c63af2e",
-    "e0aaad17393d",
-    "79e2e60c4eb4"
+    "e0aaad17393d"
    ]
   },
   {
    "termo": "Edimilson de Almeida Pereira",
-   "fontes": 14,
-   "mencoes": 16,
+   "fontes": 15,
+   "mencoes": 17,
    "por_dia": [
-    0,
     0,
     6,
     4,
     3,
     2,
+    1,
     1
    ],
    "novo_hoje": false,
    "itens": [
+    "a4bf377c6cbc",
     "2fa7f069539c",
     "1ece0f26193e",
     "5aae90cee861",
@@ -122,25 +123,26 @@
     "70fb78ae0efe",
     "93180da7d7c7",
     "badcb32dba17",
-    "d95731fdd0b9",
-    "995565b156ff"
+    "d95731fdd0b9"
    ]
   },
   {
    "termo": "Greta Gerwig",
-   "fontes": 12,
-   "mencoes": 13,
+   "fontes": 14,
+   "mencoes": 15,
    "por_dia": [
-    0,
     0,
     6,
     4,
     2,
     0,
-    1
+    1,
+    2
    ],
    "novo_hoje": false,
    "itens": [
+    "029db2bd5491",
+    "a729782d5755",
     "bd22ab6bd6ae",
     "87abc5a96f49",
     "3d24bde7b9f9",
@@ -150,90 +152,7 @@
     "1aaf9549aaf3",
     "951c89fd4436",
     "b17e2642a379",
-    "6237ce2e2e72",
-    "9afb02ac67af",
-    "d480753d0f83"
-   ]
-  },
-  {
-   "termo": "Booker Prize",
-   "fontes": 10,
-   "mencoes": 11,
-   "por_dia": [
-    7,
-    1,
-    1,
-    0,
-    0,
-    2,
-    0
-   ],
-   "novo_hoje": false,
-   "itens": [
-    "925f6eabea1e",
-    "50614ae7bee1",
-    "c928d418e5ae",
-    "831f169d90dc",
-    "54496694b04a",
-    "05742e6d23fb",
-    "b27d1ba8ccdb",
-    "1dd94b4ac19b",
-    "9c633b04365a",
-    "3d0d0fb7514e",
-    "ba27654c47bd"
-   ]
-  },
-  {
-   "termo": "Raphael Montes",
-   "fontes": 9,
-   "mencoes": 11,
-   "por_dia": [
-    4,
-    3,
-    0,
-    0,
-    1,
-    0,
-    3
-   ],
-   "novo_hoje": false,
-   "itens": [
-    "a71adc48cb25",
-    "f9834d171f6a",
-    "3d098ea7c3ba",
-    "51d3918e572c",
-    "6be85c5bcb31",
-    "7a7fa9acecb7",
-    "d2c847992bc9",
-    "c4120f99a33e",
-    "a89ef50d1a80",
-    "b0ea1a689fff",
-    "6402a0696ea3"
-   ]
-  },
-  {
-   "termo": "Paolla Oliveira",
-   "fontes": 8,
-   "mencoes": 8,
-   "por_dia": [
-    3,
-    2,
-    2,
-    0,
-    0,
-    0,
-    1
-   ],
-   "novo_hoje": false,
-   "itens": [
-    "74e82aaa39e3",
-    "a86209e3b8e8",
-    "e9dafbe51f5c",
-    "525f9e04803b",
-    "2e0164518ba6",
-    "7dcc75a8824a",
-    "b6fa8b2fae5f",
-    "42b261e525fa"
+    "6237ce2e2e72"
    ]
   },
   {
@@ -241,11 +160,11 @@
    "fontes": 7,
    "mencoes": 9,
    "por_dia": [
-    0,
     5,
     0,
     2,
     2,
+    0,
     0,
     0
    ],
@@ -263,78 +182,27 @@
    ]
   },
   {
-   "termo": "Bella Campos",
-   "fontes": 7,
-   "mencoes": 8,
-   "por_dia": [
-    7,
-    0,
-    1,
-    0,
-    0,
-    0,
-    0
-   ],
-   "novo_hoje": false,
-   "itens": [
-    "e9dafbe51f5c",
-    "c4120f99a33e",
-    "cfa542b7486f",
-    "c2ad5331266f",
-    "2eb360ca7342",
-    "1c0f4d79120b",
-    "b6fa8b2fae5f",
-    "6402a0696ea3"
-   ]
-  },
-  {
-   "termo": "Lena Dunham",
+   "termo": "Raphael Montes",
    "fontes": 7,
    "mencoes": 7,
    "por_dia": [
-    6,
+    3,
+    0,
+    0,
     1,
     0,
-    0,
-    0,
-    0,
+    3,
     0
    ],
    "novo_hoje": false,
    "itens": [
-    "831f169d90dc",
-    "05742e6d23fb",
-    "b27d1ba8ccdb",
-    "98b367121c8e",
-    "9c633b04365a",
-    "7505ab89290b",
-    "ba27654c47bd"
-   ]
-  },
-  {
-   "termo": "Nobel de Literatura",
-   "fontes": 6,
-   "mencoes": 9,
-   "por_dia": [
-    4,
-    0,
-    1,
-    0,
-    2,
-    1,
-    1
-   ],
-   "novo_hoje": false,
-   "itens": [
-    "cdfebb4e5af3",
-    "238e0d1803d1",
-    "ac720a3a8c93",
-    "7731ffbc6188",
-    "2123974f042f",
-    "e298b94142e1",
-    "f507de8695fb",
-    "f402a8877d3a",
-    "4e20a8d5478f"
+    "a71adc48cb25",
+    "f9834d171f6a",
+    "3d098ea7c3ba",
+    "51d3918e572c",
+    "6be85c5bcb31",
+    "7a7fa9acecb7",
+    "d2c847992bc9"
    ]
   },
   {
@@ -343,10 +211,10 @@
    "mencoes": 6,
    "por_dia": [
     0,
-    0,
     4,
     1,
     1,
+    0,
     0,
     0
    ],
@@ -361,35 +229,121 @@
    ]
   },
   {
-   "termo": "Anne Carson",
-   "fontes": 6,
+   "termo": "Nobel de Literatura",
+   "fontes": 5,
    "mencoes": 6,
    "por_dia": [
-    3,
+    0,
+    1,
+    0,
+    2,
+    1,
+    1,
+    1
+   ],
+   "novo_hoje": false,
+   "itens": [
+    "6d315fbd9b2a",
+    "cdfebb4e5af3",
+    "238e0d1803d1",
+    "ac720a3a8c93",
+    "7731ffbc6188",
+    "2123974f042f"
+   ]
+  },
+  {
+   "termo": "Booker Prize",
+   "fontes": 5,
+   "mencoes": 5,
+   "por_dia": [
+    1,
+    1,
+    0,
+    0,
+    2,
+    0,
+    1
+   ],
+   "novo_hoje": false,
+   "itens": [
+    "0c1f478698f4",
+    "925f6eabea1e",
+    "50614ae7bee1",
+    "c928d418e5ae",
+    "831f169d90dc"
+   ]
+  },
+  {
+   "termo": "Paolla Oliveira",
+   "fontes": 5,
+   "mencoes": 5,
+   "por_dia": [
+    2,
+    2,
+    0,
+    0,
+    0,
+    1,
+    0
+   ],
+   "novo_hoje": false,
+   "itens": [
+    "74e82aaa39e3",
+    "a86209e3b8e8",
+    "e9dafbe51f5c",
+    "525f9e04803b",
+    "2e0164518ba6"
+   ]
+  },
+  {
+   "termo": "Meryl Streep",
+   "fontes": 4,
+   "mencoes": 4,
+   "por_dia": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    2
+   ],
+   "novo_hoje": false,
+   "itens": [
+    "572d274429d1",
+    "c7baa4e28a53",
+    "fd814ac67091",
+    "bd22ab6bd6ae"
+   ]
+  },
+  {
+   "termo": "Anne Carson",
+   "fontes": 4,
+   "mencoes": 4,
+   "por_dia": [
     0,
     1,
     0,
     2,
     0,
-    0
+    0,
+    1
    ],
    "novo_hoje": false,
    "itens": [
+    "6d315fbd9b2a",
     "45539c1d8c1c",
     "ac720a3a8c93",
-    "2123974f042f",
-    "56f175644495",
-    "7eca1dcb32db",
-    "0f944f6d4e95"
+    "2123974f042f"
    ]
   },
   {
-   "termo": "Lorrie Moore",
-   "fontes": 6,
-   "mencoes": 6,
+   "termo": "Judite Canha Fernandes",
+   "fontes": 4,
+   "mencoes": 4,
    "por_dia": [
-    4,
-    1,
+    0,
+    3,
     1,
     0,
     0,
@@ -398,12 +352,31 @@
    ],
    "novo_hoje": false,
    "itens": [
-    "c928d418e5ae",
-    "831f169d90dc",
-    "05742e6d23fb",
-    "b27d1ba8ccdb",
-    "7505ab89290b",
-    "3d0d0fb7514e"
+    "f659739da547",
+    "dc7a96191beb",
+    "188b314f9df4",
+    "8a6911023068"
+   ]
+  },
+  {
+   "termo": "Crônicas de Nárnia",
+   "fontes": 3,
+   "mencoes": 4,
+   "por_dia": [
+    0,
+    2,
+    1,
+    0,
+    1,
+    0,
+    0
+   ],
+   "novo_hoje": false,
+   "itens": [
+    "af0f6bbfca30",
+    "527c7a3a078b",
+    "5bb2cbe85998",
+    "9abe088f9338"
    ]
   }
  ]
