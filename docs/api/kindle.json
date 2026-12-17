@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-16T16:34:39-03:00",
+ "gerado_em": "2026-12-16T22:52:43-03:00",
  "fontes": [
   {
    "fonte": "Pelando",
@@ -15,9 +15,9 @@
   },
   {
    "fonte": "Imprensa",
-   "ok": false,
-   "erro": "HTTPError: HTTP Error 503: Service Unavailable",
-   "ofertas": 0
+   "ok": true,
+   "erro": null,
+   "ofertas": 1
   }
  ],
  "total": 29,
@@ -33,7 +33,7 @@
    "nota": "",
    "postado_em": "2026-12-14T20:40+00:00",
    "visto_em": "2026-12-15T03:13-03:00",
-   "ultima_vez": "2026-12-16T16:19-03:00",
+   "ultima_vez": "2026-12-16T22:52-03:00",
    "para_voce": {
     "pontos": 0,
     "autores": [],
