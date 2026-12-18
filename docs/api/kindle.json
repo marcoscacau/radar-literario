@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-18T02:45:51-03:00",
+ "gerado_em": "2026-12-18T10:12:22-03:00",
  "fontes": [
   {
    "fonte": "Pelando",
@@ -17,11 +17,29 @@
    "fonte": "Imprensa",
    "ok": true,
    "erro": null,
-   "ofertas": 1
+   "ofertas": 2
   }
  ],
- "total": 28,
+ "total": 29,
  "ofertas": [
+  {
+   "id": "c605694518d6",
+   "titulo": "Nestlé leva receitas de Natal ao ChatGPT com assistente de IA e e-book grátis",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSjYyTFAyb1F2ZFo4SGtzR1BnQTQtc1BIMnoxN0FYT2t6eEc2ekZmU19pOHozbm81dXQwVlNlbWNVcExTMlZYc2NSS284Y3FtRXNwUmVsY3RJbm12VjNOX28zVDY1aUtYSTJCVVZGR2FzbXVILUVMQkZOMWJKbXVQYVk4TFRBU0pNWXc?oc=5",
+   "fonte": "Portal G",
+   "loja": "",
+   "preco": null,
+   "tipo": "imprensa",
+   "nota": "",
+   "postado_em": "2026-12-18T12:55+00:00",
+   "visto_em": "2026-12-18T10:12-03:00",
+   "ultima_vez": "2026-12-18T10:12-03:00",
+   "para_voce": {
+    "pontos": 0,
+    "autores": [],
+    "temas": []
+   }
+  },
   {
    "id": "18d2a9329b27",
    "titulo": "Inpe lança e-book grátis sobre o buraco na camada de ozônio e outras 22 curiosidades científicas",
@@ -33,7 +51,7 @@
    "nota": "",
    "postado_em": "2026-12-17T19:21+00:00",
    "visto_em": "2026-12-17T19:23-03:00",
-   "ultima_vez": "2026-12-18T02:45-03:00",
+   "ultima_vez": "2026-12-18T10:12-03:00",
    "para_voce": {
     "pontos": 0,
     "autores": [],
