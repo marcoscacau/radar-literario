@@ -1,27 +1,27 @@
 {
- "gerado_em": "2026-12-17T12:38:48-03:00",
+ "gerado_em": "2026-12-18T12:37:34-03:00",
  "dias": [
-  "2026-12-10",
   "2026-12-11",
   "2026-12-12",
   "2026-12-13",
   "2026-12-15",
   "2026-12-16",
-  "2026-12-17"
+  "2026-12-17",
+  "2026-12-18"
  ],
  "termos": [
   {
    "termo": "Prêmio Oceanos",
-   "fontes": 28,
-   "mencoes": 31,
+   "fontes": 27,
+   "mencoes": 30,
    "por_dia": [
-    1,
     12,
     9,
     5,
     2,
     1,
-    1
+    1,
+    0
    ],
    "novo_hoje": false,
    "itens": [
@@ -44,13 +44,13 @@
    "fontes": 23,
    "mencoes": 31,
    "por_dia": [
-    0,
     8,
     7,
     2,
     1,
     6,
-    7
+    7,
+    0
    ],
    "novo_hoje": false,
    "itens": [
@@ -69,46 +69,17 @@
    ]
   },
   {
-   "termo": "Academia Brasileira de Letras",
-   "fontes": 17,
-   "mencoes": 18,
-   "por_dia": [
-    9,
-    0,
-    2,
-    2,
-    4,
-    0,
-    1
-   ],
-   "novo_hoje": false,
-   "itens": [
-    "36b4847b1b21",
-    "a3efdadc37ed",
-    "e5d79b15a339",
-    "0a13b54e76f2",
-    "f05099eeafcd",
-    "0eef770ced39",
-    "ad75d1005614",
-    "5365078cd40e",
-    "925b3c9b69d9",
-    "da29f7592dad",
-    "74e45c63af2e",
-    "e0aaad17393d"
-   ]
-  },
-  {
    "termo": "Edimilson de Almeida Pereira",
    "fontes": 15,
    "mencoes": 17,
    "por_dia": [
-    0,
     6,
     4,
     3,
     2,
     1,
-    1
+    1,
+    0
    ],
    "novo_hoje": false,
    "itens": [
@@ -128,19 +99,20 @@
   },
   {
    "termo": "Greta Gerwig",
-   "fontes": 14,
-   "mencoes": 15,
+   "fontes": 15,
+   "mencoes": 16,
    "por_dia": [
-    0,
     6,
     4,
     2,
     0,
     1,
-    2
+    2,
+    1
    ],
    "novo_hoje": false,
    "itens": [
+    "6f31fcc0d547",
     "029db2bd5491",
     "a729782d5755",
     "bd22ab6bd6ae",
@@ -151,58 +123,82 @@
     "b7245fef1d7e",
     "1aaf9549aaf3",
     "951c89fd4436",
-    "b17e2642a379",
-    "6237ce2e2e72"
+    "b17e2642a379"
    ]
   },
   {
-   "termo": "Antonio Carlos Secchin",
-   "fontes": 7,
-   "mencoes": 9,
+   "termo": "Academia Brasileira de Letras",
+   "fontes": 9,
+   "mencoes": 10,
    "por_dia": [
-    5,
     0,
     2,
     2,
+    4,
     0,
-    0,
-    0
+    1,
+    1
    ],
    "novo_hoje": false,
    "itens": [
+    "81d3b276219f",
+    "36b4847b1b21",
+    "a3efdadc37ed",
+    "e5d79b15a339",
+    "0a13b54e76f2",
+    "f05099eeafcd",
     "0eef770ced39",
     "ad75d1005614",
     "5365078cd40e",
-    "925b3c9b69d9",
-    "da29f7592dad",
-    "dd3582fef13c",
-    "65b1ef243be3",
-    "81239377a1f8",
-    "47ab4e69eefa"
+    "925b3c9b69d9"
    ]
   },
   {
-   "termo": "Raphael Montes",
-   "fontes": 7,
-   "mencoes": 7,
+   "termo": "Meryl Streep",
+   "fontes": 8,
+   "mencoes": 8,
    "por_dia": [
-    3,
     0,
     0,
-    1,
     0,
-    3,
-    0
+    0,
+    2,
+    2,
+    4
    ],
    "novo_hoje": false,
    "itens": [
-    "a71adc48cb25",
-    "f9834d171f6a",
-    "3d098ea7c3ba",
-    "51d3918e572c",
-    "6be85c5bcb31",
-    "7a7fa9acecb7",
-    "d2c847992bc9"
+    "a77d80fac1c5",
+    "6f31fcc0d547",
+    "7a3be06dbf4c",
+    "3124b3458af3",
+    "572d274429d1",
+    "c7baa4e28a53",
+    "fd814ac67091",
+    "bd22ab6bd6ae"
+   ]
+  },
+  {
+   "termo": "Booker Prize",
+   "fontes": 6,
+   "mencoes": 6,
+   "por_dia": [
+    1,
+    0,
+    0,
+    2,
+    0,
+    1,
+    2
+   ],
+   "novo_hoje": false,
+   "itens": [
+    "4b9f39fd61b5",
+    "16ffd610db95",
+    "0c1f478698f4",
+    "925f6eabea1e",
+    "50614ae7bee1",
+    "c928d418e5ae"
    ]
   },
   {
@@ -210,10 +206,10 @@
    "fontes": 6,
    "mencoes": 6,
    "por_dia": [
-    0,
     4,
     1,
     1,
+    0,
     0,
     0,
     0
@@ -229,17 +225,40 @@
    ]
   },
   {
-   "termo": "Nobel de Literatura",
+   "termo": "Antonio Carlos Secchin",
    "fontes": 5,
    "mencoes": 6,
    "por_dia": [
     0,
+    2,
+    2,
+    0,
+    0,
+    0,
+    2
+   ],
+   "novo_hoje": false,
+   "itens": [
+    "69f2352897d9",
+    "ccc8d3ba9c8f",
+    "0eef770ced39",
+    "ad75d1005614",
+    "5365078cd40e",
+    "925b3c9b69d9"
+   ]
+  },
+  {
+   "termo": "Nobel de Literatura",
+   "fontes": 5,
+   "mencoes": 6,
+   "por_dia": [
     1,
     0,
     2,
     1,
     1,
-    1
+    1,
+    0
    ],
    "novo_hoje": false,
    "itens": [
@@ -252,85 +271,21 @@
    ]
   },
   {
-   "termo": "Booker Prize",
-   "fontes": 5,
-   "mencoes": 5,
-   "por_dia": [
-    1,
-    1,
-    0,
-    0,
-    2,
-    0,
-    1
-   ],
-   "novo_hoje": false,
-   "itens": [
-    "0c1f478698f4",
-    "925f6eabea1e",
-    "50614ae7bee1",
-    "c928d418e5ae",
-    "831f169d90dc"
-   ]
-  },
-  {
-   "termo": "Paolla Oliveira",
-   "fontes": 5,
-   "mencoes": 5,
-   "por_dia": [
-    2,
-    2,
-    0,
-    0,
-    0,
-    1,
-    0
-   ],
-   "novo_hoje": false,
-   "itens": [
-    "74e82aaa39e3",
-    "a86209e3b8e8",
-    "e9dafbe51f5c",
-    "525f9e04803b",
-    "2e0164518ba6"
-   ]
-  },
-  {
-   "termo": "Meryl Streep",
-   "fontes": 4,
-   "mencoes": 4,
-   "por_dia": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    2,
-    2
-   ],
-   "novo_hoje": false,
-   "itens": [
-    "572d274429d1",
-    "c7baa4e28a53",
-    "fd814ac67091",
-    "bd22ab6bd6ae"
-   ]
-  },
-  {
    "termo": "Anne Carson",
-   "fontes": 4,
-   "mencoes": 4,
+   "fontes": 5,
+   "mencoes": 5,
    "por_dia": [
-    0,
     1,
     0,
     2,
     0,
     0,
+    1,
     1
    ],
    "novo_hoje": false,
    "itens": [
+    "10324e1cefd6",
     "6d315fbd9b2a",
     "45539c1d8c1c",
     "ac720a3a8c93",
@@ -338,13 +293,78 @@
    ]
   },
   {
-   "termo": "Judite Canha Fernandes",
+   "termo": "Crônicas de Nárnia",
+   "fontes": 4,
+   "mencoes": 6,
+   "por_dia": [
+    2,
+    1,
+    0,
+    1,
+    0,
+    0,
+    2
+   ],
+   "novo_hoje": false,
+   "itens": [
+    "3f5f8d16ef4f",
+    "dec1b031d798",
+    "af0f6bbfca30",
+    "527c7a3a078b",
+    "5bb2cbe85998",
+    "9abe088f9338"
+   ]
+  },
+  {
+   "termo": "Prêmio Sesc de Literatura",
    "fontes": 4,
    "mencoes": 4,
    "por_dia": [
     0,
+    2,
+    0,
+    1,
+    0,
+    0,
+    1
+   ],
+   "novo_hoje": false,
+   "itens": [
+    "918bc8f24735",
+    "828306e59ba6",
+    "e218975c83e1",
+    "17323e5a0f62"
+   ]
+  },
+  {
+   "termo": "Raphael Montes",
+   "fontes": 4,
+   "mencoes": 4,
+   "por_dia": [
+    0,
+    0,
+    1,
+    0,
+    3,
+    0,
+    0
+   ],
+   "novo_hoje": false,
+   "itens": [
+    "a71adc48cb25",
+    "f9834d171f6a",
+    "3d098ea7c3ba",
+    "51d3918e572c"
+   ]
+  },
+  {
+   "termo": "Judite Canha Fernandes",
+   "fontes": 4,
+   "mencoes": 4,
+   "por_dia": [
     3,
     1,
+    0,
     0,
     0,
     0,
@@ -356,27 +376,6 @@
     "dc7a96191beb",
     "188b314f9df4",
     "8a6911023068"
-   ]
-  },
-  {
-   "termo": "Crônicas de Nárnia",
-   "fontes": 3,
-   "mencoes": 4,
-   "por_dia": [
-    0,
-    2,
-    1,
-    0,
-    1,
-    0,
-    0
-   ],
-   "novo_hoje": false,
-   "itens": [
-    "af0f6bbfca30",
-    "527c7a3a078b",
-    "5bb2cbe85998",
-    "9abe088f9338"
    ]
   }
  ]

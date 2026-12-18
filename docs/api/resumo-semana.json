@@ -1,45 +1,50 @@
 {
- "gerado_em": "2026-12-17T12:38:48-03:00",
+ "gerado_em": "2026-12-18T12:37:34-03:00",
  "dias": [
+  "2026-12-18",
   "2026-12-17",
   "2026-12-16",
   "2026-12-15",
   "2026-12-13",
   "2026-12-12",
-  "2026-12-11",
-  "2026-12-10"
+  "2026-12-11"
  ],
- "total": 710,
+ "total": 700,
  "por_grupo": {
-  "internacional": 286,
-  "brasil-portugal": 332,
-  "cadernos": 92
+  "cadernos": 87,
+  "internacional": 296,
+  "brasil-portugal": 317
  },
  "temas": [
   {
    "id": "cadernos",
    "nome": "cadernos e produtividade",
-   "noticias": 75
+   "noticias": 72
   },
   {
    "id": "fantasia",
    "nome": "fantasia e ficção científica",
-   "noticias": 23
-  },
-  {
-   "id": "suspense",
-   "nome": "suspense e mistério",
-   "noticias": 14
+   "noticias": 25
   },
   {
    "id": "fe",
    "nome": "fé e teologia",
-   "noticias": 14
+   "noticias": 15
+  },
+  {
+   "id": "suspense",
+   "nome": "suspense e mistério",
+   "noticias": 10
   },
   {
    "id": "fisica",
    "nome": "física e ciência",
-   "noticias": 4
+   "noticias": 6
+  },
+  {
+   "id": "russos",
+   "nome": "literatura russa",
+   "noticias": 1
   },
   {
    "id": "filosofia",
@@ -55,27 +60,31 @@
  "autores": [
   {
    "nome": "C. S. Lewis",
-   "noticias": 67
+   "noticias": 74
   },
   {
    "nome": "J. R. R. Tolkien",
-   "noticias": 34
-  },
-  {
-   "nome": "Raphael Montes",
-   "noticias": 17
+   "noticias": 32
   },
   {
    "nome": "Stephen King",
-   "noticias": 14
+   "noticias": 12
   },
   {
    "nome": "Rebecca Yarros",
+   "noticias": 11
+  },
+  {
+   "nome": "Raphael Montes",
    "noticias": 8
   },
   {
    "nome": "Franz Kafka",
-   "noticias": 3
+   "noticias": 4
+  },
+  {
+   "nome": "Dan Brown",
+   "noticias": 1
   },
   {
    "nome": "Dostoiévski",
@@ -89,20 +98,20 @@
  "em_alta": [
   "Prêmio Oceanos",
   "Sobrinho do Mago",
-  "Academia Brasileira de Letras",
   "Edimilson de Almeida Pereira",
-  "Greta Gerwig"
+  "Greta Gerwig",
+  "Academia Brasileira de Letras"
  ],
  "subindo": [
   {
    "termo": "Meryl Streep",
-   "ultimos_3_dias": 4,
+   "ultimos_3_dias": 8,
    "antes": 0
   },
   {
-   "termo": "Booker Prize",
+   "termo": "Raphael Montes",
    "ultimos_3_dias": 3,
-   "antes": 2
+   "antes": 1
   }
  ],
  "destaques": [
@@ -110,9 +119,9 @@
   "7f048b2929bb",
   "a8770f78bae2",
   "96ceb1a45d04",
+  "1002f56b81f9",
+  "4b5f58f88601",
   "952f1e42b0a9",
-  "9b4d9cd25ab4",
-  "ade5f280a830",
-  "5b67e07d0838"
+  "9b4d9cd25ab4"
  ]
 }
