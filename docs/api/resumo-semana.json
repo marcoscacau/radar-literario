@@ -1,40 +1,40 @@
 {
- "gerado_em": "2026-12-18T12:37:34-03:00",
+ "gerado_em": "2026-12-19T11:53:30-03:00",
  "dias": [
+  "2026-12-19",
   "2026-12-18",
   "2026-12-17",
   "2026-12-16",
   "2026-12-15",
   "2026-12-13",
-  "2026-12-12",
-  "2026-12-11"
+  "2026-12-12"
  ],
- "total": 700,
+ "total": 666,
  "por_grupo": {
-  "cadernos": 87,
-  "internacional": 296,
-  "brasil-portugal": 317
+  "brasil-portugal": 298,
+  "internacional": 277,
+  "cadernos": 91
  },
  "temas": [
   {
    "id": "cadernos",
    "nome": "cadernos e produtividade",
-   "noticias": 72
+   "noticias": 74
   },
   {
    "id": "fantasia",
    "nome": "fantasia e ficção científica",
-   "noticias": 25
+   "noticias": 20
   },
   {
    "id": "fe",
    "nome": "fé e teologia",
-   "noticias": 15
+   "noticias": 14
   },
   {
    "id": "suspense",
    "nome": "suspense e mistério",
-   "noticias": 10
+   "noticias": 9
   },
   {
    "id": "fisica",
@@ -50,25 +50,20 @@
    "id": "filosofia",
    "nome": "filosofia",
    "noticias": 1
-  },
-  {
-   "id": "mente",
-   "nome": "mente e emoções",
-   "noticias": 1
   }
  ],
  "autores": [
   {
    "nome": "C. S. Lewis",
-   "noticias": 74
+   "noticias": 65
   },
   {
    "nome": "J. R. R. Tolkien",
-   "noticias": 32
+   "noticias": 33
   },
   {
    "nome": "Stephen King",
-   "noticias": 12
+   "noticias": 11
   },
   {
    "nome": "Rebecca Yarros",
@@ -83,11 +78,15 @@
    "noticias": 4
   },
   {
-   "nome": "Dan Brown",
-   "noticias": 1
+   "nome": "Augusto Cury",
+   "noticias": 2
   },
   {
    "nome": "Dostoiévski",
+   "noticias": 2
+  },
+  {
+   "nome": "Dan Brown",
    "noticias": 1
   },
   {
@@ -96,32 +95,47 @@
   }
  ],
  "em_alta": [
-  "Prêmio Oceanos",
   "Sobrinho do Mago",
-  "Edimilson de Almeida Pereira",
-  "Greta Gerwig",
-  "Academia Brasileira de Letras"
+  "Academia Brasileira de Letras",
+  "Prêmio Oceanos",
+  "Antonio Carlos Secchin",
+  "Meryl Streep"
  ],
  "subindo": [
   {
    "termo": "Meryl Streep",
-   "ultimos_3_dias": 8,
-   "antes": 0
+   "ultimos_3_dias": 9,
+   "antes": 2
   },
   {
-   "termo": "Raphael Montes",
+   "termo": "Antonio Carlos Secchin",
+   "ultimos_3_dias": 9,
+   "antes": 4
+  },
+  {
+   "termo": "Academia Brasileira de Letras",
+   "ultimos_3_dias": 12,
+   "antes": 8
+  },
+  {
+   "termo": "Crônicas de Nárnia",
+   "ultimos_3_dias": 4,
+   "antes": 2
+  },
+  {
+   "termo": "Bienal do Livro Rio",
    "ultimos_3_dias": 3,
-   "antes": 1
+   "antes": 2
   }
  ],
  "destaques": [
   "e187d6e41fd7",
+  "0a396e5c72a8",
   "7f048b2929bb",
-  "a8770f78bae2",
   "96ceb1a45d04",
+  "0b01de5832ff",
   "1002f56b81f9",
   "4b5f58f88601",
-  "952f1e42b0a9",
-  "9b4d9cd25ab4"
+  "952f1e42b0a9"
  ]
 }

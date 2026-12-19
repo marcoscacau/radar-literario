@@ -1,55 +1,26 @@
 {
- "gerado_em": "2026-12-18T12:37:34-03:00",
+ "gerado_em": "2026-12-19T11:53:30-03:00",
  "dias": [
-  "2026-12-11",
   "2026-12-12",
   "2026-12-13",
   "2026-12-15",
   "2026-12-16",
   "2026-12-17",
-  "2026-12-18"
+  "2026-12-18",
+  "2026-12-19"
  ],
  "termos": [
   {
-   "termo": "Prêmio Oceanos",
-   "fontes": 27,
-   "mencoes": 30,
-   "por_dia": [
-    12,
-    9,
-    5,
-    2,
-    1,
-    1,
-    0
-   ],
-   "novo_hoje": false,
-   "itens": [
-    "a4bf377c6cbc",
-    "4c6cb075535a",
-    "1ece0f26193e",
-    "5aae90cee861",
-    "c535b35f9047",
-    "381d30150efb",
-    "dbf8a8c86ea8",
-    "5baa37b9749c",
-    "d36c3fa2867a",
-    "6760441baf13",
-    "70fb78ae0efe",
-    "4d5f57130b94"
-   ]
-  },
-  {
    "termo": "Sobrinho do Mago",
-   "fontes": 23,
-   "mencoes": 31,
+   "fontes": 20,
+   "mencoes": 23,
    "por_dia": [
-    8,
     7,
     2,
     1,
     6,
     7,
+    0,
     0
    ],
    "novo_hoje": false,
@@ -69,16 +40,159 @@
    ]
   },
   {
-   "termo": "Edimilson de Almeida Pereira",
-   "fontes": 15,
-   "mencoes": 17,
+   "termo": "Academia Brasileira de Letras",
+   "fontes": 19,
+   "mencoes": 20,
    "por_dia": [
-    6,
+    2,
+    2,
+    4,
+    0,
+    1,
+    1,
+    10
+   ],
+   "novo_hoje": false,
+   "itens": [
+    "8bb13b9ae08b",
+    "0399c1328154",
+    "7db20970ebde",
+    "d1e4fd1e0b6b",
+    "169460dbeb16",
+    "3c8779d8bdae",
+    "45dadb4113bb",
+    "ff24ed75e8ef",
+    "78d8646bedbb",
+    "54bc5f6dca5b",
+    "81d3b276219f",
+    "36b4847b1b21"
+   ]
+  },
+  {
+   "termo": "Prêmio Oceanos",
+   "fontes": 15,
+   "mencoes": 18,
+   "por_dia": [
+    9,
+    5,
+    2,
+    1,
+    1,
+    0,
+    0
+   ],
+   "novo_hoje": false,
+   "itens": [
+    "a4bf377c6cbc",
+    "4c6cb075535a",
+    "1ece0f26193e",
+    "5aae90cee861",
+    "c535b35f9047",
+    "381d30150efb",
+    "dbf8a8c86ea8",
+    "5baa37b9749c",
+    "d36c3fa2867a",
+    "6760441baf13",
+    "70fb78ae0efe",
+    "4d5f57130b94"
+   ]
+  },
+  {
+   "termo": "Antonio Carlos Secchin",
+   "fontes": 12,
+   "mencoes": 13,
+   "por_dia": [
+    2,
+    2,
+    0,
+    0,
+    0,
+    2,
+    7
+   ],
+   "novo_hoje": false,
+   "itens": [
+    "8bb13b9ae08b",
+    "7db20970ebde",
+    "d1e4fd1e0b6b",
+    "169460dbeb16",
+    "3c8779d8bdae",
+    "ff24ed75e8ef",
+    "78d8646bedbb",
+    "69f2352897d9",
+    "ccc8d3ba9c8f",
+    "0eef770ced39",
+    "ad75d1005614",
+    "5365078cd40e"
+   ]
+  },
+  {
+   "termo": "Meryl Streep",
+   "fontes": 11,
+   "mencoes": 11,
+   "por_dia": [
+    0,
+    0,
+    0,
+    2,
+    2,
+    4,
+    3
+   ],
+   "novo_hoje": false,
+   "itens": [
+    "1eac41cfadd9",
+    "bbc12a073cb4",
+    "9a2b5bda6931",
+    "a77d80fac1c5",
+    "6f31fcc0d547",
+    "7a3be06dbf4c",
+    "3124b3458af3",
+    "572d274429d1",
+    "c7baa4e28a53",
+    "fd814ac67091",
+    "bd22ab6bd6ae"
+   ]
+  },
+  {
+   "termo": "Greta Gerwig",
+   "fontes": 10,
+   "mencoes": 11,
+   "por_dia": [
+    4,
+    2,
+    0,
+    1,
+    2,
+    1,
+    1
+   ],
+   "novo_hoje": false,
+   "itens": [
+    "1eac41cfadd9",
+    "6f31fcc0d547",
+    "029db2bd5491",
+    "a729782d5755",
+    "bd22ab6bd6ae",
+    "87abc5a96f49",
+    "3d24bde7b9f9",
+    "802c4c15d7ac",
+    "85abc2b1c7a3",
+    "b7245fef1d7e",
+    "1aaf9549aaf3"
+   ]
+  },
+  {
+   "termo": "Edimilson de Almeida Pereira",
+   "fontes": 9,
+   "mencoes": 11,
+   "por_dia": [
     4,
     3,
     2,
     1,
     1,
+    0,
     0
    ],
    "novo_hoje": false,
@@ -93,103 +207,66 @@
     "f659739da547",
     "70fb78ae0efe",
     "93180da7d7c7",
-    "badcb32dba17",
-    "d95731fdd0b9"
+    "badcb32dba17"
    ]
   },
   {
-   "termo": "Greta Gerwig",
-   "fontes": 15,
-   "mencoes": 16,
-   "por_dia": [
-    6,
-    4,
-    2,
-    0,
-    1,
-    2,
-    1
-   ],
-   "novo_hoje": false,
-   "itens": [
-    "6f31fcc0d547",
-    "029db2bd5491",
-    "a729782d5755",
-    "bd22ab6bd6ae",
-    "87abc5a96f49",
-    "3d24bde7b9f9",
-    "802c4c15d7ac",
-    "85abc2b1c7a3",
-    "b7245fef1d7e",
-    "1aaf9549aaf3",
-    "951c89fd4436",
-    "b17e2642a379"
-   ]
-  },
-  {
-   "termo": "Academia Brasileira de Letras",
-   "fontes": 9,
-   "mencoes": 10,
-   "por_dia": [
-    0,
-    2,
-    2,
-    4,
-    0,
-    1,
-    1
-   ],
-   "novo_hoje": false,
-   "itens": [
-    "81d3b276219f",
-    "36b4847b1b21",
-    "a3efdadc37ed",
-    "e5d79b15a339",
-    "0a13b54e76f2",
-    "f05099eeafcd",
-    "0eef770ced39",
-    "ad75d1005614",
-    "5365078cd40e",
-    "925b3c9b69d9"
-   ]
-  },
-  {
-   "termo": "Meryl Streep",
-   "fontes": 8,
-   "mencoes": 8,
-   "por_dia": [
-    0,
-    0,
-    0,
-    0,
-    2,
-    2,
-    4
-   ],
-   "novo_hoje": false,
-   "itens": [
-    "a77d80fac1c5",
-    "6f31fcc0d547",
-    "7a3be06dbf4c",
-    "3124b3458af3",
-    "572d274429d1",
-    "c7baa4e28a53",
-    "fd814ac67091",
-    "bd22ab6bd6ae"
-   ]
-  },
-  {
-   "termo": "Booker Prize",
-   "fontes": 6,
+   "termo": "Crônicas de Nárnia",
+   "fontes": 5,
    "mencoes": 6,
    "por_dia": [
     1,
     0,
+    1,
+    0,
+    0,
+    2,
+    2
+   ],
+   "novo_hoje": false,
+   "itens": [
+    "3ef19133ee58",
+    "71e92f999ee7",
+    "3f5f8d16ef4f",
+    "dec1b031d798",
+    "af0f6bbfca30",
+    "527c7a3a078b"
+   ]
+  },
+  {
+   "termo": "Bienal do Livro Rio",
+   "fontes": 5,
+   "mencoes": 5,
+   "por_dia": [
+    0,
+    0,
+    1,
+    1,
+    0,
+    1,
+    2
+   ],
+   "novo_hoje": false,
+   "itens": [
+    "72b6c05cfbeb",
+    "204628895659",
+    "70a8bfbb82db",
+    "35eeb8d15657",
+    "0bcbe32be084"
+   ]
+  },
+  {
+   "termo": "Booker Prize",
+   "fontes": 5,
+   "mencoes": 5,
+   "por_dia": [
+    0,
     0,
     2,
     0,
     1,
-    2
+    2,
+    0
    ],
    "novo_hoje": false,
    "itens": [
@@ -197,67 +274,20 @@
     "16ffd610db95",
     "0c1f478698f4",
     "925f6eabea1e",
-    "50614ae7bee1",
-    "c928d418e5ae"
-   ]
-  },
-  {
-   "termo": "Porte Étoile",
-   "fontes": 6,
-   "mencoes": 6,
-   "por_dia": [
-    4,
-    1,
-    1,
-    0,
-    0,
-    0,
-    0
-   ],
-   "novo_hoje": false,
-   "itens": [
-    "c535b35f9047",
-    "c1b0f4fa8784",
-    "3101805412cb",
-    "dc7a96191beb",
-    "188b314f9df4",
-    "8a6911023068"
-   ]
-  },
-  {
-   "termo": "Antonio Carlos Secchin",
-   "fontes": 5,
-   "mencoes": 6,
-   "por_dia": [
-    0,
-    2,
-    2,
-    0,
-    0,
-    0,
-    2
-   ],
-   "novo_hoje": false,
-   "itens": [
-    "69f2352897d9",
-    "ccc8d3ba9c8f",
-    "0eef770ced39",
-    "ad75d1005614",
-    "5365078cd40e",
-    "925b3c9b69d9"
+    "50614ae7bee1"
    ]
   },
   {
    "termo": "Nobel de Literatura",
-   "fontes": 5,
-   "mencoes": 6,
+   "fontes": 4,
+   "mencoes": 5,
    "por_dia": [
-    1,
     0,
     2,
     1,
     1,
     1,
+    0,
     0
    ],
    "novo_hoje": false,
@@ -266,53 +296,28 @@
     "cdfebb4e5af3",
     "238e0d1803d1",
     "ac720a3a8c93",
-    "7731ffbc6188",
-    "2123974f042f"
+    "7731ffbc6188"
    ]
   },
   {
    "termo": "Anne Carson",
-   "fontes": 5,
-   "mencoes": 5,
+   "fontes": 4,
+   "mencoes": 4,
    "por_dia": [
-    1,
     0,
     2,
     0,
     0,
     1,
-    1
+    1,
+    0
    ],
    "novo_hoje": false,
    "itens": [
     "10324e1cefd6",
     "6d315fbd9b2a",
     "45539c1d8c1c",
-    "ac720a3a8c93",
-    "2123974f042f"
-   ]
-  },
-  {
-   "termo": "Crônicas de Nárnia",
-   "fontes": 4,
-   "mencoes": 6,
-   "por_dia": [
-    2,
-    1,
-    0,
-    1,
-    0,
-    0,
-    2
-   ],
-   "novo_hoje": false,
-   "itens": [
-    "3f5f8d16ef4f",
-    "dec1b031d798",
-    "af0f6bbfca30",
-    "527c7a3a078b",
-    "5bb2cbe85998",
-    "9abe088f9338"
+    "ac720a3a8c93"
    ]
   },
   {
@@ -320,13 +325,13 @@
    "fontes": 4,
    "mencoes": 4,
    "por_dia": [
-    0,
     2,
     0,
     1,
     0,
     0,
-    1
+    1,
+    0
    ],
    "novo_hoje": false,
    "itens": [
@@ -342,10 +347,10 @@
    "mencoes": 4,
    "por_dia": [
     0,
-    0,
     1,
     0,
     3,
+    0,
     0,
     0
    ],
@@ -358,24 +363,25 @@
    ]
   },
   {
-   "termo": "Judite Canha Fernandes",
-   "fontes": 4,
-   "mencoes": 4,
+   "termo": "São Paulo",
+   "fontes": 3,
+   "mencoes": 5,
    "por_dia": [
-    3,
     1,
     0,
-    0,
-    0,
-    0,
+    1,
+    1,
+    1,
+    1,
     0
    ],
    "novo_hoje": false,
    "itens": [
-    "f659739da547",
-    "dc7a96191beb",
-    "188b314f9df4",
-    "8a6911023068"
+    "10324e1cefd6",
+    "6a491f434db8",
+    "5af9b5592808",
+    "407f033198e7",
+    "e070fcaf2fba"
    ]
   }
  ]

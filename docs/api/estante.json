@@ -1,9 +1,11 @@
 {
- "gerado_em": "2026-12-18T12:37:34-03:00",
+ "gerado_em": "2026-12-19T11:53:30-03:00",
  "autores": [
   {
    "nome": "Rebecca Yarros",
    "noticias": [
+    "799ef1c3788b",
+    "24097761c1fb",
     "4d9bec2b974e",
     "2b7ece89d36c",
     "e187d6e41fd7",
@@ -122,9 +124,7 @@
       "94c81965cda0",
       "c0ab1fcf2a84",
       "816b323aa9af",
-      "d0943faf58b8",
-      "bc7cda837471",
-      "377ad178c972"
+      "d0943faf58b8"
      ]
     },
     {
@@ -160,6 +160,8 @@
      "serie": "O Empyriano",
      "pt": "Dia da Ceifa",
      "noticias": [
+      "799ef1c3788b",
+      "24097761c1fb",
       "4d9bec2b974e",
       "2b7ece89d36c"
      ]
@@ -231,13 +233,13 @@
      "titulo": "A Estranha na Cama",
      "ano": 2026,
      "noticias": [
+      "aefc8c44855b",
       "74e82aaa39e3",
       "96ceb1a45d04",
       "f9834d171f6a",
       "c5e9b019c1cd",
       "3d098ea7c3ba",
-      "51d3918e572c",
-      "a86209e3b8e8"
+      "51d3918e572c"
      ]
     }
    ]
@@ -245,6 +247,7 @@
   {
    "nome": "Stephen King",
    "noticias": [
+    "7067cd750c01",
     "e187d6e41fd7",
     "9b4d9cd25ab4",
     "deb2a567e670",
@@ -252,10 +255,7 @@
     "70558a26ff11",
     "4ff4eb381542",
     "2db2c6dbf01b",
-    "d70f668bec73",
-    "dbb75b2d0623",
-    "5237a2f85f48",
-    "1b937c8d9691"
+    "d70f668bec73"
    ],
    "livros": [
     {
@@ -753,9 +753,7 @@
      "pt": "Conto de Fadas",
      "ano": 2022,
      "ambiguo": true,
-     "noticias": [
-      "1b937c8d9691"
-     ]
+     "noticias": []
     },
     {
      "titulo": "Holly",
@@ -766,7 +764,9 @@
      "titulo": "You Like It Darker",
      "ano": 2024,
      "pt": "Mais Sombrio",
-     "noticias": []
+     "noticias": [
+      "0b01de5832ff"
+     ]
     },
     {
      "titulo": "Never Flinch",
@@ -791,8 +791,7 @@
     "d15cbf07c8d1",
     "bf7d7eae7514",
     "4c4e2fb7ec83",
-    "673268837072",
-    "ab14a7bf6462"
+    "673268837072"
    ],
    "livros": [
     {
@@ -969,19 +968,7 @@
       "b7245fef1d7e",
       "50427d4210f9",
       "4ac381cbc305",
-      "ff54458b33fa",
-      "951c89fd4436",
-      "5bb2cbe85998",
-      "9abe088f9338",
-      "cef252b11f5a",
-      "a595c67c0923",
-      "a708eeda4a8f",
-      "ed326b6ccab3",
-      "d480753d0f83",
-      "6c34f098ee2a",
-      "fc53121055e3",
-      "807738fe44c8",
-      "d47a7ab2e998"
+      "ff54458b33fa"
      ]
     },
     {
