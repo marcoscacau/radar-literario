@@ -1,45 +1,45 @@
 {
- "gerado_em": "2026-12-19T11:53:30-03:00",
+ "gerado_em": "2026-12-20T12:04:41-03:00",
  "dias": [
+  "2026-12-20",
   "2026-12-19",
   "2026-12-18",
   "2026-12-17",
   "2026-12-16",
   "2026-12-15",
-  "2026-12-13",
-  "2026-12-12"
+  "2026-12-13"
  ],
- "total": 666,
+ "total": 649,
  "por_grupo": {
-  "brasil-portugal": 298,
-  "internacional": 277,
-  "cadernos": 91
+  "brasil-portugal": 280,
+  "cadernos": 91,
+  "internacional": 278
  },
  "temas": [
   {
    "id": "cadernos",
    "nome": "cadernos e produtividade",
-   "noticias": 74
+   "noticias": 73
   },
   {
    "id": "fantasia",
    "nome": "fantasia e ficção científica",
-   "noticias": 20
+   "noticias": 17
   },
   {
    "id": "fe",
    "nome": "fé e teologia",
-   "noticias": 14
+   "noticias": 13
   },
   {
    "id": "suspense",
    "nome": "suspense e mistério",
-   "noticias": 9
+   "noticias": 10
   },
   {
    "id": "fisica",
    "nome": "física e ciência",
-   "noticias": 6
+   "noticias": 7
   },
   {
    "id": "russos",
@@ -55,11 +55,11 @@
  "autores": [
   {
    "nome": "C. S. Lewis",
-   "noticias": 65
+   "noticias": 56
   },
   {
    "nome": "J. R. R. Tolkien",
-   "noticias": 33
+   "noticias": 36
   },
   {
    "nome": "Stephen King",
@@ -67,11 +67,19 @@
   },
   {
    "nome": "Rebecca Yarros",
-   "noticias": 11
+   "noticias": 10
   },
   {
    "nome": "Raphael Montes",
-   "noticias": 8
+   "noticias": 9
+  },
+  {
+   "nome": "Carl Sagan",
+   "noticias": 4
+  },
+  {
+   "nome": "Dostoiévski",
+   "noticias": 4
   },
   {
    "nome": "Franz Kafka",
@@ -82,60 +90,52 @@
    "noticias": 2
   },
   {
-   "nome": "Dostoiévski",
-   "noticias": 2
-  },
-  {
    "nome": "Dan Brown",
-   "noticias": 1
-  },
-  {
-   "nome": "Tolstói",
    "noticias": 1
   }
  ],
  "em_alta": [
-  "Sobrinho do Mago",
   "Academia Brasileira de Letras",
-  "Prêmio Oceanos",
+  "Sobrinho do Mago",
   "Antonio Carlos Secchin",
-  "Meryl Streep"
+  "Meryl Streep",
+  "Prêmio Oceanos"
  ],
  "subindo": [
   {
-   "termo": "Meryl Streep",
-   "ultimos_3_dias": 9,
-   "antes": 2
-  },
-  {
    "termo": "Antonio Carlos Secchin",
-   "ultimos_3_dias": 9,
-   "antes": 4
+   "ultimos_3_dias": 11,
+   "antes": 2
   },
   {
    "termo": "Academia Brasileira de Letras",
    "ultimos_3_dias": 12,
-   "antes": 8
+   "antes": 7
+  },
+  {
+   "termo": "Meryl Streep",
+   "ultimos_3_dias": 8,
+   "antes": 4
+  },
+  {
+   "termo": "John Harrison",
+   "ultimos_3_dias": 4,
+   "antes": 0
   },
   {
    "termo": "Crônicas de Nárnia",
    "ultimos_3_dias": 4,
-   "antes": 2
-  },
-  {
-   "termo": "Bienal do Livro Rio",
-   "ultimos_3_dias": 3,
-   "antes": 2
+   "antes": 1
   }
  ],
  "destaques": [
-  "e187d6e41fd7",
+  "528efc371d9c",
   "0a396e5c72a8",
   "7f048b2929bb",
+  "229b3dea6228",
+  "1e11df800f4f",
   "96ceb1a45d04",
-  "0b01de5832ff",
   "1002f56b81f9",
-  "4b5f58f88601",
-  "952f1e42b0a9"
+  "4b5f58f88601"
  ]
 }

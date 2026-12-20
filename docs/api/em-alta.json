@@ -1,59 +1,31 @@
 {
- "gerado_em": "2026-12-19T11:53:30-03:00",
+ "gerado_em": "2026-12-20T12:04:41-03:00",
  "dias": [
-  "2026-12-12",
   "2026-12-13",
   "2026-12-15",
   "2026-12-16",
   "2026-12-17",
   "2026-12-18",
-  "2026-12-19"
+  "2026-12-19",
+  "2026-12-20"
  ],
  "termos": [
   {
-   "termo": "Sobrinho do Mago",
-   "fontes": 20,
-   "mencoes": 23,
-   "por_dia": [
-    7,
-    2,
-    1,
-    6,
-    7,
-    0,
-    0
-   ],
-   "novo_hoje": false,
-   "itens": [
-    "183538983880",
-    "029db2bd5491",
-    "351bdf9d3203",
-    "e6dd405800eb",
-    "a729782d5755",
-    "c7baa4e28a53",
-    "463bdfe9277c",
-    "bf7d7eae7514",
-    "e4a1e3eac74a",
-    "b7d50afc355b",
-    "1a00b9bc707c",
-    "f1c115f50c6d"
-   ]
-  },
-  {
    "termo": "Academia Brasileira de Letras",
    "fontes": 19,
-   "mencoes": 20,
+   "mencoes": 19,
    "por_dia": [
-    2,
     2,
     4,
     0,
     1,
     1,
-    10
+    10,
+    1
    ],
    "novo_hoje": false,
    "itens": [
+    "291fcbc344bd",
     "8bb13b9ae08b",
     "0399c1328154",
     "7db20970ebde",
@@ -64,54 +36,55 @@
     "ff24ed75e8ef",
     "78d8646bedbb",
     "54bc5f6dca5b",
-    "81d3b276219f",
-    "36b4847b1b21"
+    "81d3b276219f"
    ]
   },
   {
-   "termo": "Prêmio Oceanos",
-   "fontes": 15,
+   "termo": "Sobrinho do Mago",
+   "fontes": 17,
    "mencoes": 18,
    "por_dia": [
-    9,
-    5,
     2,
     1,
-    1,
+    6,
+    7,
     0,
-    0
+    0,
+    2
    ],
    "novo_hoje": false,
    "itens": [
-    "a4bf377c6cbc",
-    "4c6cb075535a",
-    "1ece0f26193e",
-    "5aae90cee861",
-    "c535b35f9047",
-    "381d30150efb",
-    "dbf8a8c86ea8",
-    "5baa37b9749c",
-    "d36c3fa2867a",
-    "6760441baf13",
-    "70fb78ae0efe",
-    "4d5f57130b94"
+    "99707f986ebc",
+    "c2e084d5fae6",
+    "183538983880",
+    "029db2bd5491",
+    "351bdf9d3203",
+    "e6dd405800eb",
+    "a729782d5755",
+    "c7baa4e28a53",
+    "463bdfe9277c",
+    "bf7d7eae7514",
+    "e4a1e3eac74a",
+    "b7d50afc355b"
    ]
   },
   {
    "termo": "Antonio Carlos Secchin",
-   "fontes": 12,
+   "fontes": 13,
    "mencoes": 13,
    "por_dia": [
     2,
-    2,
     0,
     0,
     0,
     2,
-    7
+    7,
+    2
    ],
    "novo_hoje": false,
    "itens": [
+    "291fcbc344bd",
+    "56706b52e8e0",
     "8bb13b9ae08b",
     "7db20970ebde",
     "d1e4fd1e0b6b",
@@ -121,26 +94,25 @@
     "78d8646bedbb",
     "69f2352897d9",
     "ccc8d3ba9c8f",
-    "0eef770ced39",
-    "ad75d1005614",
-    "5365078cd40e"
+    "0eef770ced39"
    ]
   },
   {
    "termo": "Meryl Streep",
-   "fontes": 11,
-   "mencoes": 11,
+   "fontes": 12,
+   "mencoes": 12,
    "por_dia": [
-    0,
     0,
     0,
     2,
     2,
     4,
-    3
+    3,
+    1
    ],
    "novo_hoje": false,
    "itens": [
+    "99707f986ebc",
     "1eac41cfadd9",
     "bbc12a073cb4",
     "9a2b5bda6931",
@@ -155,17 +127,44 @@
    ]
   },
   {
-   "termo": "Greta Gerwig",
+   "termo": "Prêmio Oceanos",
    "fontes": 10,
-   "mencoes": 11,
+   "mencoes": 10,
    "por_dia": [
-    4,
+    5,
+    2,
+    1,
+    1,
+    0,
+    0,
+    1
+   ],
+   "novo_hoje": false,
+   "itens": [
+    "d312190ab8eb",
+    "a4bf377c6cbc",
+    "4c6cb075535a",
+    "1ece0f26193e",
+    "5aae90cee861",
+    "c535b35f9047",
+    "381d30150efb",
+    "dbf8a8c86ea8",
+    "5baa37b9749c",
+    "d36c3fa2867a"
+   ]
+  },
+  {
+   "termo": "Greta Gerwig",
+   "fontes": 7,
+   "mencoes": 7,
+   "por_dia": [
     2,
     0,
     1,
     2,
     1,
-    1
+    1,
+    0
    ],
    "novo_hoje": false,
    "itens": [
@@ -175,23 +174,19 @@
     "a729782d5755",
     "bd22ab6bd6ae",
     "87abc5a96f49",
-    "3d24bde7b9f9",
-    "802c4c15d7ac",
-    "85abc2b1c7a3",
-    "b7245fef1d7e",
-    "1aaf9549aaf3"
+    "3d24bde7b9f9"
    ]
   },
   {
    "termo": "Edimilson de Almeida Pereira",
-   "fontes": 9,
-   "mencoes": 11,
+   "fontes": 7,
+   "mencoes": 7,
    "por_dia": [
-    4,
     3,
     2,
     1,
     1,
+    0,
     0,
     0
    ],
@@ -203,73 +198,26 @@
     "5aae90cee861",
     "c535b35f9047",
     "381d30150efb",
-    "d77dd2d83978",
-    "f659739da547",
-    "70fb78ae0efe",
-    "93180da7d7c7",
-    "badcb32dba17"
-   ]
-  },
-  {
-   "termo": "Crônicas de Nárnia",
-   "fontes": 5,
-   "mencoes": 6,
-   "por_dia": [
-    1,
-    0,
-    1,
-    0,
-    0,
-    2,
-    2
-   ],
-   "novo_hoje": false,
-   "itens": [
-    "3ef19133ee58",
-    "71e92f999ee7",
-    "3f5f8d16ef4f",
-    "dec1b031d798",
-    "af0f6bbfca30",
-    "527c7a3a078b"
-   ]
-  },
-  {
-   "termo": "Bienal do Livro Rio",
-   "fontes": 5,
-   "mencoes": 5,
-   "por_dia": [
-    0,
-    0,
-    1,
-    1,
-    0,
-    1,
-    2
-   ],
-   "novo_hoje": false,
-   "itens": [
-    "72b6c05cfbeb",
-    "204628895659",
-    "70a8bfbb82db",
-    "35eeb8d15657",
-    "0bcbe32be084"
+    "d77dd2d83978"
    ]
   },
   {
    "termo": "Booker Prize",
-   "fontes": 5,
-   "mencoes": 5,
+   "fontes": 6,
+   "mencoes": 7,
    "por_dia": [
-    0,
     0,
     2,
     0,
     1,
     2,
-    0
+    0,
+    2
    ],
    "novo_hoje": false,
    "itens": [
+    "9ef6c82e2568",
+    "39c53c324777",
     "4b9f39fd61b5",
     "16ffd610db95",
     "0c1f478698f4",
@@ -278,20 +226,44 @@
    ]
   },
   {
-   "termo": "Nobel de Literatura",
-   "fontes": 4,
-   "mencoes": 5,
+   "termo": "Bienal do Livro Rio",
+   "fontes": 6,
+   "mencoes": 6,
    "por_dia": [
     0,
+    1,
+    1,
+    0,
+    1,
+    2,
+    1
+   ],
+   "novo_hoje": false,
+   "itens": [
+    "5730d50af988",
+    "72b6c05cfbeb",
+    "204628895659",
+    "70a8bfbb82db",
+    "35eeb8d15657",
+    "0bcbe32be084"
+   ]
+  },
+  {
+   "termo": "Nobel de Literatura",
+   "fontes": 5,
+   "mencoes": 6,
+   "por_dia": [
     2,
     1,
     1,
     1,
     0,
-    0
+    0,
+    1
    ],
    "novo_hoje": false,
    "itens": [
+    "11956f0caf0c",
     "6d315fbd9b2a",
     "cdfebb4e5af3",
     "238e0d1803d1",
@@ -300,16 +272,38 @@
    ]
   },
   {
+   "termo": "Crônicas de Nárnia",
+   "fontes": 4,
+   "mencoes": 5,
+   "por_dia": [
+    0,
+    1,
+    0,
+    0,
+    2,
+    2,
+    0
+   ],
+   "novo_hoje": false,
+   "itens": [
+    "3ef19133ee58",
+    "71e92f999ee7",
+    "3f5f8d16ef4f",
+    "dec1b031d798",
+    "af0f6bbfca30"
+   ]
+  },
+  {
    "termo": "Anne Carson",
    "fontes": 4,
    "mencoes": 4,
    "por_dia": [
-    0,
     2,
     0,
     0,
     1,
     1,
+    0,
     0
    ],
    "novo_hoje": false,
@@ -321,35 +315,14 @@
    ]
   },
   {
-   "termo": "Prêmio Sesc de Literatura",
-   "fontes": 4,
-   "mencoes": 4,
-   "por_dia": [
-    2,
-    0,
-    1,
-    0,
-    0,
-    1,
-    0
-   ],
-   "novo_hoje": false,
-   "itens": [
-    "918bc8f24735",
-    "828306e59ba6",
-    "e218975c83e1",
-    "17323e5a0f62"
-   ]
-  },
-  {
    "termo": "Raphael Montes",
    "fontes": 4,
    "mencoes": 4,
    "por_dia": [
-    0,
     1,
     0,
     3,
+    0,
     0,
     0,
     0
@@ -363,25 +336,44 @@
    ]
   },
   {
-   "termo": "São Paulo",
+   "termo": "John Harrison",
    "fontes": 3,
-   "mencoes": 5,
+   "mencoes": 4,
    "por_dia": [
-    1,
     0,
-    1,
-    1,
-    1,
+    0,
+    0,
+    0,
+    3,
     1,
     0
    ],
    "novo_hoje": false,
    "itens": [
-    "10324e1cefd6",
-    "6a491f434db8",
-    "5af9b5592808",
-    "407f033198e7",
-    "e070fcaf2fba"
+    "0a3c254865c3",
+    "4b9f39fd61b5",
+    "16ffd610db95",
+    "1fd0f4ab8f21"
+   ]
+  },
+  {
+   "termo": "Futuro da Humanidade",
+   "fontes": 3,
+   "mencoes": 3,
+   "por_dia": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    3,
+    0
+   ],
+   "novo_hoje": false,
+   "itens": [
+    "1b09106d6c86",
+    "7a86cf140448",
+    "34f25df6f60f"
    ]
   }
  ]
