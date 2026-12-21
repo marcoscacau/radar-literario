@@ -1,25 +1,25 @@
 {
- "gerado_em": "2026-12-20T12:04:41-03:00",
+ "gerado_em": "2026-12-21T15:40:19-03:00",
  "dias": [
+  "2026-12-21",
   "2026-12-20",
   "2026-12-19",
   "2026-12-18",
   "2026-12-17",
   "2026-12-16",
-  "2026-12-15",
-  "2026-12-13"
+  "2026-12-15"
  ],
- "total": 649,
+ "total": 664,
  "por_grupo": {
-  "brasil-portugal": 280,
-  "cadernos": 91,
-  "internacional": 278
+  "brasil-portugal": 277,
+  "internacional": 284,
+  "cadernos": 103
  },
  "temas": [
   {
    "id": "cadernos",
    "nome": "cadernos e produtividade",
-   "noticias": 73
+   "noticias": 80
   },
   {
    "id": "fantasia",
@@ -29,17 +29,17 @@
   {
    "id": "fe",
    "nome": "fé e teologia",
-   "noticias": 13
+   "noticias": 12
   },
   {
    "id": "suspense",
    "nome": "suspense e mistério",
-   "noticias": 10
+   "noticias": 11
   },
   {
    "id": "fisica",
    "nome": "física e ciência",
-   "noticias": 7
+   "noticias": 8
   },
   {
    "id": "russos",
@@ -55,11 +55,11 @@
  "autores": [
   {
    "nome": "C. S. Lewis",
-   "noticias": 56
+   "noticias": 58
   },
   {
    "nome": "J. R. R. Tolkien",
-   "noticias": 36
+   "noticias": 31
   },
   {
    "nome": "Stephen King",
@@ -74,6 +74,10 @@
    "noticias": 9
   },
   {
+   "nome": "Franz Kafka",
+   "noticias": 5
+  },
+  {
    "nome": "Carl Sagan",
    "noticias": 4
   },
@@ -82,50 +86,36 @@
    "noticias": 4
   },
   {
-   "nome": "Franz Kafka",
-   "noticias": 4
-  },
-  {
    "nome": "Augusto Cury",
-   "noticias": 2
+   "noticias": 3
   },
   {
-   "nome": "Dan Brown",
+   "nome": "Tolstói",
    "noticias": 1
   }
  ],
  "em_alta": [
   "Academia Brasileira de Letras",
   "Sobrinho do Mago",
-  "Antonio Carlos Secchin",
   "Meryl Streep",
+  "Antonio Carlos Secchin",
   "Prêmio Oceanos"
  ],
  "subindo": [
   {
    "termo": "Antonio Carlos Secchin",
-   "ultimos_3_dias": 11,
+   "ultimos_3_dias": 9,
    "antes": 2
   },
   {
    "termo": "Academia Brasileira de Letras",
-   "ultimos_3_dias": 12,
-   "antes": 7
+   "ultimos_3_dias": 11,
+   "antes": 6
   },
   {
-   "termo": "Meryl Streep",
-   "ultimos_3_dias": 8,
-   "antes": 4
-  },
-  {
-   "termo": "John Harrison",
+   "termo": "Futuro da Humanidade",
    "ultimos_3_dias": 4,
    "antes": 0
-  },
-  {
-   "termo": "Crônicas de Nárnia",
-   "ultimos_3_dias": 4,
-   "antes": 1
   }
  ],
  "destaques": [
@@ -135,7 +125,7 @@
   "229b3dea6228",
   "1e11df800f4f",
   "96ceb1a45d04",
-  "1002f56b81f9",
-  "4b5f58f88601"
+  "dfb243ca4feb",
+  "1002f56b81f9"
  ]
 }

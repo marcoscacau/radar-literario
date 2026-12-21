@@ -1,27 +1,27 @@
 {
- "gerado_em": "2026-12-20T12:04:41-03:00",
+ "gerado_em": "2026-12-21T15:40:19-03:00",
  "dias": [
-  "2026-12-13",
   "2026-12-15",
   "2026-12-16",
   "2026-12-17",
   "2026-12-18",
   "2026-12-19",
-  "2026-12-20"
+  "2026-12-20",
+  "2026-12-21"
  ],
  "termos": [
   {
    "termo": "Academia Brasileira de Letras",
-   "fontes": 19,
-   "mencoes": 19,
+   "fontes": 17,
+   "mencoes": 17,
    "por_dia": [
-    2,
     4,
     0,
     1,
     1,
     10,
-    1
+    1,
+    0
    ],
    "novo_hoje": false,
    "itens": [
@@ -41,19 +41,20 @@
   },
   {
    "termo": "Sobrinho do Mago",
-   "fontes": 17,
-   "mencoes": 18,
+   "fontes": 15,
+   "mencoes": 17,
    "por_dia": [
-    2,
     1,
     6,
     7,
     0,
     0,
-    2
+    2,
+    1
    ],
    "novo_hoje": false,
    "itens": [
+    "7877521bf744",
     "99707f986ebc",
     "c2e084d5fae6",
     "183538983880",
@@ -64,37 +65,7 @@
     "c7baa4e28a53",
     "463bdfe9277c",
     "bf7d7eae7514",
-    "e4a1e3eac74a",
-    "b7d50afc355b"
-   ]
-  },
-  {
-   "termo": "Antonio Carlos Secchin",
-   "fontes": 13,
-   "mencoes": 13,
-   "por_dia": [
-    2,
-    0,
-    0,
-    0,
-    2,
-    7,
-    2
-   ],
-   "novo_hoje": false,
-   "itens": [
-    "291fcbc344bd",
-    "56706b52e8e0",
-    "8bb13b9ae08b",
-    "7db20970ebde",
-    "d1e4fd1e0b6b",
-    "169460dbeb16",
-    "3c8779d8bdae",
-    "ff24ed75e8ef",
-    "78d8646bedbb",
-    "69f2352897d9",
-    "ccc8d3ba9c8f",
-    "0eef770ced39"
+    "e4a1e3eac74a"
    ]
   },
   {
@@ -103,12 +74,12 @@
    "mencoes": 12,
    "por_dia": [
     0,
-    0,
     2,
     2,
     4,
     3,
-    1
+    1,
+    0
    ],
    "novo_hoje": false,
    "itens": [
@@ -127,78 +98,55 @@
    ]
   },
   {
-   "termo": "Prêmio Oceanos",
-   "fontes": 10,
-   "mencoes": 10,
+   "termo": "Antonio Carlos Secchin",
+   "fontes": 11,
+   "mencoes": 11,
    "por_dia": [
-    5,
+    0,
+    0,
+    0,
+    2,
+    7,
+    2,
+    0
+   ],
+   "novo_hoje": false,
+   "itens": [
+    "291fcbc344bd",
+    "56706b52e8e0",
+    "8bb13b9ae08b",
+    "7db20970ebde",
+    "d1e4fd1e0b6b",
+    "169460dbeb16",
+    "3c8779d8bdae",
+    "ff24ed75e8ef",
+    "78d8646bedbb",
+    "69f2352897d9",
+    "ccc8d3ba9c8f"
+   ]
+  },
+  {
+   "termo": "Prêmio Oceanos",
+   "fontes": 7,
+   "mencoes": 7,
+   "por_dia": [
     2,
     1,
     1,
     0,
     0,
-    1
+    1,
+    2
    ],
    "novo_hoje": false,
    "itens": [
+    "06514fb4dddc",
+    "a481d3671591",
     "d312190ab8eb",
     "a4bf377c6cbc",
     "4c6cb075535a",
     "1ece0f26193e",
-    "5aae90cee861",
-    "c535b35f9047",
-    "381d30150efb",
-    "dbf8a8c86ea8",
-    "5baa37b9749c",
-    "d36c3fa2867a"
-   ]
-  },
-  {
-   "termo": "Greta Gerwig",
-   "fontes": 7,
-   "mencoes": 7,
-   "por_dia": [
-    2,
-    0,
-    1,
-    2,
-    1,
-    1,
-    0
-   ],
-   "novo_hoje": false,
-   "itens": [
-    "1eac41cfadd9",
-    "6f31fcc0d547",
-    "029db2bd5491",
-    "a729782d5755",
-    "bd22ab6bd6ae",
-    "87abc5a96f49",
-    "3d24bde7b9f9"
-   ]
-  },
-  {
-   "termo": "Edimilson de Almeida Pereira",
-   "fontes": 7,
-   "mencoes": 7,
-   "por_dia": [
-    3,
-    2,
-    1,
-    1,
-    0,
-    0,
-    0
-   ],
-   "novo_hoje": false,
-   "itens": [
-    "a4bf377c6cbc",
-    "2fa7f069539c",
-    "1ece0f26193e",
-    "5aae90cee861",
-    "c535b35f9047",
-    "381d30150efb",
-    "d77dd2d83978"
+    "5aae90cee861"
    ]
   },
   {
@@ -206,13 +154,13 @@
    "fontes": 6,
    "mencoes": 7,
    "por_dia": [
-    0,
     2,
     0,
     1,
     2,
     0,
-    2
+    2,
+    0
    ],
    "novo_hoje": false,
    "itens": [
@@ -226,17 +174,40 @@
    ]
   },
   {
-   "termo": "Bienal do Livro Rio",
+   "termo": "Greta Gerwig",
    "fontes": 6,
    "mencoes": 6,
    "por_dia": [
     0,
     1,
+    2,
+    1,
+    1,
+    0,
+    1
+   ],
+   "novo_hoje": false,
+   "itens": [
+    "7877521bf744",
+    "1eac41cfadd9",
+    "6f31fcc0d547",
+    "029db2bd5491",
+    "a729782d5755",
+    "bd22ab6bd6ae"
+   ]
+  },
+  {
+   "termo": "Bienal do Livro Rio",
+   "fontes": 6,
+   "mencoes": 6,
+   "por_dia": [
+    1,
     1,
     0,
     1,
     2,
-    1
+    1,
+    0
    ],
    "novo_hoje": false,
    "itens": [
@@ -250,25 +221,24 @@
   },
   {
    "termo": "Nobel de Literatura",
-   "fontes": 5,
-   "mencoes": 6,
+   "fontes": 4,
+   "mencoes": 5,
    "por_dia": [
-    2,
     1,
     1,
     1,
     0,
     0,
+    1,
     1
    ],
    "novo_hoje": false,
    "itens": [
+    "5fd4cf888c51",
     "11956f0caf0c",
     "6d315fbd9b2a",
     "cdfebb4e5af3",
-    "238e0d1803d1",
-    "ac720a3a8c93",
-    "7731ffbc6188"
+    "238e0d1803d1"
    ]
   },
   {
@@ -276,12 +246,12 @@
    "fontes": 4,
    "mencoes": 5,
    "por_dia": [
-    0,
     1,
     0,
     0,
     2,
     2,
+    0,
     0
    ],
    "novo_hoje": false,
@@ -294,24 +264,24 @@
    ]
   },
   {
-   "termo": "Anne Carson",
+   "termo": "Futuro da Humanidade",
    "fontes": 4,
    "mencoes": 4,
    "por_dia": [
-    2,
     0,
     0,
-    1,
-    1,
     0,
-    0
+    0,
+    3,
+    0,
+    1
    ],
    "novo_hoje": false,
    "itens": [
-    "10324e1cefd6",
-    "6d315fbd9b2a",
-    "45539c1d8c1c",
-    "ac720a3a8c93"
+    "cc7b1a0e8e62",
+    "1b09106d6c86",
+    "7a86cf140448",
+    "34f25df6f60f"
    ]
   },
   {
@@ -319,9 +289,30 @@
    "fontes": 4,
    "mencoes": 4,
    "por_dia": [
-    1,
     0,
     3,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "novo_hoje": false,
+   "itens": [
+    "82388be4e5df",
+    "a71adc48cb25",
+    "f9834d171f6a",
+    "3d098ea7c3ba"
+   ]
+  },
+  {
+   "termo": "Edimilson de Almeida Pereira",
+   "fontes": 4,
+   "mencoes": 4,
+   "por_dia": [
+    2,
+    1,
+    1,
     0,
     0,
     0,
@@ -329,10 +320,10 @@
    ],
    "novo_hoje": false,
    "itens": [
-    "a71adc48cb25",
-    "f9834d171f6a",
-    "3d098ea7c3ba",
-    "51d3918e572c"
+    "a4bf377c6cbc",
+    "2fa7f069539c",
+    "1ece0f26193e",
+    "5aae90cee861"
    ]
   },
   {
@@ -343,9 +334,9 @@
     0,
     0,
     0,
-    0,
     3,
     1,
+    0,
     0
    ],
    "novo_hoje": false,
@@ -357,23 +348,23 @@
    ]
   },
   {
-   "termo": "Futuro da Humanidade",
+   "termo": "Magician Nephew",
    "fontes": 3,
    "mencoes": 3,
    "por_dia": [
     0,
+    1,
+    0,
+    1,
     0,
     0,
-    0,
-    0,
-    3,
-    0
+    1
    ],
    "novo_hoje": false,
    "itens": [
-    "1b09106d6c86",
-    "7a86cf140448",
-    "34f25df6f60f"
+    "ffcccb39afbb",
+    "7a3be06dbf4c",
+    "5e419140defa"
    ]
   }
  ]
