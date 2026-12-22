@@ -1,25 +1,25 @@
 {
- "gerado_em": "2026-12-21T15:40:19-03:00",
+ "gerado_em": "2026-12-22T13:30:16-03:00",
  "dias": [
+  "2026-12-22",
   "2026-12-21",
   "2026-12-20",
   "2026-12-19",
   "2026-12-18",
   "2026-12-17",
-  "2026-12-16",
-  "2026-12-15"
+  "2026-12-16"
  ],
- "total": 664,
+ "total": 633,
  "por_grupo": {
-  "brasil-portugal": 277,
-  "internacional": 284,
-  "cadernos": 103
+  "brasil-portugal": 270,
+  "internacional": 271,
+  "cadernos": 92
  },
  "temas": [
   {
    "id": "cadernos",
    "nome": "cadernos e produtividade",
-   "noticias": 80
+   "noticias": 74
   },
   {
    "id": "fantasia",
@@ -27,14 +27,14 @@
    "noticias": 17
   },
   {
-   "id": "fe",
-   "nome": "fé e teologia",
+   "id": "suspense",
+   "nome": "suspense e mistério",
    "noticias": 12
   },
   {
-   "id": "suspense",
-   "nome": "suspense e mistério",
-   "noticias": 11
+   "id": "fe",
+   "nome": "fé e teologia",
+   "noticias": 10
   },
   {
    "id": "fisica",
@@ -42,36 +42,36 @@
    "noticias": 8
   },
   {
-   "id": "russos",
-   "nome": "literatura russa",
-   "noticias": 1
-  },
-  {
    "id": "filosofia",
    "nome": "filosofia",
+   "noticias": 2
+  },
+  {
+   "id": "russos",
+   "nome": "literatura russa",
    "noticias": 1
   }
  ],
  "autores": [
   {
    "nome": "C. S. Lewis",
-   "noticias": 58
+   "noticias": 60
   },
   {
    "nome": "J. R. R. Tolkien",
-   "noticias": 31
+   "noticias": 26
   },
   {
    "nome": "Stephen King",
    "noticias": 11
   },
   {
-   "nome": "Rebecca Yarros",
+   "nome": "Raphael Montes",
    "noticias": 10
   },
   {
-   "nome": "Raphael Montes",
-   "noticias": 9
+   "nome": "Rebecca Yarros",
+   "noticias": 10
   },
   {
    "nome": "Franz Kafka",
@@ -95,27 +95,27 @@
   }
  ],
  "em_alta": [
-  "Academia Brasileira de Letras",
   "Sobrinho do Mago",
+  "Academia Brasileira de Letras",
   "Meryl Streep",
   "Antonio Carlos Secchin",
-  "Prêmio Oceanos"
+  "Greta Gerwig"
  ],
  "subindo": [
   {
-   "termo": "Antonio Carlos Secchin",
-   "ultimos_3_dias": 9,
+   "termo": "Nobel de Literatura",
+   "ultimos_3_dias": 4,
    "antes": 2
   },
   {
-   "termo": "Academia Brasileira de Letras",
-   "ultimos_3_dias": 11,
-   "antes": 6
+   "termo": "Magician Nephew",
+   "ultimos_3_dias": 3,
+   "antes": 2
   },
   {
-   "termo": "Futuro da Humanidade",
-   "ultimos_3_dias": 4,
-   "antes": 0
+   "termo": "Prêmio Oceanos",
+   "ultimos_3_dias": 3,
+   "antes": 2
   }
  ],
  "destaques": [

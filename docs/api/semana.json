@@ -1,17 +1,28 @@
 {
- "gerado_em": "2026-12-21T15:40:19-03:00",
+ "gerado_em": "2026-12-22T13:30:16-03:00",
  "dias": [
+  "2026-12-22",
   "2026-12-21",
   "2026-12-20",
   "2026-12-19",
   "2026-12-18",
   "2026-12-17",
-  "2026-12-16",
-  "2026-12-15"
+  "2026-12-16"
  ],
- "total": 664,
+ "total": 633,
  "secoes": {
   "para-voce": [
+   "da616df6cb3a",
+   "02c42d5753b0",
+   "9c0234f933e5",
+   "626b771892cc",
+   "6ffac3ee9f5e",
+   "992fa3f9babf",
+   "47a0f1a6bf61",
+   "1d9a6e5f9f6a",
+   "0bd3c74543d4",
+   "6250e1587c2e",
+   "bbf9d441ab08",
    "6268e2b56173",
    "8796ee1e9dd2",
    "dfb243ca4feb",
@@ -89,24 +100,26 @@
    "b73bb8527713",
    "7a5d3c23d137",
    "bf7d7eae7514",
-   "f9834d171f6a",
-   "a8770f78bae2",
-   "284734c6774a",
-   "e3979ab448ae",
-   "af0f6bbfca30",
-   "806e5687fdee",
-   "66d22ead3eec",
-   "a8c4f833e471",
-   "925f6eabea1e"
+   "f9834d171f6a"
   ],
   "sergipe": [
+   "75f0fff9f95e",
    "5296101c05be",
    "c115723269f3",
    "d1b5502a99ce",
-   "af03e52ac750",
-   "a8875e64a93b"
+   "af03e52ac750"
   ],
   "premios-lancamentos": [
+   "02c42d5753b0",
+   "1d9a6e5f9f6a",
+   "0dbfaacc44b6",
+   "f1c9e0a3d087",
+   "02db233ee4e3",
+   "896e534b788d",
+   "75045448dbbd",
+   "541dcccd0586",
+   "7a736a91a9f5",
+   "651406b9bbaa",
    "15430b49d2b7",
    "5fd4cf888c51",
    "2ca96fd01d46",
@@ -193,22 +206,36 @@
    "aeebd6aebe54",
    "c0ec7cac13a9",
    "cdfebb4e5af3",
-   "193f687da289",
-   "3f89a00c253a",
-   "d348d5111330",
-   "6830fe8b2f73",
-   "925f6eabea1e",
-   "828306e59ba6",
-   "238e0d1803d1",
-   "1ece0f26193e",
-   "070cc660f371",
-   "0bcbe32be084",
-   "6dad4e3c8690",
-   "7fade413b36f",
-   "50614ae7bee1",
-   "5aae90cee861"
+   "193f687da289"
   ],
   "brasil-portugal": [
+   "02c42d5753b0",
+   "2728f2370bbf",
+   "06eed383fa70",
+   "0bd3c74543d4",
+   "5a0035230184",
+   "75f0fff9f95e",
+   "78e4eda4c6b9",
+   "da677c44295e",
+   "0c186dce4d15",
+   "2ec5a008c7ea",
+   "0dbfaacc44b6",
+   "f457660a53db",
+   "f1c9e0a3d087",
+   "0325ffc6b761",
+   "02db233ee4e3",
+   "94b1ee63e948",
+   "094686b3544f",
+   "75045448dbbd",
+   "541dcccd0586",
+   "0e2f7e866029",
+   "00587b0f7be8",
+   "7a736a91a9f5",
+   "126a3661cb9d",
+   "992fa3f9babf",
+   "54a3221b96f9",
+   "5d9797f2e0cf",
+   "651406b9bbaa",
    "43bab69e8a88",
    "e1de07267d45",
    "15430b49d2b7",
@@ -451,43 +478,39 @@
    "cbaff5cdca1f",
    "c0ec7cac13a9",
    "b3f0f4f1501a",
-   "cdfebb4e5af3",
-   "a7d43574bc5f",
-   "407f033198e7",
-   "0b81a7962e7b",
-   "af0f6bbfca30",
-   "4f924317608f",
-   "8c6d39c95256",
-   "a3efdadc37ed",
-   "806e5687fdee",
-   "e48ac2f55c90",
-   "a8875e64a93b",
-   "e5d79b15a339",
-   "a49f8412b3fe",
-   "1a53a397b555",
-   "828306e59ba6",
-   "238e0d1803d1",
-   "1ece0f26193e",
-   "009232c56d24",
-   "5b631241e86c",
-   "feef2abfe469",
-   "070cc660f371",
-   "6075ef155ca2",
-   "bca112d75cf3",
-   "d46771b8ac80",
-   "0bcbe32be084",
-   "801ff3adb370",
-   "5b1bfcc643e1",
-   "6dad4e3c8690",
-   "7fade413b36f",
-   "0c2359f1ea84",
-   "0a13b54e76f2",
-   "f05099eeafcd",
-   "be818beb18b8",
-   "5aae90cee861",
-   "a8c4f833e471"
+   "cdfebb4e5af3"
   ],
   "internacional": [
+   "5b29abb5ac7b",
+   "1d9a6e5f9f6a",
+   "8257c702fa0c",
+   "ba286a4d5218",
+   "6250e1587c2e",
+   "5f960262512b",
+   "cc51e90495c5",
+   "73b7bedbab88",
+   "6a47fa1e9b04",
+   "64a3f0bf11b2",
+   "6d3bb1c7d80a",
+   "9c0234f933e5",
+   "1fcc5fa0431a",
+   "896e534b788d",
+   "486fe7df999d",
+   "00a2868f9fe0",
+   "e87dc3875775",
+   "7dca245bcb49",
+   "5a15861b41d6",
+   "626b771892cc",
+   "b5240cf95264",
+   "90e39254bd1b",
+   "fc1866922443",
+   "069d0319394d",
+   "6ffac3ee9f5e",
+   "49f37342ebde",
+   "ab4436405b7b",
+   "1ec18b91a884",
+   "da616df6cb3a",
+   "47a0f1a6bf61",
    "f3a24f5b3c2b",
    "6268e2b56173",
    "0c6ebbc3c4fa",
@@ -728,52 +751,18 @@
    "e4629e2c2ea5",
    "5dafef3b0f9c",
    "193f687da289",
-   "4d9b58f96aa6",
-   "706dcdf0e30b",
-   "5738ec036f55",
-   "4e16c6b7e039",
-   "a8770f78bae2",
-   "284734c6774a",
-   "3f89a00c253a",
-   "e3979ab448ae",
-   "d348d5111330",
-   "a2fcd4a04efb",
-   "6830fe8b2f73",
-   "6aa92e6aa472",
-   "92fdfc9a79e5",
-   "b72a2eb580f3",
-   "3016f8b32730",
-   "b91faabf492a",
-   "1761c53b9b05",
-   "925f6eabea1e",
-   "c3ab9b30597e",
-   "bf40aff0e6ec",
-   "33629381d081",
-   "5987ddf48ea4",
-   "fa1e0d81aeef",
-   "fa02f57e963c",
-   "c3841e40d741",
-   "1dd2bc27ee3b",
-   "05cc06eaae12",
-   "4bd010058b96",
-   "cfb446ad10fb",
-   "347a5291f6d6",
-   "1607c672558e",
-   "26b3facbbcc1",
-   "b22dec832bf9",
-   "66d22ead3eec",
-   "bdc1c904b5f0",
-   "ae2840b1bdf1",
-   "4cd767702b91",
-   "8f803c196dea",
-   "8f0ec0e62e4a",
-   "4365fb2dde93",
-   "45ff6607fc5c",
-   "b983c7c324f9",
-   "a21c57aaf380",
-   "50614ae7bee1"
+   "4d9b58f96aa6"
   ],
   "cadernos": [
+   "522407f21d6c",
+   "2b12346b09d4",
+   "bbf9d441ab08",
+   "c487532fa7d7",
+   "1505ceeeb378",
+   "5f91897fd504",
+   "d836901fc19b",
+   "61589718ff8b",
+   "20c55ee9633f",
    "219946a4eed1",
    "cfba0675e2f3",
    "c460c543108e",
@@ -856,27 +845,7 @@
    "3b5ff9206119",
    "7e9878b9cbb4",
    "0d26ec0e4c07",
-   "43a91b132d5d",
-   "6e12b99bd36a",
-   "a0d8054de8a8",
-   "28a86ce9fc5a",
-   "66da35de53f9",
-   "093fc4c98ab7",
-   "c9aeddcfe88c",
-   "e201771cc809",
-   "7519de3edc18",
-   "00137a9ec049",
-   "9f6c7a875d56",
-   "90c6be16806e",
-   "a52a50282657",
-   "8f99f51b798c",
-   "9efca0190e9c",
-   "1a87e969c2c2",
-   "7023e1944bbb",
-   "0aa74406b354",
-   "82a0bd4a0869",
-   "3ba70d35e8eb",
-   "f314f323663b"
+   "43a91b132d5d"
   ]
  },
  "temas": {
@@ -890,6 +859,1290 @@
   "cadernos": "cadernos e produtividade"
  },
  "itens": [
+  {
+   "id": "02c42d5753b0",
+   "titulo": "Socorro Acioli, Clarice Lispector, Enaldinho, Giuliana Mafra, Maidy Lacerda, Carla Madeira, Junior Rostirola, Raphael Montes, Tamara Klink, Graciliano Ramos, Leandro Karnal e Gabriel Dearo: os autores brasileiros mais vendidos de 2026",
+   "link": "https://news.google.com/rss/articles/CBMisANBVV95cUxNb3dEcEd2aFpEZndLWXg5VERkaDNBNFZPRmxFcUxYamVKNE8yMi1YNXh0Q1JFLUVKMjZBcUQ3R2xoSFcwTnRQUjEyWngwV1lRRHVzV3RTZk94cVo5ZWtKcmlzWVlWX245ZW9jYjFnUXlCMHJ5bExQX214ZXluWmVPVmFDVlljVV9RRFhqcGtnc1h0M1NEd1dEYWVSWm52Y21nUUVud0liVU9xNmJSUFIwYnlGUHRjY2xxdVFMbU1MT1JGZ0dUdzRtZkJnRENuUGhXZmNXaGYzUENmVk1QSnFVYURRYUwxTDBURGotZGtwcFJJbmRQbEJPTU84cXdCeWZ1cW5wVDRVc3JQNGpBdXdJNHJvV3QyUWd3WE5vUWpFQ0ZmRjFDdnhvZFh4UUR3ZUt0Y0FhTmNCN1BhY0U2ZzNQMlJFbUN2b180MmZ3dEQ2RDI2SDBaLXFOd01IdERvV1kzSjVzc0MyYl83LTdMaXhhU0NsUjY2dlFVRGtlS1R0RHpwWGdJNklQWTR2SElqLXlnaTRnallvVF9YTTlrdVRMYWo3cHdvR0J6Z2U0WU5MREI?oc=5",
+   "resumo": "",
+   "fonte": "Terra (via Google)",
+   "fonte_id": "gn-estante-br",
+   "grupo": "brasil-portugal",
+   "idioma": "pt",
+   "publicado_em": "2026-12-22T12:53-03:00",
+   "tags": [
+    "premios"
+   ],
+   "para_voce": {
+    "pontos": 3,
+    "autores": [
+     "Raphael Montes"
+    ],
+    "temas": []
+   },
+   "dia": "2026-12-22"
+  },
+  {
+   "id": "5b29abb5ac7b",
+   "titulo": "The Best Book Club Books of the Year",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5nTkVlanU4aEZMT2tZdWZQWkRnckJacUx5UHd0cFVHbmNaZ1FpT0dGNGQxak9XaW82QS1yd2c1NzZOWnZudDJJdDdYTUxiV25teTVBQmFRV0V2SmVQQmJmWkRqajRRanFkaXdV?oc=5",
+   "resumo": "",
+   "fonte": "Book Riot (via Google)",
+   "fonte_id": "gn-king-en",
+   "grupo": "internacional",
+   "idioma": "en",
+   "publicado_em": "2026-12-22T12:52-03:00",
+   "tags": [],
+   "para_voce": {
+    "pontos": 0,
+    "autores": [],
+    "temas": []
+   },
+   "dia": "2026-12-22"
+  },
+  {
+   "id": "1d9a6e5f9f6a",
+   "titulo": "Puzzle book Murdoku is UK Christmas No 1 bestseller",
+   "link": "https://www.theguardian.com/books/2026/dec/22/puzzle-book-murdoku-is-uk-christmas-no-1-bestseller",
+   "resumo": "The book, which combines sudoku and murder mystery, sold roughly one copy every 15 seconds last week M Garand’s Murdoku has scored the literary world’s Christmas No 1, making it only the second mystery puzzle book to top the festive chart. Murdoku sold 39,939 copies in the seven days to 19…",
+   "fonte": "The Guardian – Books",
+   "fonte_id": "guardian",
+   "grupo": "internacional",
+   "idioma": "en",
+   "publicado_em": "2026-12-22T12:51-03:00",
+   "tags": [
+    "premios"
+   ],
+   "para_voce": {
+    "pontos": 2,
+    "autores": [],
+    "temas": [
+     "suspense"
+    ]
+   },
+   "dia": "2026-12-22"
+  },
+  {
+   "id": "8257c702fa0c",
+   "titulo": "Book Riot’s Deals of the Day for December 22, 2026",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9lODJXOTEzTXVIWUQ2NFA4aFdjWEFkQ1BkMEFqU0lFWEFucmVkcW55YnZnQnJUaXk2RjB0NVR1NFBOUE5tWGtmTTkzaVdRM19GdkJmaFpRVUlGM0c3Z0sxR2xaQ3NnS0c0NE1aTVo2X1g0aWZkV2kzLU5n?oc=5",
+   "resumo": "",
+   "fonte": "Book Riot (via Google)",
+   "fonte_id": "gn-king-en",
+   "grupo": "internacional",
+   "idioma": "en",
+   "publicado_em": "2026-12-22T12:45-03:00",
+   "tags": [],
+   "para_voce": {
+    "pontos": 0,
+    "autores": [],
+    "temas": []
+   },
+   "dia": "2026-12-22"
+  },
+  {
+   "id": "2728f2370bbf",
+   "titulo": "Retrospectiva: 2026 no 451 MHz",
+   "link": "https://quatrocincoum.com.br/noticias/451/retrospectiva-2026-no-451-mhz/",
+   "resumo": "Consolidado como um dos principais espaços de discussão literária no país, o 451 MHz teve muitos motivos para celebrar ao longo de 2026. O podcast dos livros, que vai ao ar todas as sextas-feiras no site da Quatro Cinco Um, nos principais tocadores e também no YouTube, chegou à marca de duzentos…",
+   "fonte": "Quatro Cinco Um",
+   "fonte_id": "quatrocincoum",
+   "grupo": "brasil-portugal",
+   "idioma": "pt",
+   "publicado_em": "2026-12-22T12:16-03:00",
+   "tags": [],
+   "para_voce": {
+    "pontos": 0,
+    "autores": [],
+    "temas": []
+   },
+   "dia": "2026-12-22"
+  },
+  {
+   "id": "06eed383fa70",
+   "titulo": "Pedro Bandeira",
+   "link": "https://quatrocincoum.com.br/colunas/folha-de-rosto/pedro-bandeira/",
+   "resumo": "",
+   "fonte": "Quatro Cinco Um",
+   "fonte_id": "quatrocincoum",
+   "grupo": "brasil-portugal",
+   "idioma": "pt",
+   "publicado_em": "2026-12-22T12:13-03:00",
+   "tags": [],
+   "para_voce": {
+    "pontos": 0,
+    "autores": [],
+    "temas": []
+   },
+   "dia": "2026-12-22"
+  },
+  {
+   "id": "0bd3c74543d4",
+   "titulo": "A insustentável leveza de ler",
+   "link": "https://quatrocincoum.com.br/colunas/autobibliografia/a-insustentavel-leveza-de-ler/",
+   "resumo": "No princípio era a Agatha Christie. Até porque as outras opções não empolgavam. A biblioteca básica da classe média no início dos anos 80 exigia mais esforço físico que mental: Pássaros feridos e Xógum, best-sellers que envergavam a prateleira na casa dos meus pais, tinham intimidadoras 670 e 820…",
+   "fonte": "Quatro Cinco Um",
+   "fonte_id": "quatrocincoum",
+   "grupo": "brasil-portugal",
+   "idioma": "pt",
+   "publicado_em": "2026-12-22T12:10-03:00",
+   "tags": [],
+   "para_voce": {
+    "pontos": 2,
+    "autores": [],
+    "temas": [
+     "fisica"
+    ]
+   },
+   "dia": "2026-12-22"
+  },
+  {
+   "id": "5a0035230184",
+   "titulo": "O que faz uma personagem?",
+   "link": "https://quatrocincoum.com.br/colunas/perspectiva-amefricana/o-que-faz-uma-personagem/",
+   "resumo": "Para pensar os caminhos da coluna em 2027, recorri à releitura dos textos já publicados aqui. Um deles me chamou a atenção e reli o romance resenhado, que me levou a outros livros. Em julho de 2025, quando escrevi nesta coluna a respeito de Sobre a loucura de uma mulher, da surinamesa Astrid…",
+   "fonte": "Quatro Cinco Um",
+   "fonte_id": "quatrocincoum",
+   "grupo": "brasil-portugal",
+   "idioma": "pt",
+   "publicado_em": "2026-12-22T12:05-03:00",
+   "tags": [],
+   "para_voce": {
+    "pontos": 0,
+    "autores": [],
+    "temas": []
+   },
+   "dia": "2026-12-22"
+  },
+  {
+   "id": "75f0fff9f95e",
+   "titulo": "Lari Lima celebra a obra de Djavan em novo projeto musical",
+   "link": "https://infonet.com.br/noticias/cultura/lari-lima-celebra-a-obra-de-djavan-em-novo-projeto-musical/",
+   "resumo": "Show revisita grandes clássicos do cantor e compositor alagoano, propondo uma experiência musical marcada pela poesia, sensibilidade e brasilidade.",
+   "fonte": "Infonet",
+   "fonte_id": "infonet",
+   "grupo": "brasil-portugal",
+   "idioma": "pt",
+   "publicado_em": "2026-12-22T11:53-03:00",
+   "tags": [
+    "sergipe"
+   ],
+   "para_voce": {
+    "pontos": 0,
+    "autores": [],
+    "temas": []
+   },
+   "quando": null,
+   "dia": "2026-12-22"
+  },
+  {
+   "id": "ba286a4d5218",
+   "titulo": "The 2027 book releases everyone will be talking about next year",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdHd2bVNndklLNGM1SGdaeXFmdGpLTVk4VThZcjQ0ellNWUotSlI5Rm1qM1B0YVItMlBZT0dIT2pmX3RHQkRvbUZmVHAyZlpYSjRQOEhBMzlhazI4a194VExtM05MeDZ2QUxITVNYTWxvWUNVX1RxTFIzVHFraXRfWFJ4Q3EyMXpXTFN0aW5rMEw3dW8tQUVpUzA2SQ?oc=5",
+   "resumo": "",
+   "fonte": "London Evening Standard (via Google)",
+   "fonte_id": "gn-prizes",
+   "grupo": "internacional",
+   "idioma": "en",
+   "publicado_em": "2026-12-22T11:18-03:00",
+   "tags": [],
+   "para_voce": {
+    "pontos": 0,
+    "autores": [],
+    "temas": []
+   },
+   "dia": "2026-12-22"
+  },
+  {
+   "id": "78e4eda4c6b9",
+   "titulo": "Os supremos se enfrentam",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5LbE5XUGM2RGMzam1mQVRqcjk2dGxic2o4Z3FYMTE0TUV0OU51QUhlT2hrUEtuU0p4dFRCZ2dyeDBuVG91RWVDWHoyNTV0ckFHVXU5eTRJcnFGdjZLT25GQmdudkxETEpaYzYzQQ?oc=5",
+   "resumo": "",
+   "fonte": "Academia Brasileira de Letras | (via Google)",
+   "fonte_id": "gn-premios-br",
+   "grupo": "brasil-portugal",
+   "idioma": "pt",
+   "publicado_em": "2026-12-22T11:16-03:00",
+   "tags": [],
+   "para_voce": {
+    "pontos": 0,
+    "autores": [],
+    "temas": []
+   },
+   "dia": "2026-12-22"
+  },
+  {
+   "id": "da677c44295e",
+   "titulo": "A aventura de fantasia que encantou gerações e transformou um velho guarda-roupa em passagem para um dos universos mais fascinantes do cinema, no Disney+",
+   "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOekdvc2ZGWTVwSmw5WmNUY09hRllHanc2VmN2R2JHZDlyZHBjZ1cxTTEwTXMtOWo2ZEU5QXRPcmgzLXBMaGhsRVQ2bFp5VkNmSm5LcUZYaTU1aW55LVhhbDd0TG5Tc1lSRjBXTUpRSkEzQ3R5amdfZVRkeElyZjRENUs3amhFQXQzVEFxUmJKS19naU9IWmhOSlo4WE9xX1FtYXhXQXM4cllkVlJxVTN5WTQ4VHVKaXJYazlWNFZIZ3gxYVI5ai1YcUI2MWxZUndqei1WUUJKYTUxdVFPTkN5MTJ0U1VwTjNEWUlwQ3hzd1dDRU1lXzczbEZKSE5PY01PQzBTVk9wSW1RU1JkU0hJd1JINVNkdw?oc=5",
+   "resumo": "",
+   "fonte": "Revista Bula (via Google)",
+   "fonte_id": "gn-acompanhados-br",
+   "grupo": "brasil-portugal",
+   "idioma": "pt",
+   "publicado_em": "2026-12-22T11:10-03:00",
+   "tags": [],
+   "para_voce": {
+    "pontos": 1,
+    "autores": [],
+    "temas": [
+     "fantasia"
+    ]
+   },
+   "dia": "2026-12-22"
+  },
+  {
+   "id": "0c186dce4d15",
+   "titulo": "Página Cinco: Literatura brasileira: 5 destaques entre minhas leituras em 2026",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeXN3dDYtbkowRldQQktDT3pNN3JRN1hyRXpuMjh2OUxjT3NlSDFXZXc1ckNOWkpOblJJTjg3SUZEc2hVWGVuRl9VNlU5ZWN2c2t4Rkh3NnUzRllRU2NnWUlKQUNPUTB3SzltQm9HRDhRWm10bW1xaFpjaWRsNFpDYU9TQnJ3NG10QV9zQ0xxNzNwb3RwM1hvN0xUM2lwMkhiQWFRTmU4ZW9yeW1RRkFhbjgyTm1Ndw?oc=5",
+   "resumo": "",
+   "fonte": "UOL (via Google)",
+   "fonte_id": "gn-mercado-br",
+   "grupo": "brasil-portugal",
+   "idioma": "pt",
+   "publicado_em": "2026-12-22T10:30-03:00",
+   "tags": [],
+   "para_voce": {
+    "pontos": 0,
+    "autores": [],
+    "temas": []
+   },
+   "dia": "2026-12-22"
+  },
+  {
+   "id": "2ec5a008c7ea",
+   "titulo": "Palomma Duarte acerta volta à Globo em novela protagonizada por Marina Ruy Barbosa",
+   "link": "https://redir.folha.com.br/redir/online/ilustrada/rss091/*https://f5.folha.uol.com.br/colunistas/outro-canal/2026/12/palomma-duarte-acerta-volta-a-globo-em-novela-protagonizada-por-marina-ruy-barbosa.shtml",
+   "resumo": "Palomma Duarte está de volta à Globo . A atriz está no elenco de \"Romance em São Paulo\" , próxima novela das dez da emissora, que estreia em abril. Seu último trabalho na emissora foi em \"Garota do Momento\", de 2024. Leia mais (12/22/2026 - 10h20)",
+   "fonte": "Folha – Ilustrada",
+   "fonte_id": "folha",
+   "grupo": "brasil-portugal",
+   "idioma": "pt",
+   "publicado_em": "2026-12-22T10:20-03:00",
+   "tags": [],
+   "para_voce": {
+    "pontos": 0,
+    "autores": [],
+    "temas": []
+   },
+   "dia": "2026-12-22"
+  },
+  {
+   "id": "0dbfaacc44b6",
+   "titulo": "Pearl S. Buck, vencedor do Nobel de Literatura: \"O próprio crescimento contém a semente da felicidade, porque seguir em frente e se transformar também faz parte de uma vida plena\"",
+   "link": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxNakljcjBWQ1RSSUg1cjRHNjFQVGszVmVtRWNabmM3M2F1eTRBYWRSanZfTDBKb0F1Rml0aWdvSWozVEpfMEZmRU1VNFpIWm9DV1hnc1FSTGJ2N3JfZ0szUV9NYW1Ccl9ULWlYQ1JLdmd4aURmTlNkc0pON1NPVFRBMmc0eTJJRExUcy1OYVQ1RGlqaEZBZmdWNlJyTFM2Q1A5ajQzSWFEUkdzNmZtczlRTmZxYi1aUEhxQUhuQ19mWUJka0Zyb09USW44andBWEpLQVEtNExFMVV1THBReF9iUnM1bnNndTJNencxMHh6ZW1SRWdxb0VvWVZjbEhaa2daam9vSm1GOG9vZTRLbWktN195ZF9lZzZJTWVwNktiMlJLZE9hYkxTbFB1MDRoYTgzZ2szVkw1Mmx4SGhZSnFlSC11bi12UWZ2TDRmVVU4Mng2M25rQlUwNw?oc=5",
+   "resumo": "",
+   "fonte": "Diario de Pernambuco (via Google)",
+   "fonte_id": "gn-premios-br",
+   "grupo": "brasil-portugal",
+   "idioma": "pt",
+   "publicado_em": "2026-12-22T09:58-03:00",
+   "tags": [
+    "premios"
+   ],
+   "para_voce": {
+    "pontos": 0,
+    "autores": [],
+    "temas": []
+   },
+   "dia": "2026-12-22"
+  },
+  {
+   "id": "522407f21d6c",
+   "titulo": "Second Brain (@secondbrain1): \"how to unlock superhuman focus & attention:\"",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5xX1l2cFd3bFFqS0hoUmJYRHJneWVoYktSdU5JUDYzdk56akNJUlNmZ2MxcDJtZ1JFbTdJazkwaTF6MERlRkpobXRJdk5QZ01hNXhBRDBLZG9iZVZDaFM0Rw?oc=5",
+   "resumo": "",
+   "fonte": "Substack (via Google)",
+   "fonte_id": "gn-produtividade-en",
+   "grupo": "cadernos",
+   "idioma": "en",
+   "publicado_em": "2026-12-22T09:33-03:00",
+   "tags": [
+    "cadernos"
+   ],
+   "para_voce": {
+    "pontos": 1,
+    "autores": [],
+    "temas": [
+     "cadernos"
+    ]
+   },
+   "dia": "2026-12-22"
+  },
+  {
+   "id": "f457660a53db",
+   "titulo": "O Natal iluminado do mercado editorial",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQeGFZamxqazY5QS1lQ2g5SzlTVmFSTjl4dEM1SGJyd3gtb2Jkb0FyMU5zbnAtblJpRTlna1JiNlpaNjdRbGJRSmRPcFpxRWhwUFZYNE1aY1hwMExiaUk1VndYRzNWd1M1ZUE0U0JZdkdEMlpuXzluaEV2TEE4bW1HRmpnNzZVWVNqZlpIdw?oc=5",
+   "resumo": "",
+   "fonte": "Diário de Uberlândia (via Google)",
+   "fonte_id": "gn-mercado-br",
+   "grupo": "brasil-portugal",
+   "idioma": "pt",
+   "publicado_em": "2026-12-22T09:00-03:00",
+   "tags": [],
+   "para_voce": {
+    "pontos": 0,
+    "autores": [],
+    "temas": []
+   },
+   "dia": "2026-12-22"
+  },
+  {
+   "id": "6250e1587c2e",
+   "titulo": "The 5 Most Confusing Fantasy Books, Ranked",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5xWGVCX01VS1o4aktwUThja21oYU5GYjJScjM2N1VLeVNBWkRrV0JkZ2ZGWDJLVEJ3MG9TQmpkSXF1RW1lQl95Vk1hYzdZWUR2dWZPWDlkWGtJR21VOF9sakpkeDh1TVU2?oc=5",
+   "resumo": "",
+   "fonte": "Collider (via Google)",
+   "fonte_id": "gn-estante-en",
+   "grupo": "internacional",
+   "idioma": "en",
+   "publicado_em": "2026-12-22T08:52-03:00",
+   "tags": [],
+   "para_voce": {
+    "pontos": 2,
+    "autores": [],
+    "temas": [
+     "fantasia"
+    ]
+   },
+   "dia": "2026-12-22"
+  },
+  {
+   "id": "5f960262512b",
+   "titulo": "Jhumpa Lahiri, the Pulitzer-winning novelist who started again in Italian",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5KNU9yUFhlcWtydjFaZkR3ZHo3TEFQWEFaZlREMFktTW1JdkFrTVpySUNLT0pNUXhfX2UyNTYzRWswMkx0UkFVVHJlVmJlM3ZlN3JOa1ktbEZfdw?oc=5",
+   "resumo": "",
+   "fonte": "Martin Cid Magazine (via Google)",
+   "fonte_id": "gn-prizes",
+   "grupo": "internacional",
+   "idioma": "en",
+   "publicado_em": "2026-12-22T08:51-03:00",
+   "tags": [],
+   "para_voce": {
+    "pontos": 0,
+    "autores": [],
+    "temas": []
+   },
+   "dia": "2026-12-22"
+  },
+  {
+   "id": "cc51e90495c5",
+   "titulo": "Lit Hub Daily: December 22, 2026",
+   "link": "https://lithub.com/lit-hub-daily-december-22-2026/",
+   "resumo": "Of the thousands of articles we published this year, these are the ones you loved (or at least clicked on) the most. | Lit Hub “America’s legal system doesn’t just make it hard to build good infrastructure. It also, diabolically,",
+   "fonte": "Literary Hub",
+   "fonte_id": "lithub",
+   "grupo": "internacional",
+   "idioma": "en",
+   "publicado_em": "2026-12-22T08:30-03:00",
+   "tags": [],
+   "para_voce": {
+    "pontos": 0,
+    "autores": [],
+    "temas": []
+   },
+   "dia": "2026-12-22"
+  },
+  {
+   "id": "73b7bedbab88",
+   "titulo": "Why Netflix Is Beginning Its Narnia Adaptation With The Sixth Book Instead Of The First",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPdDFSVGQxS2J4QjFBNHlNbFhXa2MyQ2ZmUXNqUXZkMkJJNTZDTTd2WXBMQXlyVXhfNXc0RHc5TmxwNVZhUUJJOFNFTDBuaVpqZ2dzYWpwaFJ6Z0Fib2ZacmNLd3ItTHBzZkU3SmY1WV9sZy1TTzRiM1k2dXJxSmxaRFprbkliaXBnM3c2REdvUGlUZ0VXdThGell3cXZjZURENTN4WG91M21nYXVMSmk1SjRVTGdYT0FLWkpWeU50MzUzU0lQT2l6dTBnSDE1ZUpTWk80bnVGZktsQ2o1YlVDR3d0ejPSAeoBQVVfeXFMT294WG1GV204ZUlLN1VfZ2hpNmRqWkhMeVV5aEs0VnA4MTFMbmVFOGE5My1lTkNrU3pNa2xiVlMwRmw0QmVZNnVaZVdyV1FEdi1rQ2p5X3lzM2lSclhtVW0tTWlEZnlxUWhTb2tGdFMwXzRZR0txeXVvS0NMSGlhd0pkTU9jaW1oU0RvT2Q0emJwN2dfQmIzQi12SEVFN0luQUNHNXlwbDlPWUlLVjViTHBvaE9zTmphNTdOMm5NM1hSMUVZdDJGcTBMQXVQYkU5NkFwbk95N0gtRF9PNFJ4YkR1SFJHT2RjaFZn?oc=5",
+   "resumo": "",
+   "fonte": "Times Now (via Google)",
+   "fonte_id": "gn-estante-en",
+   "grupo": "internacional",
+   "idioma": "en",
+   "publicado_em": "2026-12-22T08:30-03:00",
+   "tags": [],
+   "para_voce": {
+    "pontos": 1,
+    "autores": [
+     "C. S. Lewis"
+    ],
+    "temas": []
+   },
+   "dia": "2026-12-22"
+  },
+  {
+   "id": "2b12346b09d4",
+   "titulo": "Handwriting Competition at Baljagat on December 25",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQb2Y5RjhkQnpvXzBhbFNGT1dHTlNOVHp5dXI5bU9EV3V1azJsVG54LTFVUnlsQ183eWxKU244bGFiSGtjSHpETGpQWmxFamdTOUFITG94Y0dmWTIxdGtXQkVtRUkzUmE1bWwtaFVzbWxBZUc3N19sVDNrOHV1MmpETmU1cFgwYzlLZG4tcVZqRTVaZw?oc=5",
+   "resumo": "",
+   "fonte": "The Live Nagpur (via Google)",
+   "fonte_id": "gn-cadernos-en",
+   "grupo": "cadernos",
+   "idioma": "en",
+   "publicado_em": "2026-12-22T08:20-03:00",
+   "tags": [
+    "cadernos"
+   ],
+   "para_voce": {
+    "pontos": 1,
+    "autores": [],
+    "temas": [
+     "cadernos"
+    ]
+   },
+   "dia": "2026-12-22"
+  },
+  {
+   "id": "f1c9e0a3d087",
+   "titulo": "Novo livro questiona quem decide o que é literatura no Brasil",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNHFBQ1VWU0pESnFXVDYwUV93ay0yZXZqV2laendFUkhibmhzbDJyakZHMUZxVXFTaDdBSTZ5dDVra2FxYnVsM05ESGViZHBMdzhHZ2tMVW1YUDFLNjRMaEhHbmtnZDJHLXJhWThodVRoTVd3V25ZdVd1VVgxUXl5NDNrSlpoVGxYUm8zVGF0bmdVTWVSRzJCRVlfZnJPZk5HMjNZ?oc=5",
+   "resumo": "",
+   "fonte": "www.bra1.com.br (via Google)",
+   "fonte_id": "gn-mercado-br",
+   "grupo": "brasil-portugal",
+   "idioma": "pt",
+   "publicado_em": "2026-12-22T08:17-03:00",
+   "tags": [
+    "lancamentos"
+   ],
+   "para_voce": {
+    "pontos": 0,
+    "autores": [],
+    "temas": []
+   },
+   "dia": "2026-12-22"
+  },
+  {
+   "id": "0325ffc6b761",
+   "titulo": "Os livros que chegam ao cinema em 2027",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOb1VTeDJjLXVERC0yS1gzQzVQV1hhTEhPeGFVNnV3U2MzRk05Z1kyN1p5VkJQV2YzZ0U2OXdvUUE0NjctREY2N1hBbUNsU0dDMkVuZHdBeXFNSkJoOW9qTkZIVURnbmNDbkZIcnJ0clNJS25pdXVUSnB6MVlEUFBFYUJuNjFNczBOblkxS2NZbw?oc=5",
+   "resumo": "",
+   "fonte": "SAPO (via Google)",
+   "fonte_id": "gn-estante-br",
+   "grupo": "brasil-portugal",
+   "idioma": "pt",
+   "publicado_em": "2026-12-22T08:00-03:00",
+   "tags": [],
+   "para_voce": {
+    "pontos": 0,
+    "autores": [],
+    "temas": []
+   },
+   "dia": "2026-12-22"
+  },
+  {
+   "id": "02db233ee4e3",
+   "titulo": "Novo livro de contos 'Maranhão' explora desigualdade e esquecimento no Brasil",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQY29lMlN1VkMwNWhqTlBidHVkZ2tjMm9OSXBaandGak9OQUF6TVctQXhsQmxKV3Z6VENRNHhWVkRyZ1FQY1dKODM4MG1KaDgxNUR0cmVLb3FQQmJTY1EtazlDMmZEN0w5NnNWRXFWdVd6LXdXbGItak1HbGxjZi1Wanl5Z01zbld2c0ktUi03S1VRcXh4NTV5ZV9iZFdoVUNHa0UtNmpiVGxtZ09GZU9jNkV6bG9Xdw?oc=5",
+   "resumo": "",
+   "fonte": "www.bra1.com.br (via Google)",
+   "fonte_id": "gn-mercado-br",
+   "grupo": "brasil-portugal",
+   "idioma": "pt",
+   "publicado_em": "2026-12-22T07:32-03:00",
+   "tags": [
+    "lancamentos"
+   ],
+   "para_voce": {
+    "pontos": 0,
+    "autores": [],
+    "temas": []
+   },
+   "dia": "2026-12-22"
+  },
+  {
+   "id": "94b1ee63e948",
+   "titulo": "Novo filme de Nárnia, da Netflix, faz o que grandes estúdios de Hollywood não conseguiram em 55 anos",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9pcEVJWDRIdDVhLTA1OFM0M3AyZzdob3JQUTFheUh4bzJWOERLanRlaHBlc3JqMWFkNkxmOU5mRXdaVHZ6b29oNGstVVVwUTBPbk9WTXJWYlhwVENuenp0cndQaDB1SjlpMnZNcGFMZ2vSAXZBVV95cUxNV0t6SjlIclA2S1ZXQjN1UDI1YnpHR3B2VF9FRzZDNXhfOWpxS0otckEtSFlxM1dQeU9GUVdEd0NZWF8wb09relkwR2gyaHF0eUdSbjhNLTU2RWJiMTlMMjdmNEpRNWRwM1puWGw4ZXZQeWRTbVdR?oc=5",
+   "resumo": "",
+   "fonte": "AdoroCinema (via Google)",
+   "fonte_id": "gn-estante-br",
+   "grupo": "brasil-portugal",
+   "idioma": "pt",
+   "publicado_em": "2026-12-22T07:30-03:00",
+   "tags": [],
+   "para_voce": {
+    "pontos": 1,
+    "autores": [
+     "C. S. Lewis"
+    ],
+    "temas": []
+   },
+   "dia": "2026-12-22"
+  },
+  {
+   "id": "6a47fa1e9b04",
+   "titulo": "Pizza Hut’s BOOK IT! Passes 1 Million Readers",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBidnZnYVJDZUNRZVpWQjF0d3AxNXlyUTRXNXFiT21JRVZ1akVibkRhWFNZWmRTbmlJVlNzZ2dQdURlNC1idFFVeUpzNTRTbGVUVDFtTVM3VjRwUWNZTDBERGxEdDY3a3otZlNZ?oc=5",
+   "resumo": "",
+   "fonte": "Book Riot (via Google)",
+   "fonte_id": "gn-king-en",
+   "grupo": "internacional",
+   "idioma": "en",
+   "publicado_em": "2026-12-22T07:03-03:00",
+   "tags": [],
+   "para_voce": {
+    "pontos": 0,
+    "autores": [],
+    "temas": []
+   },
+   "dia": "2026-12-22"
+  },
+  {
+   "id": "64a3f0bf11b2",
+   "titulo": "He Wrote the Ultimate Guide to Stewart’s Shops Ice Cream Flavors",
+   "link": "https://www.nytimes.com/2026/12/22/dining/stewarts-shops-ice-cream-flavor-index.html",
+   "resumo": "The graphic designer Mitch Smith spent nearly a year codifying all the flavors of his favorite ice cream chain.",
+   "fonte": "The New York Times – Books",
+   "fonte_id": "nyt",
+   "grupo": "internacional",
+   "idioma": "en",
+   "publicado_em": "2026-12-22T07:02-03:00",
+   "tags": [],
+   "para_voce": {
+    "pontos": 0,
+    "autores": [],
+    "temas": []
+   },
+   "dia": "2026-12-22"
+  },
+  {
+   "id": "6d3bb1c7d80a",
+   "titulo": "6 Weird and Wonderful Jewel-Box Museums in London",
+   "link": "https://www.nytimes.com/2026/12/22/travel/hidden-gem-museums-london.html",
+   "resumo": "Make a literary pilgrimage to Charles Dickens’s home, admire fans adorned by Gauguin and Dalí, or explore centuries’ worth of anatomical curiosities.",
+   "fonte": "The New York Times – Books",
+   "fonte_id": "nyt",
+   "grupo": "internacional",
+   "idioma": "en",
+   "publicado_em": "2026-12-22T07:00-03:00",
+   "tags": [],
+   "para_voce": {
+    "pontos": 0,
+    "autores": [],
+    "temas": []
+   },
+   "dia": "2026-12-22"
+  },
+  {
+   "id": "9c0234f933e5",
+   "titulo": "The Lord of the Rings at 25: 10 unforgettable trilogy moments",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1EbkthWG1IRi1vNWNQMUVlb3MzZXJjZmhjVDRPVnpyc1AxQUFjM3d5SGhjVjRGQklwT0hPNm9MQ1ZzSlNnUW5YaWZ1MWZXWGxUN1JnQW9TY2dEaG8yb0FxNg?oc=5",
+   "resumo": "",
+   "fonte": "Ynetnews (via Google)",
+   "fonte_id": "gn-estante-en",
+   "grupo": "internacional",
+   "idioma": "en",
+   "publicado_em": "2026-12-22T06:28-03:00",
+   "tags": [],
+   "para_voce": {
+    "pontos": 3,
+    "autores": [
+     "J. R. R. Tolkien"
+    ],
+    "temas": []
+   },
+   "dia": "2026-12-22"
+  },
+  {
+   "id": "094686b3544f",
+   "titulo": "O grito de Johnny Rotten atravessa a História, diz Greil Marcus em Marcas de Batom",
+   "link": "https://www.publico.pt/2026/12/22/culturaipsilon/noticia/grito-johnny-rotten-atravessa-historia-2199001",
+   "resumo": "O livro de culto Marcas de Batom volta às livrarias. Uma “história secreta” que vai da Idade Média ao punk.",
+   "fonte": "Público – Cultura",
+   "fonte_id": "publico",
+   "grupo": "brasil-portugal",
+   "idioma": "pt",
+   "publicado_em": "2026-12-22T06:21-03:00",
+   "tags": [],
+   "para_voce": {
+    "pontos": 0,
+    "autores": [],
+    "temas": []
+   },
+   "dia": "2026-12-22"
+  },
+  {
+   "id": "1fcc5fa0431a",
+   "titulo": "Wilderness Songs by Justin Anderson review – a guide to the music of nature",
+   "link": "https://www.theguardian.com/books/2026/dec/22/wilderness-songs-by-justin-anderson-review-a-guide-to-the-music-of-nature",
+   "resumo": "From the calls of snow leopards to the growls of hippos, an eye-opening tour of animal sounds that includes audio clips When I first set foot in the Borneo jungle, the biggest shock was the noise. I kept thinking: this can’t be real. Walls of sound rose and fell as if someone were sliding faders on…",
+   "fonte": "The Guardian – Books",
+   "fonte_id": "guardian",
+   "grupo": "internacional",
+   "idioma": "en",
+   "publicado_em": "2026-12-22T06:00-03:00",
+   "tags": [],
+   "para_voce": {
+    "pontos": 0,
+    "autores": [],
+    "temas": []
+   },
+   "dia": "2026-12-22"
+  },
+  {
+   "id": "896e534b788d",
+   "titulo": "The Long Walk Ending Explained: Pete Wins, Ray Makes the Ultimate Choice, and That Final Wish Changes King's Ending",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOYjYybXpiRjBrX3BMZVNwV0VHblN5ckVuNkNYeEY4RUZJUTN3bGFFZmUtU0FvbDZRbHI2NFdGZWt3NGloSm10eHk0T3VnOWQxejNnX3hNSTExVkQ2MDMyTVNiR1g1MUF5TkxEZUMyM2M4Y01JSE84RGJqejJLMHowcGdDNlNkUU1zT0tWaE1Lc19KRlJpOXRTMGtITHdfUzJxUkZYNjlMVklWSk9sZTM2azRwWVB4d3c0bXBKczZpTGhRYktDNS1XMHFoTFJXajJyUVE4?oc=5",
+   "resumo": "",
+   "fonte": "www.mcgoo.com.au (via Google)",
+   "fonte_id": "gn-king-en",
+   "grupo": "internacional",
+   "idioma": "en",
+   "publicado_em": "2026-12-22T05:58-03:00",
+   "tags": [
+    "premios"
+   ],
+   "para_voce": {
+    "pontos": 0,
+    "autores": [],
+    "temas": []
+   },
+   "dia": "2026-12-22"
+  },
+  {
+   "id": "486fe7df999d",
+   "titulo": "The Most Popular Lit Hub Stories of 2026",
+   "link": "https://lithub.com/the-most-popular-lit-hub-stories-of-2026/",
+   "resumo": "Every year, Literary Hub publishes thousands of free articles—features, blog posts, reading lists, excerpts, essays, fiction, nonfiction, and poetry—all written, edited, and formatted by humans. Here are the ones you loved (or at least clicked on) the most in 2026.",
+   "fonte": "Literary Hub",
+   "fonte_id": "lithub",
+   "grupo": "internacional",
+   "idioma": "en",
+   "publicado_em": "2026-12-22T05:50-03:00",
+   "tags": [],
+   "para_voce": {
+    "pontos": 0,
+    "autores": [],
+    "temas": []
+   },
+   "dia": "2026-12-22"
+  },
+  {
+   "id": "bbf9d441ab08",
+   "titulo": "F.MIS promove palestra sobre ética profissional, liderança, gestão do tempo e produtividade para servidores",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNUmdLXzg3VjFiOWRCa3MybEdqb0lXempHYkU3RmI1RVhJZ2s3RXUwQkQzbzlIdy0wQVB1WWNTc2dHNkRfclhGdEtvcjU4cGFid21RTXZjVmRlVW1JQU1WRC1oampPcjJGTlk5eEFWaGI1YndaaTczR2x0Tzlob2ktc050MTRqeXB5ajl6ZEF4d2FNa0hWQWFERXhvcmdrS3VRWmNyY0pSYlAyeTV0eS0xQ1gxLTlXLTNrd1lSOHVMN3BYN01ULVBrN3RXSV9PQ2V5eXpad2RPSmp3RWJxWG5F?oc=5",
+   "resumo": "",
+   "fonte": "Rádio MIS RJ (via Google)",
+   "fonte_id": "gn-produtividade-pt",
+   "grupo": "cadernos",
+   "idioma": "pt",
+   "publicado_em": "2026-12-22T05:48-03:00",
+   "tags": [
+    "cadernos"
+   ],
+   "para_voce": {
+    "pontos": 2,
+    "autores": [],
+    "temas": [
+     "filosofia",
+     "cadernos"
+    ]
+   },
+   "dia": "2026-12-22"
+  },
+  {
+   "id": "00a2868f9fe0",
+   "titulo": "Why America Stopped Being Able to Build Things",
+   "link": "https://lithub.com/why-america-stopped-being-able-to-build-things/",
+   "resumo": "Building infrastructure is hard, even under the best of circumstances. Land and labor are expensive. Taking on debt to fund projects is controversial and risky. Coordinating across federal, state, and local governments can be excruciating. Environmental goals may be in",
+   "fonte": "Literary Hub",
+   "fonte_id": "lithub",
+   "grupo": "internacional",
+   "idioma": "en",
+   "publicado_em": "2026-12-22T05:40-03:00",
+   "tags": [],
+   "para_voce": {
+    "pontos": 0,
+    "autores": [],
+    "temas": []
+   },
+   "dia": "2026-12-22"
+  },
+  {
+   "id": "75045448dbbd",
+   "titulo": "Best-seller e com 18 milhões de inscritos, Giuliana Mafra vê o livro como solução para vício em tela",
+   "link": "https://www.estadao.com.br/cultura/literatura/best-seller-e-com-18-milhoes-de-inscritos-giuliana-mafra-ve-o-livro-como-solucao-para-vicio-em-tela/",
+   "resumo": "",
+   "fonte": "Estadão – Cultura",
+   "fonte_id": "estadao",
+   "grupo": "brasil-portugal",
+   "idioma": "pt",
+   "publicado_em": "2026-12-22T05:30-03:00",
+   "tags": [
+    "premios"
+   ],
+   "para_voce": {
+    "pontos": 0,
+    "autores": [],
+    "temas": []
+   },
+   "dia": "2026-12-22"
+  },
+  {
+   "id": "541dcccd0586",
+   "titulo": "Best-seller e com 18 milhões de inscritos, Giuliana Mafra vê o livro como solução para vício em tela",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNaWN0T1g3UDlMaG9GdER6N3g4ekZNTnplZHExVHBJSmhDRXVpTnIzOGhFT1RXY0NsTmdpMng2YjdoNlpna1kxREMtY1Q0N3kwT3NjUU9odmZPc3ZIdjFid3VXZ0hid1M1Y0FQZlpmM2xLZHpOYWZSc1R4T1R0THowV09ZbWlTM3BULVNtOF96emwxaW1RWXRZZWd5N0FsVUhKdmR5STF6ZXN1cTV5TXppX2ZSd0FUcDdUMmNmMnAtaWdKNXRWRmhoaVdyaFpQbUNEQnRlUEIzaHFKd1gyV2F30gHkAUFVX3lxTE5JaF85aURieWhOR3cyTkhqdEJfV1A4X1kyZXpEQ3d6LU5YaWRGRlJ1TnJ2b0Q3V2tPaDdHRWNsbVlJcHJrbGhKTnV0SEpiejVPYlltWkFUMnhlZ0lXZVktX1pJZXpHSE1sNEx5Qmt5T3ItTklwRDBtMmUxNFRaek15cHkxc3ZNa0ZXMDhoa1ZsVmRzemtDOHAwNlpTY2s4NFNTUlB2Ynl3aDE0N1gwQ3VvZW9aYW85Z2NYVW13dm0yYTE3N3o5SFpmNjJKYXdSUTJ5SmttMDJEelVsNENadGhldm05NA?oc=5",
+   "resumo": "",
+   "fonte": "Estadão (via Google)",
+   "fonte_id": "gn-mercado-br",
+   "grupo": "brasil-portugal",
+   "idioma": "pt",
+   "publicado_em": "2026-12-22T05:30-03:00",
+   "tags": [
+    "premios"
+   ],
+   "para_voce": {
+    "pontos": 0,
+    "autores": [],
+    "temas": []
+   },
+   "dia": "2026-12-22"
+  },
+  {
+   "id": "e87dc3875775",
+   "titulo": "All Our Feasts: In Praise of Writing About Food and Hunger",
+   "link": "https://lithub.com/all-our-feasts-in-praise-of-writing-about-food-and-hunger/",
+   "resumo": "Among the best meals I have ever had was a hot dog I devoured standing over a trash can at Wrigley Field. Like any sentient being, I like hot dogs, but the Chicago variety (and this is perhaps a statement",
+   "fonte": "Literary Hub",
+   "fonte_id": "lithub",
+   "grupo": "internacional",
+   "idioma": "en",
+   "publicado_em": "2026-12-22T05:30-03:00",
+   "tags": [],
+   "para_voce": {
+    "pontos": 0,
+    "autores": [],
+    "temas": []
+   },
+   "dia": "2026-12-22"
+  },
+  {
+   "id": "7dca245bcb49",
+   "titulo": "How the British Press Misleads the World",
+   "link": "https://lithub.com/how-the-british-press-misleads-the-world/",
+   "resumo": "In October, British actress Bethany Antonia—most known to Americans for her role on the HBO Game of Thrones prequel House of the Dragon—was in rehearsal in England for the BBC dance competition show Strictly Come Dancing. In a clip from",
+   "fonte": "Literary Hub",
+   "fonte_id": "lithub",
+   "grupo": "internacional",
+   "idioma": "en",
+   "publicado_em": "2026-12-22T05:10-03:00",
+   "tags": [],
+   "para_voce": {
+    "pontos": 0,
+    "autores": [],
+    "temas": []
+   },
+   "dia": "2026-12-22"
+  },
+  {
+   "id": "c487532fa7d7",
+   "titulo": "Can't read the doctor's handwriting? Now Google Lens will help you.",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdUNDU2I0T2dkbFRWRThaLVNyN0ZCRHFPWUZhNDJWZjZQcFFFNDYtVy1xd0xpNDhDb1RBLW5PR0YyQWdmZ2VMMVk3ZjdwZE9kNi1pSGdTbTViYV96U1VUeVRRWGRwX1FhSERqRmd4SG9VNThNYmVISVVKYVpVbVlGYVlKOVZhQ1JxbkNkVXdPSlRKX0FNcGxNTw?oc=5",
+   "resumo": "",
+   "fonte": "TechPana (via Google)",
+   "fonte_id": "gn-cadernos-en",
+   "grupo": "cadernos",
+   "idioma": "en",
+   "publicado_em": "2026-12-22T05:00-03:00",
+   "tags": [
+    "cadernos"
+   ],
+   "para_voce": {
+    "pontos": 1,
+    "autores": [],
+    "temas": [
+     "cadernos"
+    ]
+   },
+   "dia": "2026-12-22"
+  },
+  {
+   "id": "5a15861b41d6",
+   "titulo": "The Adventures of Natsuko by Yukio Mishima review – everything about the Japanese great’s early novel is a surprise",
+   "link": "https://www.theguardian.com/books/2026/dec/22/the-adventures-of-natsuko-by-yukio-mishima-review-everything-about-the-japanese-greats-early-novel-is-a-surprise",
+   "resumo": "With an impulsive heroine and a wild bear chase, this farcical romantic comedy, written in 1951 but only now published in English, shows Mishima’s lighter side It’s hard to write about Yukio Mishima without beginning with the facts of his spectacular death. His ritual suicide in 1970 after a failed…",
+   "fonte": "The Guardian – Books",
+   "fonte_id": "guardian",
+   "grupo": "internacional",
+   "idioma": "en",
+   "publicado_em": "2026-12-22T04:00-03:00",
+   "tags": [],
+   "para_voce": {
+    "pontos": 0,
+    "autores": [],
+    "temas": []
+   },
+   "dia": "2026-12-22"
+  },
+  {
+   "id": "1505ceeeb378",
+   "titulo": "Nepalese girl Prakriti Malla’s handwriting amazed millions of people",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaGlWUTkwOFBIWGY1VjVOQjliM0cyYXM2OEhxbTA5UUs3ZzY2cldaX3h2Z0d3NnNYQkQ4Q0hCelU4NWtxSjRqcXRTWkpub3ozb2V5V29UaUFvaUprQzRLb2VEVlhidUhTZmdQTlZlY0xOQTVZQjk3WGhjQm1uekdHNHJoLUVRRHZiWUxfM1JmREV5TmhuVktISEJ2MkE3ekJOb1Q4ampZUGw?oc=5",
+   "resumo": "",
+   "fonte": "Zamin.uz (via Google)",
+   "fonte_id": "gn-cadernos-en",
+   "grupo": "cadernos",
+   "idioma": "en",
+   "publicado_em": "2026-12-22T03:45-03:00",
+   "tags": [
+    "cadernos"
+   ],
+   "para_voce": {
+    "pontos": 1,
+    "autores": [],
+    "temas": [
+     "cadernos"
+    ]
+   },
+   "dia": "2026-12-22"
+  },
+  {
+   "id": "626b771892cc",
+   "titulo": "So, Did J.R.R. Tolkien Actually Hate 'Dune'?",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9VMFpybDBnSlZsWHM5b0lxYjB3Uzhkek9LS25lNWRsam00cmE0Sjh0TmVPZzQ0ajJvRVJJWVlVTnJUQUdRcTZfYkdGMTBZUjVKRDZ6ZHROZTZ4UnlkaF9wMm5yZjJ6VlFDTjIySg?oc=5",
+   "resumo": "",
+   "fonte": "Collider (via Google)",
+   "fonte_id": "gn-estante-en",
+   "grupo": "internacional",
+   "idioma": "en",
+   "publicado_em": "2026-12-22T02:14-03:00",
+   "tags": [],
+   "para_voce": {
+    "pontos": 3,
+    "autores": [
+     "J. R. R. Tolkien"
+    ],
+    "temas": []
+   },
+   "dia": "2026-12-22"
+  },
+  {
+   "id": "5f91897fd504",
+   "titulo": "AI Toolbox: How Box’s Matthew Terrell builds a second brain with AI",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNOWtFUmdmVFA3SGwyZFBCak5YaHo2QVVxWk8ycUg2ZjctSl9SWFZRYzFVS2VMYnpsUUZMTk5vWGJnT083SWo2d0FVNHJkaVdLWDVmQ3dIdlM2MjBOR2ZMbE1WMVhuemloNHBiUGdOVG5rNkZVOE8xSnhTTmdKczZCOUpJTTBtVVBnZUpQUl9HUDJfUVJDZmw5bW5Jbw?oc=5",
+   "resumo": "",
+   "fonte": "IBM (via Google)",
+   "fonte_id": "gn-produtividade-en",
+   "grupo": "cadernos",
+   "idioma": "en",
+   "publicado_em": "2026-12-22T02:13-03:00",
+   "tags": [
+    "cadernos"
+   ],
+   "para_voce": {
+    "pontos": 1,
+    "autores": [],
+    "temas": [
+     "cadernos"
+    ]
+   },
+   "dia": "2026-12-22"
+  },
+  {
+   "id": "b5240cf95264",
+   "titulo": "When Christmas Lets You Down. Again.",
+   "link": "https://www.thegospelcoalition.org/article/christmas-lets-down-again/",
+   "resumo": "Jesus offers rest in himself, the kind of rest only the God of the universe can give.",
+   "fonte": "The Gospel Coalition – resenhas",
+   "fonte_id": "tgc",
+   "grupo": "internacional",
+   "idioma": "en",
+   "publicado_em": "2026-12-22T02:06-03:00",
+   "tags": [],
+   "para_voce": {
+    "pontos": 1,
+    "autores": [],
+    "temas": [
+     "fisica"
+    ]
+   },
+   "dia": "2026-12-22"
+  },
+  {
+   "id": "90e39254bd1b",
+   "titulo": "Why the West Needs More than Cultural Christianity",
+   "link": "https://www.thegospelcoalition.org/reviews/age-reconstruction-civilization/",
+   "resumo": "‘The Age of Reconstruction’ reminds us what we lose if Western civilization fails and that we need a robust Christianity to sustain it.",
+   "fonte": "The Gospel Coalition – resenhas",
+   "fonte_id": "tgc",
+   "grupo": "internacional",
+   "idioma": "en",
+   "publicado_em": "2026-12-22T02:02-03:00",
+   "tags": [],
+   "para_voce": {
+    "pontos": 1,
+    "autores": [],
+    "temas": [
+     "fe"
+    ]
+   },
+   "dia": "2026-12-22"
+  },
+  {
+   "id": "fc1866922443",
+   "titulo": "Was Mary Really the Mother of God?",
+   "link": "https://www.thegospelcoalition.org/article/was-mary-mother-god/",
+   "resumo": "Protestants need not shrink back from the claim that Mary is the mother of God.",
+   "fonte": "The Gospel Coalition – resenhas",
+   "fonte_id": "tgc",
+   "grupo": "internacional",
+   "idioma": "en",
+   "publicado_em": "2026-12-22T02:00-03:00",
+   "tags": [],
+   "para_voce": {
+    "pontos": 0,
+    "autores": [],
+    "temas": []
+   },
+   "dia": "2026-12-22"
+  },
+  {
+   "id": "069d0319394d",
+   "titulo": "Kith’s LORD OF THE RINGS Line Gives Middle-earth Fashion",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUTYzZVNiNVNxRUlIZzk5YmdvUGFhZnl0ckpmSEFfUXZWZ0I4NDdXeDdzZlNCekZsYncwVWJ5U20tWVJUaDYtQVo0dzdsTmswRWxqNlZoZlg5bmtWd1J6aW5jNlVhVEdxTy1pVzNWbS1ncHJaeXJkZHpyVjRwaXlwS2JERmNVa2s?oc=5",
+   "resumo": "",
+   "fonte": "Nerdist (via Google)",
+   "fonte_id": "gn-estante-en",
+   "grupo": "internacional",
+   "idioma": "en",
+   "publicado_em": "2026-12-21T21:44-03:00",
+   "tags": [],
+   "para_voce": {
+    "pontos": 3,
+    "autores": [
+     "J. R. R. Tolkien"
+    ],
+    "temas": []
+   },
+   "dia": "2026-12-22"
+  },
+  {
+   "id": "d836901fc19b",
+   "titulo": "Whitney Todd highlights benefits of journaling going into the new year",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMlFkd1VYdkVweEZBVmxWOVlDd1FYNXFaVVBCcnRNVmZGNXFBcWF1XzhtM2tVSzlIcmhCM2hEYnZpWk1fOTFoTnk5Q0pSTjUxZHpIVzM3MUVEVXlvWHg3TG1XSVA3TUhLTWlSVjNITjVjR09jdjNCa0Iyd2xrVDhkNldSVG1VeUtfb21HNE5nQnFtZzdWaW10TFZ0albSAbABQVVfeXFMTjl6X2h4azcxd2otR0NLU3JWaFVVS1d4aXJadWwxaXdBeWRyT3ZyYTRJSTZjcFBnb3FlWS1meGhSTWdBdl9QQkNwS2JqVHhfcGtXbHYwZkNYNEx1OS1GeDkxZERoNWNVNTZwQWpPNnhHTWlldDZjdnY3VDMwYUFES3Vqell5RjJIMlhqdHBpS0tDVUpEb3dNNTgxRHR3aVJLalF6S1hXSTNGMVhsWEhRa2U?oc=5",
+   "resumo": "",
+   "fonte": "WAFF (via Google)",
+   "fonte_id": "gn-cadernos-en",
+   "grupo": "cadernos",
+   "idioma": "en",
+   "publicado_em": "2026-12-21T20:37-03:00",
+   "tags": [
+    "cadernos"
+   ],
+   "para_voce": {
+    "pontos": 1,
+    "autores": [],
+    "temas": [
+     "cadernos"
+    ]
+   },
+   "dia": "2026-12-22"
+  },
+  {
+   "id": "6ffac3ee9f5e",
+   "titulo": "Why Greta Gerwig’s The Magician’s Nephew Takes Place 55 Years Later Than the Novel",
+   "link": "https://reactormag.com/why-greta-gerwigs-the-magicians-nephew-set-in-1955/",
+   "resumo": "Did Aslan invent rock and roll? The post Why Greta Gerwig’s <i>The Magician’s Nephew</i> Takes Place 55 Years Later Than the Novel appeared first on Reactor .",
+   "fonte": "Reactor (fantasia e ficção científica)",
+   "fonte_id": "reactor",
+   "grupo": "internacional",
+   "idioma": "en",
+   "publicado_em": "2026-12-21T19:37-03:00",
+   "tags": [],
+   "para_voce": {
+    "pontos": 3,
+    "autores": [
+     "C. S. Lewis"
+    ],
+    "temas": []
+   },
+   "dia": "2026-12-22"
+  },
+  {
+   "id": "0e2f7e866029",
+   "titulo": "Da Palestina para o mundo, a prisão como escola da revolução",
+   "link": "https://www.publico.pt/2026/12/21/culturaipsilon/noticia/palestina-mundo-prisao-escola-revolucao-2199101",
+   "resumo": "Em Rasgar um céu sem sol , Basel Abbas e Ruanne Abou-Rahme convocam testemunhos, poemas e canções de ex-prisioneiros para conectar a luta do seu país com outros lugares. No Porto, até 21 de Fevereiro.",
+   "fonte": "Público – Cultura",
+   "fonte_id": "publico",
+   "grupo": "brasil-portugal",
+   "idioma": "pt",
+   "publicado_em": "2026-12-21T18:00-03:00",
+   "tags": [],
+   "para_voce": {
+    "pontos": 0,
+    "autores": [],
+    "temas": []
+   },
+   "dia": "2026-12-22"
+  },
+  {
+   "id": "61589718ff8b",
+   "titulo": "13 inmates graduate from Toledo Diocese journaling program at Toledo Correctional",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVXZTMEdBNXN4d2FKVU9IOEs4UkNUUm80amtoa0hza3ZSZUZkQkxndF9fUE84SDhNVUlFQTQ2NWwtXzYyLWxGaUdnZTFzUEtyYWRFbGh1X0w0Vi1tLXFHUTNUOFRWWV9NR2IwRnBRbGdwQnVYVjJIZmQwRDlVX0pPczJHSHZORkUzcXRyRTJacHlfVktYMEctY2d0T0lwbTBWQmNYLUNMR2FINnRTQzdoR0xvdw?oc=5",
+   "resumo": "",
+   "fonte": "WTVG (via Google)",
+   "fonte_id": "gn-cadernos-en",
+   "grupo": "cadernos",
+   "idioma": "en",
+   "publicado_em": "2026-12-21T16:56-03:00",
+   "tags": [
+    "cadernos"
+   ],
+   "para_voce": {
+    "pontos": 1,
+    "autores": [],
+    "temas": [
+     "cadernos"
+    ]
+   },
+   "dia": "2026-12-22"
+  },
+  {
+   "id": "49f37342ebde",
+   "titulo": "Taika Waititi to Direct Dungeon Crawler Carl Movie Separate From Peacock Series",
+   "link": "https://reactormag.com/taika-waititi-direct-dungeon-crawler-carl-movie/",
+   "resumo": "Early reports suggest the movie will be a more direct adaptation of the novels The post Taika Waititi to <i>Direct Dungeon Crawler Carl</i> Movie Separate From Peacock Series appeared first on Reactor .",
+   "fonte": "Reactor (fantasia e ficção científica)",
+   "fonte_id": "reactor",
+   "grupo": "internacional",
+   "idioma": "en",
+   "publicado_em": "2026-12-21T16:51-03:00",
+   "tags": [],
+   "para_voce": {
+    "pontos": 0,
+    "autores": [],
+    "temas": []
+   },
+   "dia": "2026-12-22"
+  },
+  {
+   "id": "00587b0f7be8",
+   "titulo": "J. R. R. Tolkien, em 1954: “Nem todos os que vagueiam estão perdidos”",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUjFZdWxpaENwNkF3SGdGZHQwRGVYQVkxTVpWTk5IajA1ZGJIR1BJN0ZleE1ybHVOM0FpaG96TTctUE9sM1Q2VW1Tb0RMeGdKWnVCaXQzT0l0SWFCQVV5c0ZkTGVKTlRBbVRmc2EzbVJJeDFCYjZFTlZSdDU1MmlfSklIbEdYRXhlNFptVHkxYmMwZkJERjBqcGR5c1VuakVLVUkyTVFB?oc=5",
+   "resumo": "",
+   "fonte": "Estado de Minas (via Google)",
+   "fonte_id": "gn-estante-br",
+   "grupo": "brasil-portugal",
+   "idioma": "pt",
+   "publicado_em": "2026-12-21T16:37-03:00",
+   "tags": [],
+   "para_voce": {
+    "pontos": 3,
+    "autores": [
+     "J. R. R. Tolkien"
+    ],
+    "temas": []
+   },
+   "dia": "2026-12-22"
+  },
+  {
+   "id": "7a736a91a9f5",
+   "titulo": "José Saramago, escritor português e Nobel de Literatura, abriu um de seus romances com a frase ‘Se podes olhar, vê. Se podes ver, repara’. O sentido do conselho",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOUQ5NG5CNVhtUTRSZ3NPc3YteFc1QlV4TlUxeVIwYkk5QTZpOF9rTWZUUU1IWnE3RHpJSWdCLXNWQ3VuWnRoSk1wRzNmLXlTR2lPN1pQNmxLVjA4SHlSTmEtemwxeGt1cUYxM1JabGlxS19XcUpXVWRlNnBvUk9fdy1PV3dGcTZxUmE4ZWQ0UEwycXd4MFppWFFlTjZfZ0VFN3k2aGZmc1ZNVWVwUFN6a0lR?oc=5",
+   "resumo": "",
+   "fonte": "Revista Oeste (via Google)",
+   "fonte_id": "gn-premios-br",
+   "grupo": "brasil-portugal",
+   "idioma": "pt",
+   "publicado_em": "2026-12-21T16:23-03:00",
+   "tags": [
+    "premios"
+   ],
+   "para_voce": {
+    "pontos": 0,
+    "autores": [],
+    "temas": []
+   },
+   "dia": "2026-12-22"
+  },
+  {
+   "id": "126a3661cb9d",
+   "titulo": "Pena de morte",
+   "link": "https://rascunho.com.br/cronistas/ricardo-ramos-filho/pena-de-morte/",
+   "resumo": "A institucionalização da morte como punição expõe a crueldade de uma sociedade que transforma a vingança em justiça The post Pena de morte first appeared on Rascunho .",
+   "fonte": "Rascunho",
+   "fonte_id": "rascunho",
+   "grupo": "brasil-portugal",
+   "idioma": "pt",
+   "publicado_em": "2026-12-21T15:18-03:00",
+   "tags": [],
+   "para_voce": {
+    "pontos": 0,
+    "autores": [],
+    "temas": []
+   },
+   "dia": "2026-12-22"
+  },
+  {
+   "id": "992fa3f9babf",
+   "titulo": "‘O Sobrinho do Mago’: O início de uma saga utópica, envolto de magia e aventura",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaEtVYlNUY3ItVEdHWjE0Vms4aHUxUjRRSllwdmo2NlVWcW55R2tuNFRza29TZURRMnhhamFKLXlqQkQzSkJVQXNYMTNDMG9uVk9uelNNTGFMcVBRMWw3R08yR0F2N3pPU01fODJKdXl0RGNBcDdpR1o2cDJEdG1wZDhEb0Z5WllUOWg3UmVCdUtJRVVaSnFHS3Z1cVpGdjg3aVVHMzdqRGJLbjR6emxtUEdOZUxFUndubHc?oc=5",
+   "resumo": "",
+   "fonte": "O Barquinho Cultural (via Google)",
+   "fonte_id": "gn-acompanhados-br",
+   "grupo": "brasil-portugal",
+   "idioma": "pt",
+   "publicado_em": "2026-12-21T14:30-03:00",
+   "tags": [],
+   "para_voce": {
+    "pontos": 3,
+    "autores": [
+     "C. S. Lewis"
+    ],
+    "temas": []
+   },
+   "dia": "2026-12-22"
+  },
+  {
+   "id": "20c55ee9633f",
+   "titulo": "Gov. Shapiro says next year Pa. schools will get 'back to basics,' touting return of cursive and mandated recess",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBDenZtUldwajNDWU04RmtUdzlaU1NJVFFWNC1YUE1rdFUxWmhKb3JBRTJlVjlYNUkwY3J0c0hIcHgwcXpOVXhnVlNtOUZkY3l3ZjBXZ3lLclo4Y3hwSzZJVDlDR2JCYXhBaXFtNndaemhsSUJUWkJjMmk2eTBzczg?oc=5",
+   "resumo": "",
+   "fonte": "PhillyVoice (via Google)",
+   "fonte_id": "gn-cadernos-en",
+   "grupo": "cadernos",
+   "idioma": "en",
+   "publicado_em": "2026-12-21T12:08-03:00",
+   "tags": [
+    "cadernos"
+   ],
+   "para_voce": {
+    "pontos": 0,
+    "autores": [],
+    "temas": []
+   },
+   "dia": "2026-12-22"
+  },
+  {
+   "id": "ab4436405b7b",
+   "titulo": "He’s a Grinch! 4 Grumpy Heroes in Christmas Romance Books",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBKZ2J4SXdEcERUR2VudEpfbHMzaUxnQVZvazdKeWgtN3oyWnp6VjBtNVpPUzFKTHJYNDM3cWdyTkg1YThSQkotU0hYUExldFFQWGdabHZoSXdKc0pjWnBqdzBHSjFKcW84TVAxTFRVVQ?oc=5",
+   "resumo": "",
+   "fonte": "Book Riot (via Google)",
+   "fonte_id": "gn-king-en",
+   "grupo": "internacional",
+   "idioma": "en",
+   "publicado_em": "2026-12-21T08:26-03:00",
+   "tags": [],
+   "para_voce": {
+    "pontos": 0,
+    "autores": [],
+    "temas": []
+   },
+   "dia": "2026-12-22"
+  },
+  {
+   "id": "1ec18b91a884",
+   "titulo": "Why Queer Holiday Romance Books Matter",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB5RzIwc1kyWE1tMV9VRFRDMEFPOUdPbHJ6RWdFcHF6dUd6ZDlLOFpsa1B4MTYzTVpRX3FQa2pXSnFrTE9pcmtZMEVzTWRtRktMcjlDQ0VhT2FrYTl1dUMxR0VyOUdrdWwwNzl5Tg?oc=5",
+   "resumo": "",
+   "fonte": "Book Riot (via Google)",
+   "fonte_id": "gn-king-en",
+   "grupo": "internacional",
+   "idioma": "en",
+   "publicado_em": "2026-12-21T07:30-03:00",
+   "tags": [],
+   "para_voce": {
+    "pontos": 0,
+    "autores": [],
+    "temas": []
+   },
+   "dia": "2026-12-22"
+  },
+  {
+   "id": "54a3221b96f9",
+   "titulo": "Emmanuel Carrère, o francês que lota teatros e se inclui na história dos outros",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9pZnFDX1NMQTRHRmtKbUdBVkpWeE1XS2VtTHh1Z1Y2QkNfTDdKZ1dtWk9UQkt5bVoxMXR2Z0ZQSmtaRUNhWHRjc3ZuRWtueFdNUXppOGRMV0pzU19nQkRVbm4tbThhSkpiSDhR?oc=5",
+   "resumo": "",
+   "fonte": "Revista Bula (via Google)",
+   "fonte_id": "gn-mercado-br",
+   "grupo": "brasil-portugal",
+   "idioma": "pt",
+   "publicado_em": "2026-12-20T21:11-03:00",
+   "tags": [],
+   "para_voce": {
+    "pontos": 0,
+    "autores": [],
+    "temas": []
+   },
+   "dia": "2026-12-22"
+  },
+  {
+   "id": "da616df6cb3a",
+   "titulo": "Lord Of The Rings: Legolas Can Finally Solve A 72-Year-Old Franchise Mystery",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbW1TZTN3VFYxakZjdzM1a3N1NG5RWFZMb25ReU1ZdExfMEhaeVk4SzFMVlVTZkZRRUJUMVVKOWZGcU1hTlltNU5yRWJTUm1Id0pCWGdLRk55N213cTFKNkpEVldlem1WNDhaNWxBMkFzSFNhMnRYb2xWTUpNZ3FadQ?oc=5",
+   "resumo": "",
+   "fonte": "ScreenRant (via Google)",
+   "fonte_id": "gn-estante-en",
+   "grupo": "internacional",
+   "idioma": "en",
+   "publicado_em": "2026-12-20T17:00-03:00",
+   "tags": [],
+   "para_voce": {
+    "pontos": 4,
+    "autores": [
+     "J. R. R. Tolkien"
+    ],
+    "temas": [
+     "suspense"
+    ]
+   },
+   "dia": "2026-12-22"
+  },
+  {
+   "id": "5d9797f2e0cf",
+   "titulo": "Para maratonar logo após Carrie no Prime Video: Uma série de 8 episódios baseada em Stephen King que lembra Stranger Things",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAyUkdoZTQ2b1hNblg5YkNWWFdFMEl3UzNtZFpzR2tuU2RGREhsSFhKSUo3UTlYMXVWcXNRVFp6WUFLMVdKWmx2ZlFSWEM2M2tfYmhoMk1Uc3A4YkhMNXVGQ1VuSlZIMTg2ay1kMzdCeFLSAXZBVV95cUxQOGN0cm9BVmx6eDh4Um42STBpdVhodHNDUVZhdGk0OHNOWF9UaUkwa1lWOFJpcWc0WFJUSU5xRXQxTTRwUHFTMVU0d3dtTUpKTXBxeDlxblZpX0ljUXByWUg5ZngzMnVuU2VBT2ZUS0tFMTFabTBn?oc=5",
+   "resumo": "",
+   "fonte": "AdoroCinema (via Google)",
+   "fonte_id": "gn-acompanhados-br",
+   "grupo": "brasil-portugal",
+   "idioma": "pt",
+   "publicado_em": "2026-12-20T14:00-03:00",
+   "tags": [],
+   "para_voce": {
+    "pontos": 1,
+    "autores": [
+     "Stephen King"
+    ],
+    "temas": []
+   },
+   "dia": "2026-12-22"
+  },
+  {
+   "id": "651406b9bbaa",
+   "titulo": "Vencedores do Jabuti revelam livros ideais para presentes de Natal",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMzIwZ2I5LUJnVGcxZVpNZVRHeTVsWXNuV2s2UUZ6Ynk0Y1lmSGxtbnpoVGNfUlNSUDBkdXQ2dXVLNVQ0VkFWVjRuakpFNVpGaGRRQWUtSGRfYTNLN1pnUXg5U0c0aThvVUl6SG1qdnFocy1tS0p2V2NKd25NUFNMTkNRdGM1d0U3OWxnOFlMaXh5VzEwX3A1ZUNhRENDUHl1NHE2M0hLUWxRWnM1YmFycmkwQjJtWTdP0gG-AUFVX3lxTE1iU29GTnE0UzJaelhVbkJNSmpmVThUUHRaUjd0OEE1azYxUXhVZVBQbS1sVzluX2RJS3RWdzVRcWxid0FGTmJfNFlOSnc3NENscnFkR3JjNWoxSFpfUmkyMDlwWjNPWjdJV1psY0ZjZGQ0WUp1NWZvelZ4dExKWmEwb3VBZVpwVTk5Ty1iaUdKQmtDZ0ppSlp1V1BzTE8xU0JqR0oxajhlR0hiOXlOMFVra2phOHNoNm1ZU2ZmWnc?oc=5",
+   "resumo": "",
+   "fonte": "Portal Piauí Hoje (via Google)",
+   "fonte_id": "gn-premios-br",
+   "grupo": "brasil-portugal",
+   "idioma": "pt",
+   "publicado_em": "2026-12-20T08:32-03:00",
+   "tags": [
+    "premios"
+   ],
+   "para_voce": {
+    "pontos": 0,
+    "autores": [],
+    "temas": []
+   },
+   "dia": "2026-12-22"
+  },
+  {
+   "id": "47a0f1a6bf61",
+   "titulo": "'Narnia — The Magician's Nephew' behind the scenes and more in photos",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcUhsOGFRVU9ac1hodkhkYy0xOWMxeHBXT0MzNHFOaDMwZ1ItajNfTWhQMF9uSzFIYTV4MTZ0S1R3d0g2ekkzQ0J1Q25ZV1BTS29wZnNyUUxwM290QVdRalFMZEhHaVhyX1F1ZS01Qm9LQlUxSGl2RGZCRExNa19TM25XN3lCQ3lsTlM3STZseGp5Z0ZaZ0JNSzlqdno1aWdFQzlQWTVkZUFodnlFZ2szNzljNA?oc=5",
+   "resumo": "",
+   "fonte": "Detroit Free Press (via Google)",
+   "fonte_id": "gn-estante-en",
+   "grupo": "internacional",
+   "idioma": "en",
+   "publicado_em": "2026-12-19T19:48-03:00",
+   "tags": [],
+   "para_voce": {
+    "pontos": 3,
+    "autores": [
+     "C. S. Lewis"
+    ],
+    "temas": []
+   },
+   "dia": "2026-12-22"
+  },
   {
    "id": "43bab69e8a88",
    "titulo": "A questão não é se a IA sabe escrever, mas o que será literatura depois da IA",
@@ -11915,1893 +13168,6 @@
     ]
    },
    "dia": "2026-12-16"
-  },
-  {
-   "id": "6e12b99bd36a",
-   "titulo": "Messy handwriting or dysgraphia? Why recognising the difference matters",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNHBpTmtGME9LeVI3RHpKbVh5ZVVHR3pPV0cxOGFqdHFsSTlUeGZQWjl1REU2b2pHZlcyOGwta200NFRhdWRSZXJVYzlMU2Jxd1JtYlMwLXRnYW5JS2JCSXdBbEV2MGM2WXJsZV9zaVRTcUs0dnZTVWZXX08wYnVJYXFydEgzeXdjZl9uNA?oc=5",
-   "resumo": "",
-   "fonte": "Deccan Herald (via Google)",
-   "fonte_id": "gn-cadernos-en",
-   "grupo": "cadernos",
-   "idioma": "en",
-   "publicado_em": "2026-12-15T02:17-03:00",
-   "tags": [
-    "cadernos"
-   ],
-   "para_voce": {
-    "pontos": 1,
-    "autores": [],
-    "temas": [
-     "cadernos"
-    ]
-   },
-   "dia": "2026-12-15"
-  },
-  {
-   "id": "706dcdf0e30b",
-   "titulo": "Best Christian Music of 2026",
-   "link": "https://www.thegospelcoalition.org/article/best-christian-music-2026/",
-   "resumo": "Brett McCracken shares his picks for the top human-made Christian music of 2026: best albums, EPs, and songs.",
-   "fonte": "The Gospel Coalition – resenhas",
-   "fonte_id": "tgc",
-   "grupo": "internacional",
-   "idioma": "en",
-   "publicado_em": "2026-12-15T02:03-03:00",
-   "tags": [],
-   "para_voce": {
-    "pontos": 1,
-    "autores": [],
-    "temas": [
-     "fe"
-    ]
-   },
-   "dia": "2026-12-15"
-  },
-  {
-   "id": "5738ec036f55",
-   "titulo": "Top Theology Stories of 2026 (with Melissa Kruger)",
-   "link": "https://www.thegospelcoalition.org/podcasts/gospelbound/top-theology-stories-2026/",
-   "resumo": "Melissa Kruger joins Collin Hansen for their annual discussion as they look back on the top theology stories of 2026.",
-   "fonte": "The Gospel Coalition – resenhas",
-   "fonte_id": "tgc",
-   "grupo": "internacional",
-   "idioma": "en",
-   "publicado_em": "2026-12-15T02:02-03:00",
-   "tags": [],
-   "para_voce": {
-    "pontos": 1,
-    "autores": [],
-    "temas": [
-     "fe"
-    ]
-   },
-   "dia": "2026-12-15"
-  },
-  {
-   "id": "4e16c6b7e039",
-   "titulo": "Why You Should Probably Get Married",
-   "link": "https://www.thegospelcoalition.org/article/why-probably-get-married/",
-   "resumo": "In the wake of purity culture, Christians can adopt a perspective of singleness that’s more worldly than biblical.",
-   "fonte": "The Gospel Coalition – resenhas",
-   "fonte_id": "tgc",
-   "grupo": "internacional",
-   "idioma": "en",
-   "publicado_em": "2026-12-15T02:00-03:00",
-   "tags": [],
-   "para_voce": {
-    "pontos": 1,
-    "autores": [],
-    "temas": [
-     "fe"
-    ]
-   },
-   "dia": "2026-12-15"
-  },
-  {
-   "id": "a8770f78bae2",
-   "titulo": "5 Fantasy Books Like Lord of the Rings, But Better",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1mSjE2cF90Q3lHRldKM0RUa1hBZWJpcVZYTXlscl9lUjhFQ21nOG1rUWJUdkxtTktlcVozcVdnR1BHeG9rVEMzOEZpLTFwVEswZTdJbGlsT0REYWp5aUpMMWY1U0Z3OEhCT1lRUld5cndSSFhCMm1Lag?oc=5",
-   "resumo": "",
-   "fonte": "Collider (via Google)",
-   "fonte_id": "gn-estante-en",
-   "grupo": "internacional",
-   "idioma": "en",
-   "publicado_em": "2026-12-15T01:56-03:00",
-   "tags": [],
-   "para_voce": {
-    "pontos": 5,
-    "autores": [
-     "J. R. R. Tolkien"
-    ],
-    "temas": [
-     "fantasia"
-    ]
-   },
-   "dia": "2026-12-15"
-  },
-  {
-   "id": "284734c6774a",
-   "titulo": "Jamie Dornan joins Lord of the Rings as Aragorn in The Hunt for Gollum first teaser",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNbnVCb3Bjb1NWZThQT0ZSRV90WEo4TmlaU2lMejJGOEV1UEROYTN0aTEzRFJsYWh2T2V6eXNTRXkyMi1OTlZWM0dDRHdNdWVWb0o1OTdkeVBqWTR1MDZnQk5Uak0yeHJMNFBKRHlJRnptbHhIMC1VY2dZLXU5Rm1vTm5LcXlPOGwzN0FDMnNkZ19fWVdVckk0Rmp0SWd0NEYydUt4anljcHVNclA1OV8wOGRxMWpQREpoalM3T0NNY3JVSUZGS1B3UFZqbEdfTHA5bjdMVnFONVdOU0V1TTVXTG1Ud0FUZ9IB6wFBVV95cUxNbGladEEzOG1EcWhjUnNkSjFKeEtTaEsyWkpvWU94WDR6ZEp5LXNrbnM0WnllcmEwVmpEU3otV3kxRzVpX2xJTjNjVXJwUzRlbS1KYnpmOXRTYjhaRHhnVUZmcWFtOXNwVUZkRHRLRnFZMUJxZHNZZ2d1ZE43UUx5S0VfOHBoSVVkUVB2ME5FdjM1WjdCc1k2Y2ozTE5yNjNoTHF5WWl0U0FoOWh3UDBkR054NzFlclgyN2pEQ2R2a09qeUpDbmx5SlB5NUNJdXk2YmdTTWY5SURrR1BfVFBIdW5TLUMxbFN1enJr?oc=5",
-   "resumo": "",
-   "fonte": "India Today (via Google)",
-   "fonte_id": "gn-estante-en",
-   "grupo": "internacional",
-   "idioma": "en",
-   "publicado_em": "2026-12-15T01:10-03:00",
-   "tags": [],
-   "para_voce": {
-    "pontos": 3,
-    "autores": [
-     "J. R. R. Tolkien"
-    ],
-    "temas": []
-   },
-   "dia": "2026-12-15"
-  },
-  {
-   "id": "a0d8054de8a8",
-   "titulo": "'CONFISSÕES DE ADOLESCENTE' | Maria Mariana se define como “a primeira influenciadora, de quando nem tinha internet”. Aos 19 anos, ela “viralizou” com seu diário pessoal que virou peça, ganhou adaptações para a TV e o cinema e colocou pais e filh",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE00dGRqRkZoVDktQUhXM3Brc3NKeXJGcHNxVHBVMXdVR0hRWVhZcmZ4OGk1RVpqYUV3QjhvNzI2RzF2Nkp2eVZBV0prWHZ4Q0pRSllhRTl3?oc=5",
-   "resumo": "",
-   "fonte": "Instagram (via Google)",
-   "fonte_id": "gn-cadernos-pt",
-   "grupo": "cadernos",
-   "idioma": "pt",
-   "publicado_em": "2026-12-15T00:50-03:00",
-   "tags": [
-    "cadernos"
-   ],
-   "para_voce": {
-    "pontos": 0,
-    "autores": [],
-    "temas": []
-   },
-   "dia": "2026-12-15"
-  },
-  {
-   "id": "3f89a00c253a",
-   "titulo": "Arts prize winners & opportunities: December 2026",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObjV0SGdQYzdrajJGcWpzWk81R19OUFVVbng2Z0FjWTFTRWJsQzZ6VWFhTEdmYlJoNkpjZE51SFQ2RVpRMFc3X2JUbUxjUHdDZnlxbHZKZm15RHF0Y1hpblpBVkpHV0FaWmNLQnpLNlZHR3luLV9TNWJ6ekhXUDQ5WTJfdzM1MTJhbTNjWHBiS0VsNTl4ZERXT0JySQ?oc=5",
-   "resumo": "",
-   "fonte": "ArtsHub UK (via Google)",
-   "fonte_id": "gn-prizes",
-   "grupo": "internacional",
-   "idioma": "en",
-   "publicado_em": "2026-12-14T23:58-03:00",
-   "tags": [
-    "premios"
-   ],
-   "para_voce": {
-    "pontos": 0,
-    "autores": [],
-    "temas": []
-   },
-   "dia": "2026-12-15"
-  },
-  {
-   "id": "e3979ab448ae",
-   "titulo": "Is The Hunt for Gollum a prequel? Yes: set after Bilbo's party, before Moria, and drawn from Tolkien's books",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaG8tb1dtZktQVmhTazdKbEpncDh5bHZXRDVvbkN3OHRudzIzWjczSk0yMENJRmFsTlV6TTNLMTRfbXFjQVVsRHkxUDRlTDZILTFXUVAtYW41YUF4dzJSTVluZEFSemVBTFBtdnJhSjZ3U1hlTjFRbjg2eC1HQU53Y3VsY3RxTEdyRlZvUE9yTndFMzNSLXl3R1Y0dVNWWFljTmJPdC04WDlZQQ?oc=5",
-   "resumo": "",
-   "fonte": "Nacionale (via Google)",
-   "fonte_id": "gn-estante-en",
-   "grupo": "internacional",
-   "idioma": "en",
-   "publicado_em": "2026-12-14T23:48-03:00",
-   "tags": [],
-   "para_voce": {
-    "pontos": 3,
-    "autores": [
-     "J. R. R. Tolkien"
-    ],
-    "temas": []
-   },
-   "dia": "2026-12-15"
-  },
-  {
-   "id": "d348d5111330",
-   "titulo": "Italian Academy hosts ‘Grazia Deledda: Writing from the Threshold,’ revisiting the Nobel Prize winner’s legacy",
-   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPbkRHeUczX2owcThaeUVabnRFQ2FZQXc4V245V0VXOWdwZHV1QlBSODJvRUU1c3dNVlEzbnFWcVhhdFY2OXk3NjNPZjFMZlFkTTlxTmxScHh1NTI2TnphQlZ5aEx1RnFyR0I5Q19JTTJocmVmTHdJcklheHQ3Vjh1cXh2Z2I4eXdxNGVWeXNSZ1J6LXpmMlE3bW5QNkZVbDBCWWVEaFl0c2I0RUoycnExcWhTSDhxellqMXhsSXppUHRXODA5Tm5Udi05RFFQTDhwXzRsZEdQb0tqTmxmdkV4N0swS0NlYkt1V0tIWTM2bzJJdG5vOEdEb3dJcTk?oc=5",
-   "resumo": "",
-   "fonte": "Columbia Daily Spectator (via Google)",
-   "fonte_id": "gn-prizes",
-   "grupo": "internacional",
-   "idioma": "en",
-   "publicado_em": "2026-12-14T23:23-03:00",
-   "tags": [
-    "premios"
-   ],
-   "para_voce": {
-    "pontos": 0,
-    "autores": [],
-    "temas": []
-   },
-   "dia": "2026-12-15"
-  },
-  {
-   "id": "a7d43574bc5f",
-   "titulo": "Origem do nome Gollum: Sméagol e 7 segredos do personagem",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE45Tm0xUzloQ3h5bjg3Z3VNbWhwRFdEdFpqanVxaVZKQm9oeG5ObWlST1ZXamx2LXFzSUxQQ2pUX2tDZDhIeHN1NVFwZmhtNUtEcXdud1g1WTgxWG81c3J0Z2s3N2EyTnF3bGotVzVPUkFoQQ?oc=5",
-   "resumo": "",
-   "fonte": "Alternativa Nerd (via Google)",
-   "fonte_id": "gn-estante-br",
-   "grupo": "brasil-portugal",
-   "idioma": "pt",
-   "publicado_em": "2026-12-14T23:17-03:00",
-   "tags": [],
-   "para_voce": {
-    "pontos": 0,
-    "autores": [],
-    "temas": []
-   },
-   "dia": "2026-12-15"
-  },
-  {
-   "id": "407f033198e7",
-   "titulo": "São Paulo ganha novas livrarias, com sebo no Butantã e loja dedicada às obras gráficas",
-   "link": "https://redir.folha.com.br/redir/online/ilustrada/rss091/*https://guia.folha.uol.com.br/passeios/2026/12/sao-paulo-ganha-novas-livrarias-com-sebo-no-butanta-e-loja-dedicada-as-obras-graficas.shtml",
-   "resumo": "Quem mora na capital paulista e gosta de ler tem novos endereços para colocar no radar. A cidade ganhou, nos últimos seis meses, ao menos três novas livrarias . Leia mais (12/14/2026 - 23h00)",
-   "fonte": "Folha – Ilustrada",
-   "fonte_id": "folha",
-   "grupo": "brasil-portugal",
-   "idioma": "pt",
-   "publicado_em": "2026-12-14T23:00-03:00",
-   "tags": [],
-   "para_voce": {
-    "pontos": 0,
-    "autores": [],
-    "temas": []
-   },
-   "dia": "2026-12-15"
-  },
-  {
-   "id": "0b81a7962e7b",
-   "titulo": "Kindle revela os livros mais lidos de 2026 no Brasil; romances nacionais dominam rankings",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB6Snk3WDhMLVFQOENGa3Y3cjdkS2NqSnBJLUl0VHBuVGc2aVc5cjk0QjlpYl9UcElqMV9UV09jUFhRd2dhTnE5eFo2TWtqeE8xZ0JFNTFMTElsTkFQVkphTXdnNWc4RkhRNk5Ka1lnVGVfb2tYMTYtTktOaXQ?oc=5",
-   "resumo": "",
-   "fonte": "Mundo Conectado (via Google)",
-   "fonte_id": "gn-mercado-br",
-   "grupo": "brasil-portugal",
-   "idioma": "pt",
-   "publicado_em": "2026-12-14T22:10-03:00",
-   "tags": [],
-   "para_voce": {
-    "pontos": 0,
-    "autores": [],
-    "temas": []
-   },
-   "dia": "2026-12-15"
-  },
-  {
-   "id": "a2fcd4a04efb",
-   "titulo": "10 Brand Licensed Board Game Trends from 2026",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPejdfcUp6aUxlYXhad3NnbkNITlhndTBXMENweDJMb1F4SUVBb2RpV0NhQzdaMlp5Ri1xV1lmc19aNVhfa0tCdmpLdjFFSldPWE1VdjVEVmlnU1VHUDg4dUZHMXVlUmpteldjUzUyX2FUeGs2dTdxN0pwbDVWOHl4RzJpekRkYWlM?oc=5",
-   "resumo": "",
-   "fonte": "License Global (via Google)",
-   "fonte_id": "gn-yarros-en",
-   "grupo": "internacional",
-   "idioma": "en",
-   "publicado_em": "2026-12-14T22:03-03:00",
-   "tags": [],
-   "para_voce": {
-    "pontos": 0,
-    "autores": [],
-    "temas": []
-   },
-   "dia": "2026-12-15"
-  },
-  {
-   "id": "af0f6bbfca30",
-   "titulo": "Mangá de \"As Crônicas de Nárnia\" chegará ao Brasil em dois volumes",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQajdHRDdfV1R6ODRtVmlITjZjSFdQYXRrVUEwbDRIa2s4LXR2TElqYUQ0ZzdoSGJsNzZpYjJ6MExyc2JXQTN3dXZZbkJuY0J2eXFLcUFndEYwdmhWXzVsYXJmWlRwTG0yVHN1bmNZRk13bVZYM1oxcG1MNFBhOVloNFlLV3VoU0NucHUwUTBEYUZWal9QSWZ2TktVdw?oc=5",
-   "resumo": "",
-   "fonte": "Fora do Plástico (via Google)",
-   "fonte_id": "gn-acompanhados-br",
-   "grupo": "brasil-portugal",
-   "idioma": "pt",
-   "publicado_em": "2026-12-14T21:29-03:00",
-   "tags": [],
-   "para_voce": {
-    "pontos": 3,
-    "autores": [
-     "C. S. Lewis"
-    ],
-    "temas": []
-   },
-   "dia": "2026-12-15"
-  },
-  {
-   "id": "6830fe8b2f73",
-   "titulo": "The Lord of the Rings Officially Confirms New Book for 2027",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQX2I0dkFwMlZVd2hUdnprVUk1d3RfcmRVdjU0SGlXblBxM1NKSTZuRWxqVXktdkUyUUp4em9Ycnp3eEZoR2MwMTdRTnBTeEJoUUx5UE03YmJKMTdKcVctQzllcW1iYlNXUDJ6WGc4SUI2dFpYQ0tON3FPNW83b0hVZS05b1dOLWZNUV9kSXRUd1JzWENrMjN3?oc=5",
-   "resumo": "",
-   "fonte": "Comic Book Resources (via Google)",
-   "fonte_id": "gn-estante-en",
-   "grupo": "internacional",
-   "idioma": "en",
-   "publicado_em": "2026-12-14T21:03-03:00",
-   "tags": [
-    "lancamentos"
-   ],
-   "para_voce": {
-    "pontos": 3,
-    "autores": [
-     "J. R. R. Tolkien"
-    ],
-    "temas": []
-   },
-   "dia": "2026-12-15"
-  },
-  {
-   "id": "28a86ce9fc5a",
-   "titulo": "Handwriting competition for children held in Tarash",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1YYTZzX1EycmVHQ2tLZkozUURDWHY0cC1id3VIbHZiY2hNN0Zvekx3dWlFNEVKa2JUeFhZV21oTFpLMHlHTUNlZnNPWUV3Q3dodUlFbDFtLVFsdWtON05kQXhJQ2Zfdw?oc=5",
-   "resumo": "",
-   "fonte": "en.bd-pratidin.com (via Google)",
-   "fonte_id": "gn-cadernos-en",
-   "grupo": "cadernos",
-   "idioma": "en",
-   "publicado_em": "2026-12-14T20:58-03:00",
-   "tags": [
-    "cadernos"
-   ],
-   "para_voce": {
-    "pontos": 1,
-    "autores": [],
-    "temas": [
-     "cadernos"
-    ]
-   },
-   "dia": "2026-12-15"
-  },
-  {
-   "id": "6aa92e6aa472",
-   "titulo": "Best fiction of 2026: human stories beat the AI debate",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMk5kSzJQYVhQaElpd1pKVUoweDZTT0gwTnIyUkpHbFpSUm9LMmt5a1dOakl3aDRZb1FsOWdoTnNQcmdCNktPNkVvSGJvTjJxTFYyUVQyejMzX1RvaGZiNmVCbThGZWY1cVpDNExFbEpKSF9YSjdOMG1KMHNXRHFzM0hyMk5oLWxzTVhZ?oc=5",
-   "resumo": "",
-   "fonte": "bdglobaltimes.com (via Google)",
-   "fonte_id": "gn-prizes",
-   "grupo": "internacional",
-   "idioma": "en",
-   "publicado_em": "2026-12-14T20:43-03:00",
-   "tags": [],
-   "para_voce": {
-    "pontos": 0,
-    "autores": [],
-    "temas": []
-   },
-   "dia": "2026-12-15"
-  },
-  {
-   "id": "4f924317608f",
-   "titulo": "Kate Winslet ganha nome Marigold em The Hunt for Gollum",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTEJtaGEzRUkxQzdkZFNHQndNbXU1Z1FSR3NXMmwwa0hHY0ZwLTduVUY3bENNNk5zdThJMXdLWlVHUXpZR0cxSnpGWl9ZQ2VROGVKdnZYSGRsajRuRi1XOXhlX0ItMWxUWENfckplQ3hqTi13aGZCQ3JnbjJlNkJiU3QzdFptMzFpZjVEVTI5SmdSeUptZ2RQQw?oc=5",
-   "resumo": "",
-   "fonte": "Máquina Nerd (via Google)",
-   "fonte_id": "gn-estante-br",
-   "grupo": "brasil-portugal",
-   "idioma": "pt",
-   "publicado_em": "2026-12-14T19:56-03:00",
-   "tags": [],
-   "para_voce": {
-    "pontos": 0,
-    "autores": [],
-    "temas": []
-   },
-   "dia": "2026-12-15"
-  },
-  {
-   "id": "8c6d39c95256",
-   "titulo": "8 detalhes para prestar atenção no teaser de O Senhor dos Anéis: A Caçada por Gollum",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxObWRDTHZUaExhdVZrVmhaLU42LUFoQUk3cFVIbVhKVTBKc3RTNUlkT3dfdVFaN05BeFpEX1NOVTMtVDR1M2kxLWpISEliQVNzcU45QndtRzlDbHNYVmhXTVZpS1hBMnpyQTFIanR3MTA1ZDNQN2E5NFI2bW1Fb2QteG1RUGhBcmlvZE90NzJqTDdzMC1Ddi02T1Z2RkNSbVZlOS1EUmtPTXUyc0JUeDJMYlM3bUh0YldSQVc1UVV1MHJFMWtEU3YzeA?oc=5",
-   "resumo": "",
-   "fonte": "Legião dos Heróis (via Google)",
-   "fonte_id": "gn-estante-br",
-   "grupo": "brasil-portugal",
-   "idioma": "pt",
-   "publicado_em": "2026-12-14T19:35-03:00",
-   "tags": [],
-   "para_voce": {
-    "pontos": 3,
-    "autores": [
-     "J. R. R. Tolkien"
-    ],
-    "temas": []
-   },
-   "dia": "2026-12-15"
-  },
-  {
-   "id": "92fdfc9a79e5",
-   "titulo": "Is Kate Winslet's Secret Lord of the Rings Character a Tolkien Deep Cut? New Trailer May Have Confirmed It",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUGhWcTNiTFBKZ0dSVGtyZ3M1UEM3N29udmZwRmd6TmFZMFdIbk5aSEpJU0lRY0cxUTM2X3pHbGxoSVNkaU1YR3dybjZVM050ZkJzbk1lVDJwVTgxSkNZdFRCZ1RNcHlTakotajJiZHRvMncyU0paOTBnUk50NlFWZFZLX3h1bVZyX0RSdkZnVmkzM0h0RkpSVjBsSkVFV0h6clVGT1VBMFhsQjVqQVlfRFpaQjJtVnh3emltUlE1R29INWxHZ0FQa2hoMkl2RUxXRDVRV0tR?oc=5",
-   "resumo": "",
-   "fonte": "ComicBook.com (via Google)",
-   "fonte_id": "gn-estante-en",
-   "grupo": "internacional",
-   "idioma": "en",
-   "publicado_em": "2026-12-14T19:03-03:00",
-   "tags": [],
-   "para_voce": {
-    "pontos": 1,
-    "autores": [
-     "J. R. R. Tolkien"
-    ],
-    "temas": []
-   },
-   "dia": "2026-12-15"
-  },
-  {
-   "id": "66da35de53f9",
-   "titulo": "Alegação de caligrafia do GPT-6.3 Astra: o que o clipe mostra",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBScDRmSTR6b1ZBaF9qRURPWm5TRjJTNTRMcElWWlBwbGJ2OVhITk5sRU13Y0RHS2lqVHlxekFXYUZqcDVVeWFtYzN5cmg4YlVwZm5NN0gwdXdRS29HS0FwZ05VUVhZZFNZd3hPMC0yZDc2ZXc?oc=5",
-   "resumo": "",
-   "fonte": "OrcaRouter (via Google)",
-   "fonte_id": "gn-cadernos-pt",
-   "grupo": "cadernos",
-   "idioma": "pt",
-   "publicado_em": "2026-12-14T18:31-03:00",
-   "tags": [
-    "cadernos"
-   ],
-   "para_voce": {
-    "pontos": 1,
-    "autores": [],
-    "temas": [
-     "cadernos"
-    ]
-   },
-   "dia": "2026-12-15"
-  },
-  {
-   "id": "093fc4c98ab7",
-   "titulo": "GPT-6.3 Astra Handwriting Claim: What the Clip Shows",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAtTy1YTEV2MzR1REZHcW43TGVGLVQxeFRhWG1SOUUwc3liQzBCNFpMejZiamZ5UXpHWHNTb1d4bXAxajZnVzdnc3FoOWxrUE16ZUZKYkFra0dlN2JCbU1FbzJINWJ0ZWlzNEdfU05tOA?oc=5",
-   "resumo": "",
-   "fonte": "OrcaRouter (via Google)",
-   "fonte_id": "gn-cadernos-en",
-   "grupo": "cadernos",
-   "idioma": "en",
-   "publicado_em": "2026-12-14T18:31-03:00",
-   "tags": [
-    "cadernos"
-   ],
-   "para_voce": {
-    "pontos": 1,
-    "autores": [],
-    "temas": [
-     "cadernos"
-    ]
-   },
-   "dia": "2026-12-15"
-  },
-  {
-   "id": "a3efdadc37ed",
-   "titulo": "ABL na mídia - Metrópoles - Academia Brasileira de Letras elege palavra do ano pela 1ª vez",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPV21ENHRkb2l0Q2pOd0RKdzFmc1IzcnAwYTZwNC1tTzBSSGpCSEpwaDg2Xzk0dkFjZXYwMy1OZ05nS0tPanlGcWhOQlV5R3FoRURGdVZPSXRFNmVZSVF0YjVXMjRwSGM2TVkwdWVPYld5T3Rva3ExQmZ5TU9qXzU3aGVlbVJKUlo3bDdHcGRMMnZydGNuMFZJRzB4bGVvNWxXbEh4NU1WZkt0X1RlNVc1S21zb3daMzNXTUpMT21Rc2M?oc=5",
-   "resumo": "",
-   "fonte": "Academia Brasileira de Letras | (via Google)",
-   "fonte_id": "gn-premios-br",
-   "grupo": "brasil-portugal",
-   "idioma": "pt",
-   "publicado_em": "2026-12-14T17:51-03:00",
-   "tags": [],
-   "para_voce": {
-    "pontos": 0,
-    "autores": [],
-    "temas": []
-   },
-   "dia": "2026-12-15"
-  },
-  {
-   "id": "806e5687fdee",
-   "titulo": "Disal indica livros para o Natal 2026 com destaque para Nárnia, clássicos natalinos e alta do mercado editorial",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5HQTVLYkNLUkJ6WXIxc0ZUcWZHRUpDQWRNWEhob2JLZHkzWEFHdHBZWUdDN28yRkU4OWxtVE81RUJBNDlUR3Zwck5ETlVNSHk0Ul9GR1FpSng3bjZtdmxqTV9pcXVMZ3VCM19fQWZQQVBFOWUxQTFsbFFZWXg?oc=5",
-   "resumo": "",
-   "fonte": "ABC Agora (via Google)",
-   "fonte_id": "gn-mercado-br",
-   "grupo": "brasil-portugal",
-   "idioma": "pt",
-   "publicado_em": "2026-12-14T17:14-03:00",
-   "tags": [],
-   "para_voce": {
-    "pontos": 3,
-    "autores": [
-     "C. S. Lewis"
-    ],
-    "temas": []
-   },
-   "dia": "2026-12-15"
-  },
-  {
-   "id": "c9aeddcfe88c",
-   "titulo": "Handwriting to Calendar: How Planner and Note Apps Handle Time Blocks",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE02d3R4cW45c013N1FYaXpaQ01jVzZNNGVnSmpvdnk0bmlNdXRFZC1JU2FVX0VCVDM3cnJEbnB5VlV3YUlQN1VPRlY1SURYZF9CbHlhazZmdVJVdy1UdGpCei02VGJGcHN3N0gwQVhYUm45UjJnbFE?oc=5",
-   "resumo": "",
-   "fonte": "OnFocus (via Google)",
-   "fonte_id": "gn-cadernos-en",
-   "grupo": "cadernos",
-   "idioma": "en",
-   "publicado_em": "2026-12-14T17:13-03:00",
-   "tags": [
-    "cadernos"
-   ],
-   "para_voce": {
-    "pontos": 1,
-    "autores": [],
-    "temas": [
-     "cadernos"
-    ]
-   },
-   "dia": "2026-12-15"
-  },
-  {
-   "id": "b72a2eb580f3",
-   "titulo": "Brenda Nasr (@brendanasr)",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1fWEdoYU1ZVUNGT0VNRkJMQk9tbWpTYnVTdDFiMkt5eV85VmlvVV9zMGhlM2tBUnFBMy1BOG1wcHVmZk1QZmo3SHZEa0x3ejNhVVpDVlhtczBqc0g1Z2c?oc=5",
-   "resumo": "",
-   "fonte": "Substack (via Google)",
-   "fonte_id": "gn-king-en",
-   "grupo": "internacional",
-   "idioma": "en",
-   "publicado_em": "2026-12-14T17:05-03:00",
-   "tags": [],
-   "para_voce": {
-    "pontos": 0,
-    "autores": [],
-    "temas": []
-   },
-   "dia": "2026-12-15"
-  },
-  {
-   "id": "e48ac2f55c90",
-   "titulo": "Brasileiros leram cerca de 10 livros por ano no Kindle, em 2026",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWGVXN3JMZllFWlpkUm16bkI3YkV0d0pwcGNFaC1MNEhOSUhhWUd0SGlhUV9vdXVHQ0RxaUVQanoyal9vRFVKamFFOW5CV3B5QkhpRTZzZlRkQ25ZY1lUTDFTWjdXUHBEVWhBVS1KV0lKdFpoeVpPaVRtaXlSVmdxbw?oc=5",
-   "resumo": "",
-   "fonte": "Mobile Time (via Google)",
-   "fonte_id": "gn-mercado-br",
-   "grupo": "brasil-portugal",
-   "idioma": "pt",
-   "publicado_em": "2026-12-14T16:35-03:00",
-   "tags": [],
-   "para_voce": {
-    "pontos": 0,
-    "autores": [],
-    "temas": []
-   },
-   "dia": "2026-12-15"
-  },
-  {
-   "id": "3016f8b32730",
-   "titulo": "The Hunt For Gollum's Timeline Explained: When It Takes Place Compared To The Lord Of The Rings Movies",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRGF3NHhLZTNQeUVtUzFEVnhwZ2pnQ0FCMExyQmNJSUw5b0ZZN3FoTTM0bklkdXZBVGdoRzRqWl8yZms1c19kS3dUSVJKbjViSDZzcFdzMjRodEQzM3Z4Y2hzWl9yN2g0b3FUSldhMktuUGtLd0NLOEFud2hnX2E4eTJld3dTQ3FqMjgzbUk3a0NQTm1zZmdlMA?oc=5",
-   "resumo": "",
-   "fonte": "ScreenRant (via Google)",
-   "fonte_id": "gn-estante-en",
-   "grupo": "internacional",
-   "idioma": "en",
-   "publicado_em": "2026-12-14T16:30-03:00",
-   "tags": [],
-   "para_voce": {
-    "pontos": 1,
-    "autores": [
-     "J. R. R. Tolkien"
-    ],
-    "temas": []
-   },
-   "dia": "2026-12-15"
-  },
-  {
-   "id": "a8875e64a93b",
-   "titulo": "Serviços da UFS terão horários diferenciados durante o recesso acadêmico",
-   "link": "https://infonet.com.br/noticias/servicos-da-ufs-terao-horarios-diferenciados-durante-o-recesso-academico-2/",
-   "resumo": "A UFS mantém o funcionamento de diversos serviços essenciais, enquanto alguns setores adotam horários diferenciados",
-   "fonte": "Infonet",
-   "fonte_id": "infonet",
-   "grupo": "brasil-portugal",
-   "idioma": "pt",
-   "publicado_em": "2026-12-14T15:50-03:00",
-   "tags": [
-    "sergipe"
-   ],
-   "para_voce": {
-    "pontos": 0,
-    "autores": [],
-    "temas": []
-   },
-   "quando": null,
-   "dia": "2026-12-15"
-  },
-  {
-   "id": "b91faabf492a",
-   "titulo": "Newly Announced 2027 Tolkien Collection Is A True First",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQXdhTkl5MUNJb0FqbFJ6YnY4Wnc2aWpEZVA1RldZY0xSbjhZSkFySEJVbzh3eE1IVU84aFowM1NLUmlUbWc0NWdMZ09YQWZvVjJwdThjVTVtZ3JjeGJuX00wVUpCaW1LbWdFT1dKSTdjY3hDbU5iSVA4dFFwVmU3Y3hDaw?oc=5",
-   "resumo": "",
-   "fonte": "ScreenRant (via Google)",
-   "fonte_id": "gn-estante-en",
-   "grupo": "internacional",
-   "idioma": "en",
-   "publicado_em": "2026-12-14T15:46-03:00",
-   "tags": [],
-   "para_voce": {
-    "pontos": 3,
-    "autores": [
-     "J. R. R. Tolkien"
-    ],
-    "temas": []
-   },
-   "dia": "2026-12-15"
-  },
-  {
-   "id": "1761c53b9b05",
-   "titulo": "The Lord of the Rings: The Hunt for Gollum first trailer takes us back to Middle-earth",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQd0tRNENVTXMwbGdMcGpQVnEwYlMxeENPXzU3eEN1ME5keUZOcXlCdEs0bGlERlAwakxvdlJMZzVHUllhU1FTX19BOWJrWk5TOFZTdzhJcTl0eXNObTZQSmFoV0M2M3VHSUlzMjFqS0dwYVIwLW12LTBQY0hValNaUUZTbmI2V0lMTm1hdlFmOVgyemFPVldocGpCSy1KQ05wMHpkaA?oc=5",
-   "resumo": "",
-   "fonte": "The Guardian (via Google)",
-   "fonte_id": "gn-estante-en",
-   "grupo": "internacional",
-   "idioma": "en",
-   "publicado_em": "2026-12-14T15:37-03:00",
-   "tags": [],
-   "para_voce": {
-    "pontos": 1,
-    "autores": [
-     "J. R. R. Tolkien"
-    ],
-    "temas": []
-   },
-   "dia": "2026-12-15"
-  },
-  {
-   "id": "e201771cc809",
-   "titulo": "Key2Success Note vs Noteshelf: which is better for planning and note taking?",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ocVlnem0zVDNmTXV2OGJSSFhRdTB5cVpsMURmWWFsSVdaVGY3TlJRSlRsRGJTN2ZaQjhydUVtU3lIM2Q1QUJNSlJBTWJlRlFhMzc3bHpLU2hVN3NiYVg0YjFiV01EUQ?oc=5",
-   "resumo": "",
-   "fonte": "OnFocus (via Google)",
-   "fonte_id": "gn-cadernos-en",
-   "grupo": "cadernos",
-   "idioma": "en",
-   "publicado_em": "2026-12-14T15:32-03:00",
-   "tags": [
-    "cadernos"
-   ],
-   "para_voce": {
-    "pontos": 0,
-    "autores": [],
-    "temas": []
-   },
-   "dia": "2026-12-15"
-  },
-  {
-   "id": "e5d79b15a339",
-   "titulo": "Paulinho da Viola em show gratuito na Academia Brasileira de Letras",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOHFoWnI2NFVBWkdCTl9zb0RPOFdJcTB5bkpDb1VNUXVqc3lXM0JqR2JFem9XZWYxdkpIOGx2d2Jsd2tyUEpQVUxaUFQ2Q0dUX3JTTDFBYUtNVVZQSTFwZklMaklVVXpDZFMzOE5MU0tyLTFVQkZKYmVLZVJqRXdzZHIzblkwaHlKTTlHNDZjMjE5UWhha1pnVWM5YVByb2kta25adllacFkyRlprYk50RA?oc=5",
-   "resumo": "",
-   "fonte": "Agenda Bafafá (via Google)",
-   "fonte_id": "gn-premios-br",
-   "grupo": "brasil-portugal",
-   "idioma": "pt",
-   "publicado_em": "2026-12-14T15:13-03:00",
-   "tags": [],
-   "para_voce": {
-    "pontos": 0,
-    "autores": [],
-    "temas": []
-   },
-   "dia": "2026-12-15"
-  },
-  {
-   "id": "7519de3edc18",
-   "titulo": "The Only Time Management Video You'll Ever Need",
-   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5KNTJ5Y09vVUU1ZTFIWlN1cUhrTWZPRTY3eGNJTTYyX0UwMkRyM1UxWmpFeFdub0ZqR3lJVlJYNTBsdw?oc=5",
-   "resumo": "",
-   "fonte": "YouTube (via Google)",
-   "fonte_id": "gn-produtividade-en",
-   "grupo": "cadernos",
-   "idioma": "en",
-   "publicado_em": "2026-12-14T15:10-03:00",
-   "tags": [
-    "cadernos"
-   ],
-   "para_voce": {
-    "pontos": 1,
-    "autores": [],
-    "temas": [
-     "cadernos"
-    ]
-   },
-   "dia": "2026-12-15"
-  },
-  {
-   "id": "a49f8412b3fe",
-   "titulo": "Seria Elizabeth Bennet, que retorna na série de 'Orgulho e Preconceito', feminista?",
-   "link": "https://redir.folha.com.br/redir/online/ilustrada/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/12/seria-elizabeth-bennet-que-retorna-na-serie-de-orgulho-e-preconceito-feminista.shtml",
-   "resumo": "Em 1813, Elizabeth Bennet recusou não um, mas dois pedidos de casamento que lhe garantiriam segurança financeira. Inteligente , irônica e questionadora, a protagonista de \" Orgulho e Preconceito \" se tornou símbolo de autonomia feminina e passou a ser associada, por alguns leitores, ao feminismo .…",
-   "fonte": "Folha – Ilustrada",
-   "fonte_id": "folha",
-   "grupo": "brasil-portugal",
-   "idioma": "pt",
-   "publicado_em": "2026-12-14T15:00-03:00",
-   "tags": [],
-   "para_voce": {
-    "pontos": 0,
-    "autores": [],
-    "temas": []
-   },
-   "dia": "2026-12-15"
-  },
-  {
-   "id": "925f6eabea1e",
-   "titulo": "A wildly original Booker Prize winner for science fiction readers",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVC1tZldZVHVSNjVLblVPZkdmNkhFVTZWOGw1UGllREltYXdxRDdERjZDZEwxbzhLZDVjWjVEc1FBSG1XX3k0LWJFS0pPYy1xWHU3WFYwTW8zZjJnbUNrdnptbm4yMml6bnpzRXBxRzNiZ2ZtT0NFMC01aXZVbmpQYkhOSkxCejI3RGVkUFVNdW8?oc=5",
-   "resumo": "",
-   "fonte": "Book Riot (via Google)",
-   "fonte_id": "gn-prizes",
-   "grupo": "internacional",
-   "idioma": "en",
-   "publicado_em": "2026-12-14T14:53-03:00",
-   "tags": [
-    "premios"
-   ],
-   "para_voce": {
-    "pontos": 2,
-    "autores": [],
-    "temas": [
-     "fantasia"
-    ]
-   },
-   "dia": "2026-12-15"
-  },
-  {
-   "id": "1a53a397b555",
-   "titulo": "'O Senhor dos Anéis: A Caçada por Gollum' ganha trailer com Kate Winslet; veja",
-   "link": "https://redir.folha.com.br/redir/online/ilustrada/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/12/o-senhor-dos-aneis-a-cacada-por-gollum-divulga-trailer-com-kate-winslet-veja.shtml",
-   "resumo": "A Warner Bros. divulgou, nesta segunda-feira (14), o primeiro trailer de \" O Senhor dos Anéis: A Caçada por Gollum \", novo filme ambientado no universo criado pelo escritor J.R.R. Tolkien. Dirigido por Andy Serkis, que volta a interpretar a criatura Gollum, o longa deve chegar aos cinemas em 17 de…",
-   "fonte": "Folha – Ilustrada",
-   "fonte_id": "folha",
-   "grupo": "brasil-portugal",
-   "idioma": "pt",
-   "publicado_em": "2026-12-14T14:51-03:00",
-   "tags": [],
-   "para_voce": {
-    "pontos": 3,
-    "autores": [
-     "J. R. R. Tolkien"
-    ],
-    "temas": [
-     "fisica"
-    ]
-   },
-   "dia": "2026-12-15"
-  },
-  {
-   "id": "00137a9ec049",
-   "titulo": "Key2Success Note vs Notability: which is better for planning and note taking?",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9WU0tlS0xiNDd0N2t2aWZoQ2tHN2VmYWRKaTRVc1RSXzNPM1JaeTVzLTJfT0t3WFZxUHY3WkI1SGpXcUhjYjhvTlJrbFE3TzVpejRMTFo4cG9fTHNrc1k3ZDR5MnBqQkE?oc=5",
-   "resumo": "",
-   "fonte": "OnFocus (via Google)",
-   "fonte_id": "gn-cadernos-en",
-   "grupo": "cadernos",
-   "idioma": "en",
-   "publicado_em": "2026-12-14T14:43-03:00",
-   "tags": [
-    "cadernos"
-   ],
-   "para_voce": {
-    "pontos": 0,
-    "autores": [],
-    "temas": []
-   },
-   "dia": "2026-12-15"
-  },
-  {
-   "id": "828306e59ba6",
-   "titulo": "Prêmio Sesc de Literatura apresenta três novas obras ao mercado editorial brasileiro",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOaDVzaHh2SndZMzJ3cWVTMTkyc3lmSktueFB2X3RDZlFmWUpoNFhSRXA5a0hPbnpTdXZlcC1Xbk8tUXQ3Rmo3VW5ETXVma1RDRGliVHU4MlQ4Y2g2bTlMVjhCa09GVzBFZlpIcHQ3eGlVSWUzVnNnanhYN0t4ZnFEWXhfRW02d3pscFJ0T29NUnU5ZUJKLWNJODQzY08zM3FuVlBVRzhuXzFqUHh3Vk5xeHF1UmpuOVItNUFFTWVXcDRLWEFkZkQ0M0UxTQ?oc=5",
-   "resumo": "",
-   "fonte": "Portal do Comércio (via Google)",
-   "fonte_id": "gn-mercado-br",
-   "grupo": "brasil-portugal",
-   "idioma": "pt",
-   "publicado_em": "2026-12-14T14:11-03:00",
-   "tags": [
-    "premios"
-   ],
-   "para_voce": {
-    "pontos": 0,
-    "autores": [],
-    "temas": []
-   },
-   "dia": "2026-12-15"
-  },
-  {
-   "id": "238e0d1803d1",
-   "titulo": "Rabindranath Tagore, poeta indiano e Nobel de Literatura: “Se você chorar porque o sol se foi, as lágrimas não vão deixar você ver as estrelas”",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZlh1aVB6MkhxOUo2RnRGUHhFZURDaHlNZ1k2X2o0eV82NUtKU19zUi1UUGRoSUZrU0VpemRyNVo3QWJLZjJBV3lFMTVZVERaQkVLbWdGNUFlMG5pNVhGVTVNQ0V5VUZ2cngydzVsYlhkeEJWd1lmSEhVaU1DcUFSOGJvaWZWaHlWbmcxSDRPckRySkJyYmpBa1dnN2Q5SFhSSlBDWGNzZmc0N3l4b0Y4?oc=5",
-   "resumo": "",
-   "fonte": "Revista Oeste (via Google)",
-   "fonte_id": "gn-premios-br",
-   "grupo": "brasil-portugal",
-   "idioma": "pt",
-   "publicado_em": "2026-12-14T13:43-03:00",
-   "tags": [
-    "premios"
-   ],
-   "para_voce": {
-    "pontos": 0,
-    "autores": [],
-    "temas": []
-   },
-   "dia": "2026-12-15"
-  },
-  {
-   "id": "1ece0f26193e",
-   "titulo": "Quem é Edimilson de Almeida Pereira, poeta brasileiro que venceu o Prêmio Oceanos 2026",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOb1daOFJ1S0xsVFJqR240bEpDd0llajItTzY3SkNJRTgtMUVndnJHRW1BSDVLdDZ2anlKUmlxZmttRWNFUEt4ZmZlaWItVE1FeDhSMzNGY3AtTUU0SldYajlzeV9XWDJnOEZRb1FIdEg3Z1dLdXhPaTJsVVlYaUJVN1d2MFFMZlFoTXFKcjNpSnBmeXhUYlBqRHoyR0FvdU9EWVNySXRxTlJwY3ZLOXl5VW5YZGgwT2V1b0V6c2ZMNG9sa3dhWUY0?oc=5",
-   "resumo": "",
-   "fonte": "VEJA SÃO PAULO (via Google)",
-   "fonte_id": "gn-premios-br",
-   "grupo": "brasil-portugal",
-   "idioma": "pt",
-   "publicado_em": "2026-12-14T13:28-03:00",
-   "tags": [
-    "premios"
-   ],
-   "para_voce": {
-    "pontos": 0,
-    "autores": [],
-    "temas": []
-   },
-   "dia": "2026-12-15"
-  },
-  {
-   "id": "009232c56d24",
-   "titulo": "Mais é menos",
-   "link": "https://quatrocincoum.com.br/resenhas/encontro-de-leituras/mais-e-menos/",
-   "resumo": "Tudo começa num jogo de futebol americano em Los Angeles (e começa mal… haverá esporte mais monótono?). Na arquibancada, Bloom — nova­-iorquino de classe média, nome obviamente emprestado do Ulysses, de Joyce (“óbvio” é um termo que me ocorre o tempo todo na leitura deste livro) — se apaixona por…",
-   "fonte": "Quatro Cinco Um",
-   "fonte_id": "quatrocincoum",
-   "grupo": "brasil-portugal",
-   "idioma": "pt",
-   "publicado_em": "2026-12-14T13:25-03:00",
-   "tags": [],
-   "para_voce": {
-    "pontos": 0,
-    "autores": [],
-    "temas": []
-   },
-   "dia": "2026-12-15"
-  },
-  {
-   "id": "5b631241e86c",
-   "titulo": "Luiz Schwarcz é o convidado do primeiro Encontro de Leituras de 2027",
-   "link": "https://quatrocincoum.com.br/noticias/451/luiz-schwarcz-e-o-convidado-do-primeiro-encontro-de-leituras-de-2027/",
-   "resumo": "O escritor e editor Luiz Schwarcz é o convidado do primeiro Encontro de Leituras de 2027, que acontece no dia 12 de janeiro (terça-feira), às 19h no Brasil e 22h em Portugal. O autor conversará com os leitores sobre O primeiro leitor: ensaio de memória, publicado pela Companhia das Letras no Brasil…",
-   "fonte": "Quatro Cinco Um",
-   "fonte_id": "quatrocincoum",
-   "grupo": "brasil-portugal",
-   "idioma": "pt",
-   "publicado_em": "2026-12-14T13:12-03:00",
-   "tags": [],
-   "para_voce": {
-    "pontos": 0,
-    "autores": [],
-    "temas": []
-   },
-   "dia": "2026-12-15"
-  },
-  {
-   "id": "feef2abfe469",
-   "titulo": "Em livro, Dustin Hoffman conta como contrariou tudo para virar ator de sucesso",
-   "link": "https://redir.folha.com.br/redir/online/ilustrada/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/12/em-livro-dustin-hoffman-conta-como-contrariou-tudo-para-virar-ator-de-sucesso.shtml",
-   "resumo": "Aos 89 anos, Dustin Hoffman não precisa provar mais nada a ninguém. Leia mais (12/14/2026 - 13h00)",
-   "fonte": "Folha – Ilustrada",
-   "fonte_id": "folha",
-   "grupo": "brasil-portugal",
-   "idioma": "pt",
-   "publicado_em": "2026-12-14T13:00-03:00",
-   "tags": [],
-   "para_voce": {
-    "pontos": 0,
-    "autores": [],
-    "temas": []
-   },
-   "dia": "2026-12-15"
-  },
-  {
-   "id": "9f6c7a875d56",
-   "titulo": "Giveaway Winner: Aura Estelle 2027 B6 Magnet Planner",
-   "link": "https://www.wellappointeddesk.com/2026/12/giveaway-winner-aura-estelle-2027-b6-magnet-planner/",
-   "resumo": "Thanks for everyone who participated in the Aura Estelle B6 Magnet Planner giveaway. Our winner is: I hope this planner changes your 2027 for the better! I’ve emailed our winner, Erika, directly so check your email. Look for more giveaways and planner content coming soon!",
-   "fonte": "The Well-Appointed Desk",
-   "fonte_id": "wellappointed",
-   "grupo": "cadernos",
-   "idioma": "en",
-   "publicado_em": "2026-12-14T13:00-03:00",
-   "tags": [
-    "cadernos"
-   ],
-   "para_voce": {
-    "pontos": 1,
-    "autores": [],
-    "temas": [
-     "cadernos"
-    ]
-   },
-   "dia": "2026-12-15"
-  },
-  {
-   "id": "90c6be16806e",
-   "titulo": "Inkmas Day 4: Ferris Wheel Press Moonbeam Meadows",
-   "link": "https://www.wellappointeddesk.com/2026/12/inkmas-day-4-ferris-wheel-press-moonbeam-meadows/",
-   "resumo": "While I was at the On the Paper Trail event this fall, there was a freebie table. That’s where I found this little sample-sized bottle of Ferris Wheel Press Moonbeam Meadows (20 mL for $22). I knew nothing about the color other than being able to see the shimmer settled at the bottom. I was…",
-   "fonte": "The Well-Appointed Desk",
-   "fonte_id": "wellappointed",
-   "grupo": "cadernos",
-   "idioma": "en",
-   "publicado_em": "2026-12-14T13:00-03:00",
-   "tags": [
-    "cadernos"
-   ],
-   "para_voce": {
-    "pontos": 0,
-    "autores": [],
-    "temas": []
-   },
-   "dia": "2026-12-15"
-  },
-  {
-   "id": "070cc660f371",
-   "titulo": "Autores brasileiros lideram rankings de livros mais vendidos no Kindle em 2026",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ucTdzNFZEX2VDeVFWS3QzSGtMcFdLNnJsQjFCUE8xVzUzbDVLZ0J0ZFJsOGhtWEppNVVXY0pnTDlPME5rd19IVWFOTmNjMzdYT3JfVklmTnRSWEZoR1I3Zg?oc=5",
-   "resumo": "",
-   "fonte": "33 Giga (via Google)",
-   "fonte_id": "gn-mercado-br",
-   "grupo": "brasil-portugal",
-   "idioma": "pt",
-   "publicado_em": "2026-12-14T12:55-03:00",
-   "tags": [
-    "premios"
-   ],
-   "para_voce": {
-    "pontos": 0,
-    "autores": [],
-    "temas": []
-   },
-   "dia": "2026-12-15"
-  },
-  {
-   "id": "c3ab9b30597e",
-   "titulo": "Readers Pick Their Favorite SFF of 2026",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9KVlVXR1FmeDB3Qkk0RzV2eG9hY1hTT2kzSjA2Q0dVMkVkMm1fXzdZTVBpWEFxUVNvbS1jQXQ4WndMNExweVNCMmo5S3FTOV96UktBd2p3NUVRUEVRbnJ5Q0tmVHpHOHdDa2RnYXpudkM?oc=5",
-   "resumo": "",
-   "fonte": "reactormag.com (via Google)",
-   "fonte_id": "gn-prizes",
-   "grupo": "internacional",
-   "idioma": "en",
-   "publicado_em": "2026-12-14T12:51-03:00",
-   "tags": [],
-   "para_voce": {
-    "pontos": 0,
-    "autores": [],
-    "temas": []
-   },
-   "dia": "2026-12-15"
-  },
-  {
-   "id": "bf40aff0e6ec",
-   "titulo": "Readers Pick Their Favorite SFF of 2026",
-   "link": "https://reactormag.com/readers-pick-their-favorite-sff-of-2026/",
-   "resumo": "We love celebrating genre fiction — but we love it more when you celebrate it with us! The post Readers Pick Their Favorite SFF of 2026 appeared first on Reactor .",
-   "fonte": "Reactor (fantasia e ficção científica)",
-   "fonte_id": "reactor",
-   "grupo": "internacional",
-   "idioma": "en",
-   "publicado_em": "2026-12-14T12:30-03:00",
-   "tags": [],
-   "para_voce": {
-    "pontos": 0,
-    "autores": [],
-    "temas": []
-   },
-   "dia": "2026-12-15"
-  },
-  {
-   "id": "6075ef155ca2",
-   "titulo": "Sasha Meneghel lê Édouard Louis durante férias na Bahia; conheça o livro",
-   "link": "https://www.estadao.com.br/cultura/literatura/sasha-le-edouard-louis-durante-ferias-na-bahia-conheca-o-livro-nprec/",
-   "resumo": "",
-   "fonte": "Estadão – Cultura",
-   "fonte_id": "estadao",
-   "grupo": "brasil-portugal",
-   "idioma": "pt",
-   "publicado_em": "2026-12-14T12:01-03:00",
-   "tags": [],
-   "para_voce": {
-    "pontos": 0,
-    "autores": [],
-    "temas": []
-   },
-   "dia": "2026-12-15"
-  },
-  {
-   "id": "bca112d75cf3",
-   "titulo": "Sasha Meneghel lê Édouard Louis durante férias na Bahia; conheça o livro",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNHQtYVlFNzl0eS1PSEdsQ0hlcVl1RkRFbmdDYlV2UndFT0JfODRHVzB4dGVqeXVsX0MxV0ZVMTctWDIxdHdjXzZtVHM5NWR3UFRhOWpVLTMxSnp0YTA2Z21EaWVjV1VGZGV2NmRkalhTa1hKR1pQRXNEeFk3YVJMZVVIcjJsMWs5bU15OWx3VWFSZlM5RGItQ21DZ1hyQ1ZqV3d1VzE4b3V6S2VYc2E3T3NNMkR1QdIBuwFBVV95cUxPeVhHYnJFWTJiQnhVRFZhSF92Y053d1BYRGJpSHZvR2xFTkg2aFp4SUZjRXExaTNMSldxcjV5MFRPZmhySXBzZzZOMVpybnE3RzRoMHZvX2pReVpqUTBEQmVjeUVWS1VXQkFGRUxJMkxLLTkzU3A3YnZyZm03MktKWlkxVlZsNU9SUUdkYzhuSGRzZ0xCQi01S0lWdHhhUUF4UDJ1Vm1wVk1uSlpfZDNaQjF1OFh4ZTRHQjJB?oc=5",
-   "resumo": "",
-   "fonte": "Estadão (via Google)",
-   "fonte_id": "gn-mercado-br",
-   "grupo": "brasil-portugal",
-   "idioma": "pt",
-   "publicado_em": "2026-12-14T12:01-03:00",
-   "tags": [],
-   "para_voce": {
-    "pontos": 0,
-    "autores": [],
-    "temas": []
-   },
-   "dia": "2026-12-15"
-  },
-  {
-   "id": "33629381d081",
-   "titulo": "You Can See Everything and the Single, Catastrophic Lie",
-   "link": "https://www.theparisreview.org/blog/2026/12/14/liar-liar-you-can-see-everything-elizabeth-holmes/",
-   "resumo": "“I’ve always been fascinated by those who are famous for a single cataclysmic lie. I could never kill Nicole. I did not have sexual relations with that woman”",
-   "fonte": "The Paris Review",
-   "fonte_id": "parisreview",
-   "grupo": "internacional",
-   "idioma": "en",
-   "publicado_em": "2026-12-14T12:00-03:00",
-   "tags": [],
-   "para_voce": {
-    "pontos": 0,
-    "autores": [],
-    "temas": []
-   },
-   "dia": "2026-12-15"
-  },
-  {
-   "id": "d46771b8ac80",
-   "titulo": "Editora Caramurê completa 30 anos e apresenta nova casa de cultura no Rio Vermelho",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQVDdlVFlsd0V1RzUwUDB1c2pSR1lXZ0ZrNGdCaEdHQ3dTc054SFVPejVPRFBhVEpMLXZFa3dSV1puQnRVYURVQ1RCU3hQNERGT2lHaF80bDZLRUsxblRrWXplaldxMGVsN0tYc0lsOFJFSHJSeWEzYXhVSmk5Y3JpLWl1NTdrZjRfZVpIbENCZFBkN1k4MHRBTFpxTHVjUDluWFZKX0lzeHpXQmFHcVkyUnJWZEJrVUxhaldlYklrUWY5cHE3b09OM3lNQW5Ja1VaMl8wLXNyUQ?oc=5",
-   "resumo": "",
-   "fonte": "Rádio Metrópole (via Google)",
-   "fonte_id": "gn-mercado-br",
-   "grupo": "brasil-portugal",
-   "idioma": "pt",
-   "publicado_em": "2026-12-14T11:24-03:00",
-   "tags": [],
-   "para_voce": {
-    "pontos": 0,
-    "autores": [],
-    "temas": []
-   },
-   "dia": "2026-12-15"
-  },
-  {
-   "id": "a52a50282657",
-   "titulo": "Cabinet Secretary asks Secretaries to improve time management and speed up file disposal t",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOblJtLUI5VGxVeFY3bDFybUVFUEpodUpLNHliMG4tZ2loOEdnZ3JnT3NmNEplM1M2aUxVcmJuSjUyODV6Ti1odlEtTnBkUUF2dDRkUUxneU1Wcm9pamZLX2hxUGpXWXFFcWVVVS1aX24yMXpnTmNDdFJ1aFlxeFZqVlNtUDhBUDVUZk1lS2VhMUxCV3NCUG9zTkN3YVFSOUI2ZERPT3VqTVgwTkNhTV91cHBjNmN3UGJKZlJ0TWYyMXRGU0JENG9HcDJ4X09NcTFWX2c?oc=5",
-   "resumo": "",
-   "fonte": "Cross Town News (via Google)",
-   "fonte_id": "gn-produtividade-en",
-   "grupo": "cadernos",
-   "idioma": "en",
-   "publicado_em": "2026-12-14T11:20-03:00",
-   "tags": [
-    "cadernos"
-   ],
-   "para_voce": {
-    "pontos": 1,
-    "autores": [],
-    "temas": [
-     "cadernos"
-    ]
-   },
-   "dia": "2026-12-15"
-  },
-  {
-   "id": "0bcbe32be084",
-   "titulo": "Bienal do Livro Rio lança clube de leitura para aproximar leitores de autores durante todo o ano",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQjlHdzVELTlmc2lzSl9HeGZhMGhPUXN1cm5WWTc3VXpYZVpxS3FOSW4zNFFKUldYT1VRWUhDNlZpNmF1RzF6UmtTN1gxTDRsWFNTZVFTRnVUMkVSdGpRejNaQ2l2aEVSR19NYjlibkpZVFpIQUpxWHhkZ3RmY21MRTVubDVMY043UTZqV1dob2FFWnZoUVlESElKYnBnNWYtZ2dHdUxTQXVSNlN0N1RrakJYc0hrdk1HWExJcmpDZzdXdw?oc=5",
-   "resumo": "",
-   "fonte": "Rádio Manchete Rio (via Google)",
-   "fonte_id": "gn-mercado-br",
-   "grupo": "brasil-portugal",
-   "idioma": "pt",
-   "publicado_em": "2026-12-14T10:48-03:00",
-   "tags": [
-    "lancamentos"
-   ],
-   "para_voce": {
-    "pontos": 0,
-    "autores": [],
-    "temas": []
-   },
-   "dia": "2026-12-15"
-  },
-  {
-   "id": "8f99f51b798c",
-   "titulo": "Homem é preso ao ser abordado com maconha e caderno de anotações sobre venda de drogas em Teresina",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOSVRvei1rcFRpUnI3b19pYjJldEtRVkZYc0xEZ216SlN2TlAzNEM3bHhvZ0FfUVgyd2ZrbVdvTGhpV0E5QmpIUndXY0gtaDVlb093cGlKZWkyUThYWnk4c3FuZThCUDdPS09uVndmeFR4TzVycjhXZm9YcWEyR2Z6T0gzQ1VOWlNLOUprT1NzNWFVTU92MlNWRlRVLTZiU0plMUhCN3h6OUVQM0c0d1JjMzFUVWY0MlBENlJJTXBkOEp5dkpSS280a3pNMEhiNGE3bmdLWXZ5MUpHOWNsMVg00gHkAUFVX3lxTE9OcEs0c1FkV1d2WVpFUGpjMWpnM251amM1ZmxGaWVTeWFVemltM00zS1hBUy1pclgzanBjTnhyaVRfMV9GUnVPZHZaTGNubFRUR3JHZm1tR1RDMTVwTDJCTmFsbEVzdVhiaWM2bUxMMjF6SUNBbk4yWFBYLXl0SlVxX3JlTHFnM3hRWDFJV2plR25kdEdpbXM1YndQUVhnOWZhcS1NTVI2eEIzNW9wQndiTmNmbWpfZUlJTENqcFBaS3Nmbk92anQ1R0JMWDA1UjYtNUtxYi1PbHpBSW9MTWE5bGh4Nw?oc=5",
-   "resumo": "",
-   "fonte": "A10+ (via Google)",
-   "fonte_id": "gn-cadernos-pt",
-   "grupo": "cadernos",
-   "idioma": "pt",
-   "publicado_em": "2026-12-14T10:19-03:00",
-   "tags": [
-    "cadernos"
-   ],
-   "para_voce": {
-    "pontos": 1,
-    "autores": [],
-    "temas": [
-     "cadernos"
-    ]
-   },
-   "dia": "2026-12-15"
-  },
-  {
-   "id": "5987ddf48ea4",
-   "titulo": "Do Food Lovers Still Need M.F.K. Fisher?",
-   "link": "https://www.nytimes.com/2026/12/14/dining/mfk-fisher-books-food-writing.html",
-   "resumo": "As five of her seminal books on eating and appetite are reissued, Pete Wells takes a closer look at her cult and her blind spots.",
-   "fonte": "The New York Times – Books",
-   "fonte_id": "nyt",
-   "grupo": "internacional",
-   "idioma": "en",
-   "publicado_em": "2026-12-14T10:12-03:00",
-   "tags": [],
-   "para_voce": {
-    "pontos": 0,
-    "autores": [],
-    "temas": []
-   },
-   "dia": "2026-12-15"
-  },
-  {
-   "id": "801ff3adb370",
-   "titulo": "Paixão de Scarpa por livros vira incentivo à leitura no futebol",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOb0tZbkNOM2I2WWp0NlNBY0t6cmpHX1VhcnV6M1dFd2hJdHNxRF9JekRNUUh2ZkpCTmo5TWVsdktlYVdINHFuSHBDZHBKdkpYbTloNTNmejNlTjNCdmdVZDhILTFPeFZvOXByLUFSZFBGWGZ3THZQeURjWlNJbHphdlZBSkx0UC0xSWRkQTM2TFo2bEE?oc=5",
-   "resumo": "",
-   "fonte": "bahia.ba (via Google)",
-   "fonte_id": "gn-estante-br",
-   "grupo": "brasil-portugal",
-   "idioma": "pt",
-   "publicado_em": "2026-12-14T10:06-03:00",
-   "tags": [],
-   "para_voce": {
-    "pontos": 0,
-    "autores": [],
-    "temas": []
-   },
-   "dia": "2026-12-15"
-  },
-  {
-   "id": "fa1e0d81aeef",
-   "titulo": "What Houston Google searched in 2025",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZDZFU1A2WUFKU1lqZm1NbFZXd3JkeDlfVU15cGFBV3JsVHVXMk5kX2g2R1J5OE5ZNm1zM19MWFlZYmZQRTBzc0ZnSTZtRTN1MVRrV3hFa2o3ODRMZEN3MlFqdWozZVVZWUNOWlRPWlN5TXNQTHJaUDZXZ01NMWZLdC1wS3g4YzBaaDVv?oc=5",
-   "resumo": "",
-   "fonte": "Axios (via Google)",
-   "fonte_id": "gn-yarros-en",
-   "grupo": "internacional",
-   "idioma": "en",
-   "publicado_em": "2026-12-14T09:31-03:00",
-   "tags": [],
-   "para_voce": {
-    "pontos": 0,
-    "autores": [],
-    "temas": []
-   },
-   "dia": "2026-12-15"
-  },
-  {
-   "id": "5b1bfcc643e1",
-   "titulo": "Livro questiona quem decide o que é literatura e enfrenta racismo no mercado editorial brasileiro",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTHBqYmxySjQ4R01TcTBqY05FZlZpT0ZUSU1HZWw0QXFSWHJxTDJyc1pkaDN1Xy1iOG5WeERoQ1Rnb0Z5S0VKYWxqU3doYlN6Tk5VekVlaFhmNzFuWnBmLWF0N21KNjVzWHZqRW9fWFFiSFZydjVPOWVzN3p6QlgzUEN4cUFoNE5TeWEzeHBlRlBSajVnNFFvRmRSNWJKZEItMWtzZEhQMmY5bFBvbHY5TUJDaHg0NTlCUksxUkw0QTNGZWJSZk9mcm5RSzBQRUZvdVpB?oc=5",
-   "resumo": "",
-   "fonte": "bra1.com.br (via Google)",
-   "fonte_id": "gn-mercado-br",
-   "grupo": "brasil-portugal",
-   "idioma": "pt",
-   "publicado_em": "2026-12-14T09:24-03:00",
-   "tags": [],
-   "para_voce": {
-    "pontos": 0,
-    "autores": [],
-    "temas": []
-   },
-   "dia": "2026-12-15"
-  },
-  {
-   "id": "fa02f57e963c",
-   "titulo": "15 Elite Thriller Movies Based on Books, Ranked",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9yY0FPUXNmU3E2RGJCcXR1Z0pwcnRzdlAzZWpqNjJ5Mk9zYTZfS0Vza3VpWGVxc2M4dm9DdkVudjFvRjl2QmV4S3EwZmwwcmF6VmFxSHJPd0ZjaWJLZXRlVDFsajNEckNESFI4?oc=5",
-   "resumo": "",
-   "fonte": "Collider (via Google)",
-   "fonte_id": "gn-king-en",
-   "grupo": "internacional",
-   "idioma": "en",
-   "publicado_em": "2026-12-14T09:20-03:00",
-   "tags": [],
-   "para_voce": {
-    "pontos": 0,
-    "autores": [],
-    "temas": [
-     "suspense"
-    ]
-   },
-   "dia": "2026-12-15"
-  },
-  {
-   "id": "6dad4e3c8690",
-   "titulo": "Novo livro de Astérix previsto para Outubro de 2027 após edição recorde em Portugal",
-   "link": "https://www.publico.pt/2026/12/14/culturaipsilon/noticia/novo-livro-asterix-previsto-outubro-2027-apos-edicao-recorde-portugal-2198221",
-   "resumo": "Astérix na Lusitânia , o mais recente tomo, foi o livro mais vendido de sempre da saga em Portugal – 170 mil cópias. Fabcaro e Didier Conrad voltam a assinar próximas aventuras dos gauleses.",
-   "fonte": "Público – Cultura",
-   "fonte_id": "publico",
-   "grupo": "brasil-portugal",
-   "idioma": "pt",
-   "publicado_em": "2026-12-14T09:06-03:00",
-   "tags": [
-    "lancamentos"
-   ],
-   "para_voce": {
-    "pontos": 0,
-    "autores": [],
-    "temas": []
-   },
-   "dia": "2026-12-15"
-  },
-  {
-   "id": "c3841e40d741",
-   "titulo": "Lit Hub Daily: December 14, 2026",
-   "link": "https://lithub.com/lit-hub-daily-december-14-2026/",
-   "resumo": "In case you forgot to pay attention, these are the 50 biggest literary stories from 2026. | Lit Hub “The Grinch is in the pop-culture, send-up tradition that asks, To whom does Christmas belong? To whom does Saint Nicholas belong?”",
-   "fonte": "Literary Hub",
-   "fonte_id": "lithub",
-   "grupo": "internacional",
-   "idioma": "en",
-   "publicado_em": "2026-12-14T08:30-03:00",
-   "tags": [],
-   "para_voce": {
-    "pontos": 0,
-    "autores": [],
-    "temas": []
-   },
-   "dia": "2026-12-15"
-  },
-  {
-   "id": "7fade413b36f",
-   "titulo": "Novo livro de contos 'Maranhão' explora a invisibilidade social no Brasil",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQb0F1ZjV6eDQ0bllIcUFTSmI2eVVwTC1yLWxad2s2cWluSjJlajAteGNDdTJzSFREWm94VnZTS2xKMjFRbm53UlZ0MHdNZ19maTJzQjdVTTdPb1F5NHlUZ00xN3BTSXZraEJKY1YzTXRVbTdJOURwWENfeGZrQjZZbUI2UVM1QmI3b0w4LWV5bWJWV2VaYW95YnRseXg3ZjJmOFFVSy00ckwwX1EyellCQTdBS1lNLW5qR3NV?oc=5",
-   "resumo": "",
-   "fonte": "bra1.com.br (via Google)",
-   "fonte_id": "gn-mercado-br",
-   "grupo": "brasil-portugal",
-   "idioma": "pt",
-   "publicado_em": "2026-12-14T08:17-03:00",
-   "tags": [
-    "lancamentos"
-   ],
-   "para_voce": {
-    "pontos": 0,
-    "autores": [],
-    "temas": []
-   },
-   "dia": "2026-12-15"
-  },
-  {
-   "id": "9efca0190e9c",
-   "titulo": "The Internet is Dying. Maybe That’s Okay?",
-   "link": "https://calnewport.com/the-internet-is-dying-maybe-thats-okay/",
-   "resumo": "Last week, a YouTuber named Mrwhosetheboss posted a video titled ​“Why the Internet is Dying.”​ Within a day, it attracted over six million views. This ... Read more The post The Internet is Dying. Maybe That’s Okay? appeared first on Cal Newport .",
-   "fonte": "Cal Newport",
-   "fonte_id": "calnewport",
-   "grupo": "cadernos",
-   "idioma": "en",
-   "publicado_em": "2026-12-14T08:00-03:00",
-   "tags": [
-    "cadernos"
-   ],
-   "para_voce": {
-    "pontos": 0,
-    "autores": [],
-    "temas": []
-   },
-   "dia": "2026-12-15"
-  },
-  {
-   "id": "1a87e969c2c2",
-   "titulo": "Cabinet Secy issues directives to secretaries on time management",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQc0NTenVqVm1IM0o2WGNmTWQ5WkFGMFdnNFgzVElNdzkzX0Y3bWZjd0RVOVQ0Q3VtMzlrd21iVW9sLWdDbVlGUWF5Z2t3dERpdUd3T2N5bVRCOUdGV2pyWUFxc1BiRnphMGhCUTEwMW5zT2hrUktpVGRoUUNkMVNuNnBBdF82T3NuYXZFSE45Mzg3MENvZ0EtZE03c3RfeVU2S004XzZ5Y01vNVNWV3hoQ0I3QU0yN1pwN0tlOG13?oc=5",
-   "resumo": "",
-   "fonte": "Legend Officers (via Google)",
-   "fonte_id": "gn-produtividade-en",
-   "grupo": "cadernos",
-   "idioma": "en",
-   "publicado_em": "2026-12-14T07:31-03:00",
-   "tags": [
-    "cadernos"
-   ],
-   "para_voce": {
-    "pontos": 1,
-    "autores": [],
-    "temas": [
-     "cadernos"
-    ]
-   },
-   "dia": "2026-12-15"
-  },
-  {
-   "id": "1dd2bc27ee3b",
-   "titulo": "Need a New Party Game? Writers May Give You Some Ideas.",
-   "link": "https://www.nytimes.com/2026/12/14/books/review/games-literature.html",
-   "resumo": "As the holidays (and bored loved ones) arrive, take inspiration from pastimes invented, altered and adored by authors throughout history.",
-   "fonte": "The New York Times – Books",
-   "fonte_id": "nyt",
-   "grupo": "internacional",
-   "idioma": "en",
-   "publicado_em": "2026-12-14T07:03-03:00",
-   "tags": [],
-   "para_voce": {
-    "pontos": 0,
-    "autores": [],
-    "temas": []
-   },
-   "dia": "2026-12-15"
-  },
-  {
-   "id": "05cc06eaae12",
-   "titulo": "2026 in Books: Our Critics Look Back at a Year of Reading",
-   "link": "https://www.nytimes.com/2026/12/14/books/review/book-critics-2026.html",
-   "resumo": "The Book Review’s daily critics — Jennifer Szalai, Dwight Garner and Alexandra Jacobs — reflect on the books that stuck with them in 2026.",
-   "fonte": "The New York Times – Books",
-   "fonte_id": "nyt",
-   "grupo": "internacional",
-   "idioma": "en",
-   "publicado_em": "2026-12-14T07:00-03:00",
-   "tags": [],
-   "para_voce": {
-    "pontos": 0,
-    "autores": [],
-    "temas": []
-   },
-   "dia": "2026-12-15"
-  },
-  {
-   "id": "4bd010058b96",
-   "titulo": "10 Story Collections to Help You Hit Your Reading Goal",
-   "link": "https://www.nytimes.com/2026/12/14/books/short-story-collections.html",
-   "resumo": "Short stories offer a satisfying achievable path when a long book feels too daunting or out of reach.",
-   "fonte": "The New York Times – Books",
-   "fonte_id": "nyt",
-   "grupo": "internacional",
-   "idioma": "en",
-   "publicado_em": "2026-12-14T07:00-03:00",
-   "tags": [],
-   "para_voce": {
-    "pontos": 0,
-    "autores": [],
-    "temas": []
-   },
-   "dia": "2026-12-15"
-  },
-  {
-   "id": "7023e1944bbb",
-   "titulo": "Google Meet já começa a tomar notas em português de Portugal: quem pode ativar",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1OTG81ZTZTNkFmek9Tck0yeUZmRHpncXY3dERMNndHWV81Qmc0clhjU0lQRUxIWjFwYkJtaDFwNUZ1Z0hVV0tJLWtQMTg4Y0ZGQ2hyWHNORnNmOHptZFBJQVhaT3d0OHNlN01vY3U3ZDVXTF80VlUxazRvWQ?oc=5",
-   "resumo": "",
-   "fonte": "AndroidGeek (via Google)",
-   "fonte_id": "gn-produtividade-pt",
-   "grupo": "cadernos",
-   "idioma": "pt",
-   "publicado_em": "2026-12-14T07:00-03:00",
-   "tags": [
-    "cadernos"
-   ],
-   "para_voce": {
-    "pontos": 0,
-    "autores": [],
-    "temas": []
-   },
-   "dia": "2026-12-15"
-  },
-  {
-   "id": "0aa74406b354",
-   "titulo": "Universidade de Évora estuda a escrita à mão para detetar declínio cognitivo",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVlNVdXRlVkxmMkdoY19WRjJTbWFNdGtzbnlubm5yM3FnTWVYSkdPVmxtejN0Nlh3UF96b19OVlJCRWJyczdtWlY5RWtBNlh4QWdaMlNPY3I2Z1F2TlpwYUoyX0ZMNzJYVjhGTnN0NDdVVjJyT1g0b1ZoMFlUOVdvQXBENDB3ZkQxM1pvUXI0T25VYWFDWmpFUkJycDV2bTdwenNscV9CNTg4MGVFOUkzd3F2VGVydjQ?oc=5",
-   "resumo": "",
-   "fonte": "Alentejo Ilustrado (via Google)",
-   "fonte_id": "gn-cadernos-pt",
-   "grupo": "cadernos",
-   "idioma": "pt",
-   "publicado_em": "2026-12-14T06:42-03:00",
-   "tags": [
-    "cadernos"
-   ],
-   "para_voce": {
-    "pontos": 1,
-    "autores": [],
-    "temas": [
-     "cadernos"
-    ]
-   },
-   "dia": "2026-12-15"
-  },
-  {
-   "id": "82a0bd4a0869",
-   "titulo": "Estudo da Universidade de Évora revela que a escrita à mão pode indicar sinais de declínio cognitivo",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQamhJUUo5V2VwZzlVbkstZlpvaXcxZlh3NlloejdfYl9aNF9pYUxoQS1VU0NnamdLVEJCWlAyZ1UyZ25sVldyQVhHOW41ZjZDRmlONjE1bjNlUEFPTW9lbzJmT3F1Ukw5Qmk0TDh4dEFacWVpWjZETWFaSWhhemFCU3E1Y3Q?oc=5",
-   "resumo": "",
-   "fonte": "ODigital.pt (via Google)",
-   "fonte_id": "gn-cadernos-pt",
-   "grupo": "cadernos",
-   "idioma": "pt",
-   "publicado_em": "2026-12-14T06:39-03:00",
-   "tags": [
-    "cadernos"
-   ],
-   "para_voce": {
-    "pontos": 1,
-    "autores": [],
-    "temas": [
-     "cadernos"
-    ]
-   },
-   "dia": "2026-12-15"
-  },
-  {
-   "id": "cfb446ad10fb",
-   "titulo": "The 50 Biggest Literary News Stories of 2026",
-   "link": "https://lithub.com/the-50-biggest-literary-news-stories-of-2026/",
-   "resumo": "In 2026, we missed our flights and our emails. Zohran took New York and Texas went blue. We bolstered ourselves against slop and watched a glacier collapse through our phones. Gas prices soared, and the USA turned 250. We wanted",
-   "fonte": "Literary Hub",
-   "fonte_id": "lithub",
-   "grupo": "internacional",
-   "idioma": "en",
-   "publicado_em": "2026-12-14T06:00-03:00",
-   "tags": [],
-   "para_voce": {
-    "pontos": 0,
-    "autores": [],
-    "temas": []
-   },
-   "dia": "2026-12-15"
-  },
-  {
-   "id": "347a5291f6d6",
-   "titulo": "The Best Reviewed Fiction of 2026",
-   "link": "https://lithub.com/the-best-reviewed-fiction-of-2026/",
-   "resumo": "Has 2026 been the most stacked fiction year of the twenty-first century? Perhaps that’s a slight exaggeration (who can even remember the dim and distant early 2000s at this point), but I’ve been in this game a while and can’t",
-   "fonte": "Literary Hub",
-   "fonte_id": "lithub",
-   "grupo": "internacional",
-   "idioma": "en",
-   "publicado_em": "2026-12-14T05:58-03:00",
-   "tags": [],
-   "para_voce": {
-    "pontos": 0,
-    "autores": [],
-    "temas": []
-   },
-   "dia": "2026-12-15"
-  },
-  {
-   "id": "1607c672558e",
-   "titulo": "What Dr. Seuss’s the Grinch Tells Us About the Meaning of Christmas",
-   "link": "https://lithub.com/what-dr-seusss-the-grinch-tells-us-about-the-meaning-of-christmas/",
-   "resumo": "It was December 26th, Theodor Seuss Geisel told Redbook magazine. “Something had gone wrong with Christmas, I realized, or more likely with me.” You know the feeling: a holiday hangover, a prime condition for the Grinch’s “WONDERFUL, AWFUL IDEA” of",
-   "fonte": "Literary Hub",
-   "fonte_id": "lithub",
-   "grupo": "internacional",
-   "idioma": "en",
-   "publicado_em": "2026-12-14T05:50-03:00",
-   "tags": [],
-   "para_voce": {
-    "pontos": 0,
-    "autores": [],
-    "temas": []
-   },
-   "dia": "2026-12-15"
-  },
-  {
-   "id": "26b3facbbcc1",
-   "titulo": "How the Food of the Philippines Helped Me Write My Novel",
-   "link": "https://lithub.com/how-the-food-of-the-philippines-helped-me-write-my-novel/",
-   "resumo": "Siopao: a steamed bun, made with leavened wheat dough containing sweet or savory fillings, eaten by hand. It started in a 7-Eleven in the heart of Manila. It was a late August evening in 2022, and we had arrived in",
-   "fonte": "Literary Hub",
-   "fonte_id": "lithub",
-   "grupo": "internacional",
-   "idioma": "en",
-   "publicado_em": "2026-12-14T05:45-03:00",
-   "tags": [],
-   "para_voce": {
-    "pontos": 0,
-    "autores": [],
-    "temas": []
-   },
-   "dia": "2026-12-15"
-  },
-  {
-   "id": "b22dec832bf9",
-   "titulo": "Interview With a Bookstore: Athenaeum Boekhandel",
-   "link": "https://lithub.com/interview-with-a-bookstore-athenaeum-boekhandel/",
-   "resumo": "Located in the center of Amsterdam, Athenaeum Boekhandel is known for its sprawling layout and wide selection of books. * What’s your favorite section of the store? Our entrance! It’s a light place, because of the high windows, it has",
-   "fonte": "Literary Hub",
-   "fonte_id": "lithub",
-   "grupo": "internacional",
-   "idioma": "en",
-   "publicado_em": "2026-12-14T05:35-03:00",
-   "tags": [],
-   "para_voce": {
-    "pontos": 0,
-    "autores": [],
-    "temas": []
-   },
-   "dia": "2026-12-15"
-  },
-  {
-   "id": "66d22ead3eec",
-   "titulo": "It’s IN! A Review of MUSE’s Carrie: The Musical",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE03bnN6VV9xUi04T1BibnB5YkgxdDhaaXdfNHV3TFVGQ1k5ZS1QV3k5bU8zc0tXMk5mSEdhc2xSYWl3cGNlckdhYTJEeGl0Z284Wk9CVnNadUxtdXVNREQwM3JhMlM?oc=5",
-   "resumo": "",
-   "fonte": "Honi Soit (via Google)",
-   "fonte_id": "gn-king-en",
-   "grupo": "internacional",
-   "idioma": "en",
-   "publicado_em": "2026-12-14T05:30-03:00",
-   "tags": [],
-   "para_voce": {
-    "pontos": 3,
-    "autores": [
-     "Stephen King"
-    ],
-    "temas": []
-   },
-   "dia": "2026-12-15"
-  },
-  {
-   "id": "bdc1c904b5f0",
-   "titulo": "This Week in Literary History: Norman Mailer Headbutts Gore Vidal at The Dick Cavett Show",
-   "link": "https://lithub.com/this-week-in-literary-history-norman-mailer-headbutts-gore-vidal-at-the-dick-cavett-show/",
-   "resumo": "This first appeared in Lit Hub’s Literary History newsletter—sign up here. It’s one of the most notorious literary dust-ups of all time: When Norman Mailer head-butted burnmaster Gore Vidal backstage before appearing with him on the December 15th, 1971 episode of The",
-   "fonte": "Literary Hub",
-   "fonte_id": "lithub",
-   "grupo": "internacional",
-   "idioma": "en",
-   "publicado_em": "2026-12-14T05:15-03:00",
-   "tags": [],
-   "para_voce": {
-    "pontos": 0,
-    "autores": [],
-    "temas": []
-   },
-   "dia": "2026-12-15"
-  },
-  {
-   "id": "ae2840b1bdf1",
-   "titulo": "Four Poems by Colin Drohan",
-   "link": "https://lithub.com/four-poems-by-colin-drohan/",
-   "resumo": "Solastalgia some real enormous earth worms on the ground today I sit at the pond to feel I am fulfilling an assigned task the loneliest whale in the world is a blue it feels too easy it is difficult for",
-   "fonte": "Literary Hub",
-   "fonte_id": "lithub",
-   "grupo": "internacional",
-   "idioma": "en",
-   "publicado_em": "2026-12-14T05:10-03:00",
-   "tags": [],
-   "para_voce": {
-    "pontos": 0,
-    "autores": [],
-    "temas": []
-   },
-   "dia": "2026-12-15"
-  },
-  {
-   "id": "3ba70d35e8eb",
-   "titulo": "CabSec’s Time Management Tips For Bureaucrats: Say No If Overburdened, Keep Phones Away, No TV News",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPV0hBZVgyVjllM3R5eUJWaC04TlJ3NzVNRG5xSWZUUzBVay1yMV9kbW9CS21zeUNfeGJpaFFzeEZ1enluLXM2VnBZMFIzRHROM0t0NF9KUkpINmNKWU0wTVZzcHZNcDJibEp0TXBHNlFtSEw3b3BuY2lsRmljbE5td3VwYVJFM2NUR05fZG5JMDJNaC1udVl1X1FTMlpPOExnZmJUMGZXVmVBSlBDaUhwWU9SdTJ1UGprSG1xeFdzNVByMDVEUndxSkJhR3J3YUJNSnpZUDZ3?oc=5",
-   "resumo": "",
-   "fonte": "IndianMandarins (via Google)",
-   "fonte_id": "gn-produtividade-en",
-   "grupo": "cadernos",
-   "idioma": "en",
-   "publicado_em": "2026-12-14T04:05-03:00",
-   "tags": [
-    "cadernos"
-   ],
-   "para_voce": {
-    "pontos": 1,
-    "autores": [],
-    "temas": [
-     "cadernos"
-    ]
-   },
-   "dia": "2026-12-15"
-  },
-  {
-   "id": "0c2359f1ea84",
-   "titulo": "'Ray Gunn', de veterano da Pixar, quer provar que animação não é só de criança",
-   "link": "https://redir.folha.com.br/redir/online/ilustrada/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/12/ray-gunn-de-veterano-da-pixar-quer-provar-que-animacao-nao-e-so-de-crianca.shtml",
-   "resumo": "\" Toy Story \", o primeiro longa de animação feito inteiramente em computador, nem tinha sido lançado quando Brad Bird teve a ideia para \"Ray Gunn\", um romance de espionagem retrofuturista. Ainda assim, foi preciso esperar três décadas e cinco capítulos da saga de brinquedos da Pixar para finalmente…",
-   "fonte": "Folha – Ilustrada",
-   "fonte_id": "folha",
-   "grupo": "brasil-portugal",
-   "idioma": "pt",
-   "publicado_em": "2026-12-14T04:00-03:00",
-   "tags": [],
-   "para_voce": {
-    "pontos": 0,
-    "autores": [],
-    "temas": []
-   },
-   "dia": "2026-12-15"
-  },
-  {
-   "id": "4cd767702b91",
-   "titulo": "The Comets by Eoin McNamee review – powerful tales from Northern Ireland",
-   "link": "https://www.theguardian.com/books/2026/dec/14/the-comets-by-eoin-mcnamee-review-powerful-tales-from-northern-ireland",
-   "resumo": "Danger, violence and heartbreak combine in an essential collection of shorter fiction spanning decades of love and loss Mostly grounded in the uneasy borderlands between Northern Ireland and the Irish republic, and often drawing on factual material, Eoin McNamee’s unsettling narratives could be…",
-   "fonte": "The Guardian – Books",
-   "fonte_id": "guardian",
-   "grupo": "internacional",
-   "idioma": "en",
-   "publicado_em": "2026-12-14T04:00-03:00",
-   "tags": [],
-   "para_voce": {
-    "pontos": 0,
-    "autores": [],
-    "temas": []
-   },
-   "dia": "2026-12-15"
-  },
-  {
-   "id": "8f803c196dea",
-   "titulo": "Why He Can’t Quit Sports Betting—and How to Help",
-   "link": "https://www.thegospelcoalition.org/podcasts/recorded/quit-sports-betting-help/",
-   "resumo": "Meet the young men who couldn’t stop sports gambling—and the campus pastors determined to rescue them.",
-   "fonte": "The Gospel Coalition – resenhas",
-   "fonte_id": "tgc",
-   "grupo": "internacional",
-   "idioma": "en",
-   "publicado_em": "2026-12-14T02:04-03:00",
-   "tags": [],
-   "para_voce": {
-    "pontos": 0,
-    "autores": [],
-    "temas": []
-   },
-   "dia": "2026-12-15"
-  },
-  {
-   "id": "8f0ec0e62e4a",
-   "titulo": "Editor’s Choice: The Best of 2026",
-   "link": "https://www.thegospelcoalition.org/article/editors-choice-2026/",
-   "resumo": "Collin Hansen reviews the best TGC 2026 resources that didn’t always find a large audience but faithfully communicated important truths.",
-   "fonte": "The Gospel Coalition – resenhas",
-   "fonte_id": "tgc",
-   "grupo": "internacional",
-   "idioma": "en",
-   "publicado_em": "2026-12-14T02:02-03:00",
-   "tags": [],
-   "para_voce": {
-    "pontos": 0,
-    "autores": [],
-    "temas": []
-   },
-   "dia": "2026-12-15"
-  },
-  {
-   "id": "4365fb2dde93",
-   "titulo": "Why He Can’t Quit Sports Betting—and How to Help",
-   "link": "https://www.thegospelcoalition.org/article/quit-sports-betting-help/",
-   "resumo": "Meet the young men who couldn’t stop sports gambling—and the campus pastors determined to rescue them.",
-   "fonte": "The Gospel Coalition – resenhas",
-   "fonte_id": "tgc",
-   "grupo": "internacional",
-   "idioma": "en",
-   "publicado_em": "2026-12-14T02:00-03:00",
-   "tags": [],
-   "para_voce": {
-    "pontos": 0,
-    "autores": [],
-    "temas": []
-   },
-   "dia": "2026-12-15"
-  },
-  {
-   "id": "0a13b54e76f2",
-   "titulo": "“Juventude” é a palavra do ano da Academia Brasileira de Letras",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWTdjcFM4VWtnV2lkUGpRUVZQT1pnbXl3UVB5TUxma0Zxc0c5dVV3M3ZLLUdmLXY2b1VJTklZMjlGX2tXc0xrV0NidXZVYkRUMjdORV9OYkluY3k2OEFieWdVY0RIYWtoUFFFcXk2VVNtT055MmhTa0hVOG9HTG0tUXROZHNVbTV3SXpKVUJn0gGTAUFVX3lxTE9nS0lNWVFrbWV3OG45RERpVjJBSVR0VEdUMFZzZW40RVpONmljOWIxSlpJazlSQUZEZm15bmNHR2ZLNF9yd0s0bElXTmhtSWVrN19OeTg3WHFpaUUyTG04cGV5YUEwQzQtMlJxSHo1VkdOb3k1Q3pDTHBOcTFxbkh3X09zQmtQZXV6QnJrUkdUUTF1VQ?oc=5",
-   "resumo": "",
-   "fonte": "O Rebate (via Google)",
-   "fonte_id": "gn-premios-br",
-   "grupo": "brasil-portugal",
-   "idioma": "pt",
-   "publicado_em": "2026-12-14T01:18-03:00",
-   "tags": [],
-   "para_voce": {
-    "pontos": 0,
-    "autores": [],
-    "temas": []
-   },
-   "dia": "2026-12-15"
-  },
-  {
-   "id": "45ff6607fc5c",
-   "titulo": "BookTok cements its role as a talent pool of intellectual property for film and TV",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNV3RIc1NaWFlZOXdIaHp2NklMV3laSXJKYkJrNjlBX05zYl9xTlhxV1VyM0hDZzJZZkdMWjVhOE1sMGRpN1h0YmZzWVZITEJqU1JQZ0FZbEVFcGFwdUdCclR0dThaaG5HMWdjVmZGeFFPNzVaQ0gtSlNBWEUyNm5PcUVOaVB3QXhpV2VFZFY3SXNVUGtSUzFBY0cyelJ0UUI1M0hidGdOUURTcVZLakhwbjdB?oc=5",
-   "resumo": "",
-   "fonte": "Foro3D (via Google)",
-   "fonte_id": "gn-yarros-en",
-   "grupo": "internacional",
-   "idioma": "en",
-   "publicado_em": "2026-12-13T22:57-03:00",
-   "tags": [],
-   "para_voce": {
-    "pontos": 0,
-    "autores": [],
-    "temas": []
-   },
-   "dia": "2026-12-15"
-  },
-  {
-   "id": "f314f323663b",
-   "titulo": "Bureaucratic efficiency needs more than time management | Policy Circle",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB3LTJ3YTcyTWhiZW55bHJtQ2Jpd09lQUIyR2twYjRteEpqWnRWaUxzZGVRem5HUGhhQWY0QkE1aUQydGswaDBFQ3RBZkJVZW9UY3I5STRINzF5YlFodmJXZktrZGlxNFJHSnE2VWJZb1FUaWNRRzE4S0RFeVPSAYIBQVVfeXFMT1J4Y2FlbGE0YjAwcjV2SXYzb0w0OXNKbUtzZDE2S1NOY016bUQ5OHljMTdLUDFHSDdWVUxYVVdad21wTUZWeTNRd0RtU0E2ODA0dkZTUmJjRElKN0hSRVgybEdfanFvcXhVNEFsNjhwMm56M0oxWnZmRnhqRmpydVgyUQ?oc=5",
-   "resumo": "",
-   "fonte": "Policy Circle (via Google)",
-   "fonte_id": "gn-produtividade-en",
-   "grupo": "cadernos",
-   "idioma": "en",
-   "publicado_em": "2026-12-13T22:30-03:00",
-   "tags": [
-    "cadernos"
-   ],
-   "para_voce": {
-    "pontos": 1,
-    "autores": [],
-    "temas": [
-     "cadernos"
-    ]
-   },
-   "dia": "2026-12-15"
-  },
-  {
-   "id": "f05099eeafcd",
-   "titulo": "Academia Brasileira de Letras elege uma palavra do ano pela 1ª vez; saiba a escolhida",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTGlBMklCYWJtZU9IRnY5QUZ0Z0VwX1Q2VjNTZXVqTmFCVjFYQVBhMXlLb0Z6bmhIMEVMU2VlajFBaWhoLVFFcGNDaVpCS2tnVkg1VW1WdTNzUFJqUWdFWWx0TzZ4eGV3Yjg3Z1dfVm1xcGZ2b2dPSnE0UDhsSVY0bHdEbmktVDZCdFJEYy1fMW9GeTJlWjRrUGdfRFVZVXYwbzJpOVVEbm9XQy1udE9UVjNyaWgzWXVhT1JxRTFPeEotMEdB?oc=5",
-   "resumo": "",
-   "fonte": "Estadão (via Google)",
-   "fonte_id": "gn-premios-br",
-   "grupo": "brasil-portugal",
-   "idioma": "pt",
-   "publicado_em": "2026-12-13T20:45-03:00",
-   "tags": [],
-   "para_voce": {
-    "pontos": 0,
-    "autores": [],
-    "temas": []
-   },
-   "dia": "2026-12-15"
-  },
-  {
-   "id": "be818beb18b8",
-   "titulo": "Livros curtos para ler nas férias: 10 escolhas para levar na mala",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNEdPOGJ4ZzdoNzFfQWpwOGVkVkpOVE50dXdWeFJSUVNjMzloQlNHTktON1NQWmh1a1FVbm9FQXFPek1yRHhMUEpIbEthdVI3cHVOdGU1czBGeW5mbjFvRVFpb29FZl8tdC1VU0NRZGx3MkdOYjZfNWxHSV94dWhwdjJad1RHMVY4QlYtY3BreTN0N2xYQy13RlJVWVZiZ9IBngFBVV95cUxNNEdPOGJ4ZzdoNzFfQWpwOGVkVkpOVE50dXdWeFJSUVNjMzloQlNHTktON1NQWmh1a1FVbm9FQXFPek1yRHhMUEpIbEthdVI3cHVOdGU1czBGeW5mbjFvRVFpb29FZl8tdC1VU0NRZGx3MkdOYjZfNWxHSV94dWhwdjJad1RHMVY4QlYtY3BreTN0N2xYQy13RlJVWVZiZw?oc=5",
-   "resumo": "",
-   "fonte": "VEJA SÃO PAULO (via Google)",
-   "fonte_id": "gn-estante-br",
-   "grupo": "brasil-portugal",
-   "idioma": "pt",
-   "publicado_em": "2026-12-13T19:03-03:00",
-   "tags": [],
-   "para_voce": {
-    "pontos": 0,
-    "autores": [],
-    "temas": []
-   },
-   "dia": "2026-12-15"
-  },
-  {
-   "id": "b983c7c324f9",
-   "titulo": "The Word That Made Murph Rethink Gravity in ‘Interstellar’",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeGRkZWF5ZEgxMFRLdHdmU1pRbjRlYm9ldUg5WlpZOV9BNk5VVkVFYWtZQ1ZaemdiWFRaeDFrZ2d2RlJFTU84WWE0TWs1enJSckJ0S0k0aTVMQ19NWlltX2d6RXhSUzd6LWpLd0RaMDF1QUlRNFRBeGNoUGFDTWdZamhzNm44N3otOXRv?oc=5",
-   "resumo": "",
-   "fonte": "Creepy Catalog (via Google)",
-   "fonte_id": "gn-king-en",
-   "grupo": "internacional",
-   "idioma": "en",
-   "publicado_em": "2026-12-13T18:19-03:00",
-   "tags": [],
-   "para_voce": {
-    "pontos": 1,
-    "autores": [],
-    "temas": [
-     "fisica"
-    ]
-   },
-   "dia": "2026-12-15"
-  },
-  {
-   "id": "a21c57aaf380",
-   "titulo": "I Didn’t Think Audiobooks Counted As Reading. Then Life Got Busy.",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTWNJYm5OX0dLSjhVdy02bWRUbGFRazYtczdaUmRMUHZocTdRbTVMYWw3R1ZCSUdsaGxjRVppX0xWODJiV191YUVsYUVRU29fMV82X3dHMnc0eEZESmJmaTJQSktiSUE0S3hKbmgyZ2gzb2pkbndYc3E4WnlMWGoyMGpFWVB0TFg0M2M2ekFHU1RWaFp0bGpLWA?oc=5",
-   "resumo": "",
-   "fonte": "The Daily Wire (via Google)",
-   "fonte_id": "gn-king-en",
-   "grupo": "internacional",
-   "idioma": "en",
-   "publicado_em": "2026-12-13T15:32-03:00",
-   "tags": [],
-   "para_voce": {
-    "pontos": 0,
-    "autores": [],
-    "temas": []
-   },
-   "dia": "2026-12-15"
-  },
-  {
-   "id": "50614ae7bee1",
-   "titulo": "World: UK Booker Prize set to name first-time winner",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQl8yRGZIUHVZTGhSSGQ1UWI4cEQ3QVhKbEo4UGd5LURDd1JNdjZnTnl5NFFvSm1qU1NUbjh2aHZkMDExWGJQaFlRLUFmbmJvTFZHekxOYWtBc3ZpLWVzLVhrc3RMOG94eXRXaEN6ODVmM3BkY0Y0SExPc0ZueFg0b2NCbDFKZFUwNUdoYVVrblE5bDJGMGxVVTJpS0pLaW5EaE1vVUNMYm4?oc=5",
-   "resumo": "",
-   "fonte": "NewVision.co.ug (via Google)",
-   "fonte_id": "gn-prizes",
-   "grupo": "internacional",
-   "idioma": "en",
-   "publicado_em": "2026-12-13T10:00-03:00",
-   "tags": [
-    "premios"
-   ],
-   "para_voce": {
-    "pontos": 0,
-    "autores": [],
-    "temas": []
-   },
-   "dia": "2026-12-15"
-  },
-  {
-   "id": "5aae90cee861",
-   "titulo": "Edimilson de Almeida Pereira vence o Prêmio Oceanos 2026",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUDJ0VmRsanljMU0wNElPeGZhN1g4cHlxNUVZS20yQ0p1MlpEbHRMdXdmLTdmQkZOU2hxVTlQdDRFaVFmN1MtU2pPTFRuWjZEeVlvc0hjUWVmUmJLbFhYd2tWRzJ2dkhDN2VnU2ZsanFiVDZxaThhMzdjTjlXeGltU1JGaE81aEludW1QOTc5VTFrOTV5N2hmRGpCZU5ERGpQX1dBVmh2VlR1WVE?oc=5",
-   "resumo": "",
-   "fonte": "Correio do Povo Penedo (via Google)",
-   "fonte_id": "gn-premios-br",
-   "grupo": "brasil-portugal",
-   "idioma": "pt",
-   "publicado_em": "2026-12-12T07:01-03:00",
-   "tags": [
-    "premios"
-   ],
-   "para_voce": {
-    "pontos": 0,
-    "autores": [],
-    "temas": []
-   },
-   "dia": "2026-12-15"
-  },
-  {
-   "id": "a8c4f833e471",
-   "titulo": "Mangá de As Crônicas de Nárnia: O Sobrinho do Mago é anunciado pela HarperCollins",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTVJhaWVkWWk1NUpBLW1Ga3hKaVJxaVlic1FnY0RuMUV6UHpSOHpONE9UblhtVGZpd0dEWmVFWnpQNzJCaDNqTmZWUy1MOFFyejJib0d6RkRackV5RVhUU21pcWRLTDFwbi1WVWlCUjVMZllabEJHcVkta0hNN0hxb3NUOXozdWV0anlIMENVa003WlQ2RzNlakg3bDczeE5NajM4YUNsRjdKMHlkbXBiRGItaTY4MUpZV1EzS3BiSldGeGM?oc=5",
-   "resumo": "",
-   "fonte": "Crunchyroll (via Google)",
-   "fonte_id": "gn-acompanhados-br",
-   "grupo": "brasil-portugal",
-   "idioma": "pt",
-   "publicado_em": "2026-12-12T05:33-03:00",
-   "tags": [],
-   "para_voce": {
-    "pontos": 3,
-    "autores": [
-     "C. S. Lewis"
-    ],
-    "temas": []
-   },
-   "dia": "2026-12-15"
   }
  ]
 }

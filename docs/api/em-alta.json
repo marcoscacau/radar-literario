@@ -1,26 +1,55 @@
 {
- "gerado_em": "2026-12-21T15:40:19-03:00",
+ "gerado_em": "2026-12-22T13:30:16-03:00",
  "dias": [
-  "2026-12-15",
   "2026-12-16",
   "2026-12-17",
   "2026-12-18",
   "2026-12-19",
   "2026-12-20",
-  "2026-12-21"
+  "2026-12-21",
+  "2026-12-22"
  ],
  "termos": [
   {
-   "termo": "Academia Brasileira de Letras",
-   "fontes": 17,
+   "termo": "Sobrinho do Mago",
+   "fontes": 15,
    "mencoes": 17,
    "por_dia": [
-    4,
+    6,
+    7,
+    0,
+    0,
+    2,
+    1,
+    1
+   ],
+   "novo_hoje": false,
+   "itens": [
+    "992fa3f9babf",
+    "7877521bf744",
+    "99707f986ebc",
+    "c2e084d5fae6",
+    "183538983880",
+    "029db2bd5491",
+    "351bdf9d3203",
+    "e6dd405800eb",
+    "a729782d5755",
+    "c7baa4e28a53",
+    "463bdfe9277c",
+    "bf7d7eae7514"
+   ]
+  },
+  {
+   "termo": "Academia Brasileira de Letras",
+   "fontes": 13,
+   "mencoes": 13,
+   "por_dia": [
     0,
     1,
     1,
     10,
     1,
+    0,
     0
    ],
    "novo_hoje": false,
@@ -40,45 +69,16 @@
    ]
   },
   {
-   "termo": "Sobrinho do Mago",
-   "fontes": 15,
-   "mencoes": 17,
-   "por_dia": [
-    1,
-    6,
-    7,
-    0,
-    0,
-    2,
-    1
-   ],
-   "novo_hoje": false,
-   "itens": [
-    "7877521bf744",
-    "99707f986ebc",
-    "c2e084d5fae6",
-    "183538983880",
-    "029db2bd5491",
-    "351bdf9d3203",
-    "e6dd405800eb",
-    "a729782d5755",
-    "c7baa4e28a53",
-    "463bdfe9277c",
-    "bf7d7eae7514",
-    "e4a1e3eac74a"
-   ]
-  },
-  {
    "termo": "Meryl Streep",
    "fontes": 12,
    "mencoes": 12,
    "por_dia": [
-    0,
     2,
     2,
     4,
     3,
     1,
+    0,
     0
    ],
    "novo_hoje": false,
@@ -104,10 +104,10 @@
    "por_dia": [
     0,
     0,
-    0,
     2,
     7,
     2,
+    0,
     0
    ],
    "novo_hoje": false,
@@ -126,68 +126,21 @@
    ]
   },
   {
-   "termo": "Prêmio Oceanos",
+   "termo": "Greta Gerwig",
    "fontes": 7,
    "mencoes": 7,
    "por_dia": [
-    2,
-    1,
-    1,
-    0,
-    0,
-    1,
-    2
-   ],
-   "novo_hoje": false,
-   "itens": [
-    "06514fb4dddc",
-    "a481d3671591",
-    "d312190ab8eb",
-    "a4bf377c6cbc",
-    "4c6cb075535a",
-    "1ece0f26193e",
-    "5aae90cee861"
-   ]
-  },
-  {
-   "termo": "Booker Prize",
-   "fontes": 6,
-   "mencoes": 7,
-   "por_dia": [
-    2,
-    0,
-    1,
-    2,
-    0,
-    2,
-    0
-   ],
-   "novo_hoje": false,
-   "itens": [
-    "9ef6c82e2568",
-    "39c53c324777",
-    "4b9f39fd61b5",
-    "16ffd610db95",
-    "0c1f478698f4",
-    "925f6eabea1e",
-    "50614ae7bee1"
-   ]
-  },
-  {
-   "termo": "Greta Gerwig",
-   "fontes": 6,
-   "mencoes": 6,
-   "por_dia": [
-    0,
     1,
     2,
     1,
     1,
     0,
+    1,
     1
    ],
    "novo_hoje": false,
    "itens": [
+    "6ffac3ee9f5e",
     "7877521bf744",
     "1eac41cfadd9",
     "6f31fcc0d547",
@@ -197,16 +150,105 @@
    ]
   },
   {
-   "termo": "Bienal do Livro Rio",
-   "fontes": 6,
+   "termo": "Nobel de Literatura",
+   "fontes": 5,
    "mencoes": 6,
    "por_dia": [
     1,
     1,
     0,
+    0,
+    1,
+    1,
+    2
+   ],
+   "novo_hoje": false,
+   "itens": [
+    "0dbfaacc44b6",
+    "7a736a91a9f5",
+    "5fd4cf888c51",
+    "11956f0caf0c",
+    "6d315fbd9b2a",
+    "cdfebb4e5af3"
+   ]
+  },
+  {
+   "termo": "Magician Nephew",
+   "fontes": 5,
+   "mencoes": 5,
+   "por_dia": [
+    1,
+    0,
+    1,
+    0,
+    0,
+    1,
+    2
+   ],
+   "novo_hoje": false,
+   "itens": [
+    "6ffac3ee9f5e",
+    "47a0f1a6bf61",
+    "ffcccb39afbb",
+    "7a3be06dbf4c",
+    "5e419140defa"
+   ]
+  },
+  {
+   "termo": "Prêmio Oceanos",
+   "fontes": 5,
+   "mencoes": 5,
+   "por_dia": [
+    1,
+    1,
+    0,
+    0,
+    1,
+    2,
+    0
+   ],
+   "novo_hoje": false,
+   "itens": [
+    "06514fb4dddc",
+    "a481d3671591",
+    "d312190ab8eb",
+    "a4bf377c6cbc",
+    "4c6cb075535a"
+   ]
+  },
+  {
+   "termo": "Booker Prize",
+   "fontes": 5,
+   "mencoes": 5,
+   "por_dia": [
+    0,
+    1,
+    2,
+    0,
+    2,
+    0,
+    0
+   ],
+   "novo_hoje": false,
+   "itens": [
+    "9ef6c82e2568",
+    "39c53c324777",
+    "4b9f39fd61b5",
+    "16ffd610db95",
+    "0c1f478698f4"
+   ]
+  },
+  {
+   "termo": "Bienal do Livro Rio",
+   "fontes": 5,
+   "mencoes": 5,
+   "por_dia": [
+    1,
+    0,
     1,
     2,
     1,
+    0,
     0
    ],
    "novo_hoje": false,
@@ -215,52 +257,7 @@
     "72b6c05cfbeb",
     "204628895659",
     "70a8bfbb82db",
-    "35eeb8d15657",
-    "0bcbe32be084"
-   ]
-  },
-  {
-   "termo": "Nobel de Literatura",
-   "fontes": 4,
-   "mencoes": 5,
-   "por_dia": [
-    1,
-    1,
-    1,
-    0,
-    0,
-    1,
-    1
-   ],
-   "novo_hoje": false,
-   "itens": [
-    "5fd4cf888c51",
-    "11956f0caf0c",
-    "6d315fbd9b2a",
-    "cdfebb4e5af3",
-    "238e0d1803d1"
-   ]
-  },
-  {
-   "termo": "Crônicas de Nárnia",
-   "fontes": 4,
-   "mencoes": 5,
-   "por_dia": [
-    1,
-    0,
-    0,
-    2,
-    2,
-    0,
-    0
-   ],
-   "novo_hoje": false,
-   "itens": [
-    "3ef19133ee58",
-    "71e92f999ee7",
-    "3f5f8d16ef4f",
-    "dec1b031d798",
-    "af0f6bbfca30"
+    "35eeb8d15657"
    ]
   },
   {
@@ -271,10 +268,10 @@
     0,
     0,
     0,
-    0,
     3,
     0,
-    1
+    1,
+    0
    ],
    "novo_hoje": false,
    "itens": [
@@ -289,13 +286,13 @@
    "fontes": 4,
    "mencoes": 4,
    "por_dia": [
-    0,
     3,
     0,
     0,
     0,
     0,
-    1
+    1,
+    0
    ],
    "novo_hoje": false,
    "itens": [
@@ -306,9 +303,9 @@
    ]
   },
   {
-   "termo": "Edimilson de Almeida Pereira",
-   "fontes": 4,
-   "mencoes": 4,
+   "termo": "Prime Video",
+   "fontes": 3,
+   "mencoes": 5,
    "por_dia": [
     2,
     1,
@@ -316,14 +313,15 @@
     0,
     0,
     0,
-    0
+    1
    ],
    "novo_hoje": false,
    "itens": [
-    "a4bf377c6cbc",
-    "2fa7f069539c",
-    "1ece0f26193e",
-    "5aae90cee861"
+    "5d9797f2e0cf",
+    "f72519026ec7",
+    "07a848dd750a",
+    "19842256b113",
+    "d0423a1adbed"
    ]
   },
   {
@@ -333,9 +331,9 @@
    "por_dia": [
     0,
     0,
-    0,
     3,
     1,
+    0,
     0,
     0
    ],
@@ -348,23 +346,24 @@
    ]
   },
   {
-   "termo": "Magician Nephew",
+   "termo": "Crônicas de Nárnia",
    "fontes": 3,
-   "mencoes": 3,
+   "mencoes": 4,
    "por_dia": [
     0,
-    1,
     0,
-    1,
+    2,
+    2,
     0,
     0,
-    1
+    0
    ],
    "novo_hoje": false,
    "itens": [
-    "ffcccb39afbb",
-    "7a3be06dbf4c",
-    "5e419140defa"
+    "3ef19133ee58",
+    "71e92f999ee7",
+    "3f5f8d16ef4f",
+    "dec1b031d798"
    ]
   }
  ]
