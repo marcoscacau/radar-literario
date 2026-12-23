@@ -1,35 +1,30 @@
 {
- "gerado_em": "2026-12-22T13:30:16-03:00",
+ "gerado_em": "2026-12-23T13:20:19-03:00",
  "dias": [
+  "2026-12-23",
   "2026-12-22",
   "2026-12-21",
   "2026-12-20",
   "2026-12-19",
   "2026-12-18",
-  "2026-12-17",
-  "2026-12-16"
+  "2026-12-17"
  ],
- "total": 633,
+ "total": 571,
  "por_grupo": {
-  "brasil-portugal": 270,
-  "internacional": 271,
-  "cadernos": 92
+  "internacional": 249,
+  "brasil-portugal": 238,
+  "cadernos": 84
  },
  "temas": [
   {
    "id": "cadernos",
    "nome": "cadernos e produtividade",
-   "noticias": 74
+   "noticias": 69
   },
   {
    "id": "fantasia",
    "nome": "fantasia e ficção científica",
-   "noticias": 17
-  },
-  {
-   "id": "suspense",
-   "nome": "suspense e mistério",
-   "noticias": 12
+   "noticias": 15
   },
   {
    "id": "fe",
@@ -37,25 +32,30 @@
    "noticias": 10
   },
   {
+   "id": "suspense",
+   "nome": "suspense e mistério",
+   "noticias": 8
+  },
+  {
    "id": "fisica",
    "nome": "física e ciência",
-   "noticias": 8
+   "noticias": 7
+  },
+  {
+   "id": "russos",
+   "nome": "literatura russa",
+   "noticias": 2
   },
   {
    "id": "filosofia",
    "nome": "filosofia",
    "noticias": 2
-  },
-  {
-   "id": "russos",
-   "nome": "literatura russa",
-   "noticias": 1
   }
  ],
  "autores": [
   {
    "nome": "C. S. Lewis",
-   "noticias": 60
+   "noticias": 45
   },
   {
    "nome": "J. R. R. Tolkien",
@@ -66,16 +66,16 @@
    "noticias": 11
   },
   {
-   "nome": "Raphael Montes",
-   "noticias": 10
-  },
-  {
    "nome": "Rebecca Yarros",
-   "noticias": 10
+   "noticias": 9
   },
   {
    "nome": "Franz Kafka",
    "noticias": 5
+  },
+  {
+   "nome": "Raphael Montes",
+   "noticias": 4
   },
   {
    "nome": "Carl Sagan",
@@ -95,13 +95,18 @@
   }
  ],
  "em_alta": [
-  "Sobrinho do Mago",
   "Academia Brasileira de Letras",
-  "Meryl Streep",
   "Antonio Carlos Secchin",
+  "Meryl Streep",
+  "Sobrinho do Mago",
   "Greta Gerwig"
  ],
  "subindo": [
+  {
+   "termo": "William Kennedy",
+   "ultimos_3_dias": 5,
+   "antes": 0
+  },
   {
    "termo": "Nobel de Literatura",
    "ultimos_3_dias": 4,
@@ -110,7 +115,7 @@
   {
    "termo": "Magician Nephew",
    "ultimos_3_dias": 3,
-   "antes": 2
+   "antes": 1
   },
   {
    "termo": "Prêmio Oceanos",
@@ -124,7 +129,7 @@
   "7f048b2929bb",
   "229b3dea6228",
   "1e11df800f4f",
-  "96ceb1a45d04",
+  "02c42d5753b0",
   "dfb243ca4feb",
   "1002f56b81f9"
  ]
