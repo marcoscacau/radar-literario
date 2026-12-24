@@ -1,13 +1,13 @@
 {
- "gerado_em": "2026-12-23T13:20:19-03:00",
+ "gerado_em": "2026-12-24T13:10:39-03:00",
  "dias": [
-  "2026-12-17",
   "2026-12-18",
   "2026-12-19",
   "2026-12-20",
   "2026-12-21",
   "2026-12-22",
-  "2026-12-23"
+  "2026-12-23",
+  "2026-12-24"
  ],
  "termos": [
   {
@@ -16,15 +16,16 @@
    "mencoes": 13,
    "por_dia": [
     1,
-    1,
     10,
     1,
     0,
     0,
-    0
+    0,
+    1
    ],
    "novo_hoje": false,
    "itens": [
+    "1dba047ddc8f",
     "291fcbc344bd",
     "8bb13b9ae08b",
     "0399c1328154",
@@ -35,8 +36,7 @@
     "45dadb4113bb",
     "ff24ed75e8ef",
     "78d8646bedbb",
-    "54bc5f6dca5b",
-    "81d3b276219f"
+    "54bc5f6dca5b"
    ]
   },
   {
@@ -44,10 +44,10 @@
    "fontes": 11,
    "mencoes": 11,
    "por_dia": [
-    0,
     2,
     7,
     2,
+    0,
     0,
     0,
     0
@@ -69,13 +69,13 @@
   },
   {
    "termo": "Meryl Streep",
-   "fontes": 10,
-   "mencoes": 10,
+   "fontes": 8,
+   "mencoes": 8,
    "por_dia": [
-    2,
     4,
     3,
     1,
+    0,
     0,
     0,
     0
@@ -89,100 +89,26 @@
     "a77d80fac1c5",
     "6f31fcc0d547",
     "7a3be06dbf4c",
-    "3124b3458af3",
-    "572d274429d1",
-    "c7baa4e28a53"
-   ]
-  },
-  {
-   "termo": "Sobrinho do Mago",
-   "fontes": 9,
-   "mencoes": 11,
-   "por_dia": [
-    7,
-    0,
-    0,
-    2,
-    1,
-    1,
-    0
-   ],
-   "novo_hoje": false,
-   "itens": [
-    "992fa3f9babf",
-    "7877521bf744",
-    "99707f986ebc",
-    "c2e084d5fae6",
-    "183538983880",
-    "029db2bd5491",
-    "351bdf9d3203",
-    "e6dd405800eb",
-    "a729782d5755",
-    "c7baa4e28a53",
-    "463bdfe9277c"
-   ]
-  },
-  {
-   "termo": "Greta Gerwig",
-   "fontes": 6,
-   "mencoes": 6,
-   "por_dia": [
-    2,
-    1,
-    1,
-    0,
-    1,
-    1,
-    0
-   ],
-   "novo_hoje": false,
-   "itens": [
-    "6ffac3ee9f5e",
-    "7877521bf744",
-    "1eac41cfadd9",
-    "6f31fcc0d547",
-    "029db2bd5491",
-    "a729782d5755"
-   ]
-  },
-  {
-   "termo": "Nobel de Literatura",
-   "fontes": 5,
-   "mencoes": 6,
-   "por_dia": [
-    1,
-    0,
-    0,
-    1,
-    1,
-    2,
-    1
-   ],
-   "novo_hoje": false,
-   "itens": [
-    "a93095e984b8",
-    "0dbfaacc44b6",
-    "7a736a91a9f5",
-    "5fd4cf888c51",
-    "11956f0caf0c",
-    "6d315fbd9b2a"
+    "3124b3458af3"
    ]
   },
   {
    "termo": "William Kennedy",
-   "fontes": 5,
-   "mencoes": 5,
+   "fontes": 7,
+   "mencoes": 7,
    "por_dia": [
     0,
     0,
     0,
     0,
     0,
-    0,
-    5
+    5,
+    2
    ],
-   "novo_hoje": true,
+   "novo_hoje": false,
    "itens": [
+    "1d076e416f2f",
+    "b9d951bea43c",
     "af7edd6a07e2",
     "c2bcbe56fb7d",
     "1417aad04045",
@@ -191,47 +117,68 @@
    ]
   },
   {
-   "termo": "Prêmio Oceanos",
-   "fontes": 5,
-   "mencoes": 5,
+   "termo": "Nobel de Literatura",
+   "fontes": 4,
+   "mencoes": 6,
    "por_dia": [
+    0,
+    0,
     1,
+    1,
+    2,
+    1,
+    1
+   ],
+   "novo_hoje": false,
+   "itens": [
+    "3320e6a6d31b",
+    "a93095e984b8",
+    "0dbfaacc44b6",
+    "7a736a91a9f5",
+    "5fd4cf888c51",
+    "11956f0caf0c"
+   ]
+  },
+  {
+   "termo": "Prêmio Oceanos",
+   "fontes": 4,
+   "mencoes": 4,
+   "por_dia": [
     0,
     0,
     1,
     2,
     0,
-    1
+    1,
+    0
    ],
    "novo_hoje": false,
    "itens": [
     "4f0e99b25392",
     "06514fb4dddc",
     "a481d3671591",
-    "d312190ab8eb",
-    "a4bf377c6cbc"
+    "d312190ab8eb"
    ]
   },
   {
-   "termo": "Booker Prize",
-   "fontes": 5,
-   "mencoes": 5,
+   "termo": "Greta Gerwig",
+   "fontes": 4,
+   "mencoes": 4,
    "por_dia": [
     1,
-    2,
+    1,
     0,
-    2,
-    0,
+    1,
+    1,
     0,
     0
    ],
    "novo_hoje": false,
    "itens": [
-    "9ef6c82e2568",
-    "39c53c324777",
-    "4b9f39fd61b5",
-    "16ffd610db95",
-    "0c1f478698f4"
+    "6ffac3ee9f5e",
+    "7877521bf744",
+    "1eac41cfadd9",
+    "6f31fcc0d547"
    ]
   },
   {
@@ -239,12 +186,12 @@
    "fontes": 4,
    "mencoes": 4,
    "por_dia": [
-    0,
     1,
     0,
     0,
     1,
     2,
+    0,
     0
    ],
    "novo_hoje": false,
@@ -256,15 +203,36 @@
    ]
   },
   {
-   "termo": "Futuro da Humanidade",
+   "termo": "Sobrinho do Mago",
    "fontes": 4,
    "mencoes": 4,
    "por_dia": [
     0,
     0,
+    2,
+    1,
+    1,
+    0,
+    0
+   ],
+   "novo_hoje": false,
+   "itens": [
+    "992fa3f9babf",
+    "7877521bf744",
+    "99707f986ebc",
+    "c2e084d5fae6"
+   ]
+  },
+  {
+   "termo": "Futuro da Humanidade",
+   "fontes": 4,
+   "mencoes": 4,
+   "por_dia": [
+    0,
     3,
     0,
     1,
+    0,
     0,
     0
    ],
@@ -277,14 +245,35 @@
    ]
   },
   {
+   "termo": "Booker Prize",
+   "fontes": 4,
+   "mencoes": 4,
+   "por_dia": [
+    2,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   "novo_hoje": false,
+   "itens": [
+    "9ef6c82e2568",
+    "39c53c324777",
+    "4b9f39fd61b5",
+    "16ffd610db95"
+   ]
+  },
+  {
    "termo": "Bienal do Livro Rio",
    "fontes": 4,
    "mencoes": 4,
    "por_dia": [
-    0,
     1,
     2,
     1,
+    0,
     0,
     0,
     0
@@ -298,24 +287,29 @@
    ]
   },
   {
-   "termo": "Prime Video",
+   "termo": "Harry Potter",
    "fontes": 3,
-   "mencoes": 4,
+   "mencoes": 9,
    "por_dia": [
     1,
-    1,
-    0,
-    0,
     0,
     1,
-    1
+    2,
+    0,
+    2,
+    3
    ],
    "novo_hoje": false,
    "itens": [
-    "c97baa9b70d9",
-    "5d9797f2e0cf",
-    "f72519026ec7",
-    "07a848dd750a"
+    "39965ba083a4",
+    "3835f8876fc6",
+    "c5b980cfe196",
+    "568314162ecd",
+    "ae47e538ee31",
+    "aecc209515e6",
+    "7285ff531e9c",
+    "6a53f278c85e",
+    "8be1455cccf1"
    ]
   },
   {
@@ -323,9 +317,9 @@
    "fontes": 3,
    "mencoes": 4,
    "por_dia": [
-    0,
     3,
     1,
+    0,
     0,
     0,
     0,
@@ -344,9 +338,9 @@
    "fontes": 3,
    "mencoes": 4,
    "por_dia": [
+    2,
+    2,
     0,
-    2,
-    2,
     0,
     0,
     0,
