@@ -1,27 +1,27 @@
 {
- "gerado_em": "2026-12-24T13:10:39-03:00",
+ "gerado_em": "2026-12-25T13:17:03-03:00",
  "dias": [
-  "2026-12-18",
   "2026-12-19",
   "2026-12-20",
   "2026-12-21",
   "2026-12-22",
   "2026-12-23",
-  "2026-12-24"
+  "2026-12-24",
+  "2026-12-25"
  ],
  "termos": [
   {
    "termo": "Academia Brasileira de Letras",
-   "fontes": 13,
-   "mencoes": 13,
+   "fontes": 12,
+   "mencoes": 12,
    "por_dia": [
-    1,
     10,
     1,
     0,
     0,
     0,
-    1
+    1,
+    0
    ],
    "novo_hoje": false,
    "itens": [
@@ -41,12 +41,12 @@
   },
   {
    "termo": "Antonio Carlos Secchin",
-   "fontes": 11,
-   "mencoes": 11,
+   "fontes": 9,
+   "mencoes": 9,
    "por_dia": [
-    2,
     7,
     2,
+    0,
     0,
     0,
     0,
@@ -62,34 +62,7 @@
     "169460dbeb16",
     "3c8779d8bdae",
     "ff24ed75e8ef",
-    "78d8646bedbb",
-    "69f2352897d9",
-    "ccc8d3ba9c8f"
-   ]
-  },
-  {
-   "termo": "Meryl Streep",
-   "fontes": 8,
-   "mencoes": 8,
-   "por_dia": [
-    4,
-    3,
-    1,
-    0,
-    0,
-    0,
-    0
-   ],
-   "novo_hoje": false,
-   "itens": [
-    "99707f986ebc",
-    "1eac41cfadd9",
-    "bbc12a073cb4",
-    "9a2b5bda6931",
-    "a77d80fac1c5",
-    "6f31fcc0d547",
-    "7a3be06dbf4c",
-    "3124b3458af3"
+    "78d8646bedbb"
    ]
   },
   {
@@ -101,9 +74,9 @@
     0,
     0,
     0,
-    0,
     5,
-    2
+    2,
+    0
    ],
    "novo_hoje": false,
    "itens": [
@@ -117,20 +90,43 @@
    ]
   },
   {
+   "termo": "Augusto Cury",
+   "fontes": 5,
+   "mencoes": 5,
+   "por_dia": [
+    2,
+    0,
+    1,
+    0,
+    0,
+    0,
+    2
+   ],
+   "novo_hoje": false,
+   "itens": [
+    "541792bcf9d6",
+    "9c3e2a31d4ec",
+    "cc7b1a0e8e62",
+    "1b09106d6c86",
+    "34f25df6f60f"
+   ]
+  },
+  {
    "termo": "Nobel de Literatura",
    "fontes": 4,
-   "mencoes": 6,
+   "mencoes": 7,
    "por_dia": [
-    0,
     0,
     1,
     1,
     2,
     1,
+    1,
     1
    ],
    "novo_hoje": false,
    "itens": [
+    "187ead3b36c6",
     "3320e6a6d31b",
     "a93095e984b8",
     "0dbfaacc44b6",
@@ -145,11 +141,11 @@
    "mencoes": 4,
    "por_dia": [
     0,
-    0,
     1,
     2,
     0,
     1,
+    0,
     0
    ],
    "novo_hoje": false,
@@ -161,57 +157,15 @@
    ]
   },
   {
-   "termo": "Greta Gerwig",
-   "fontes": 4,
-   "mencoes": 4,
-   "por_dia": [
-    1,
-    1,
-    0,
-    1,
-    1,
-    0,
-    0
-   ],
-   "novo_hoje": false,
-   "itens": [
-    "6ffac3ee9f5e",
-    "7877521bf744",
-    "1eac41cfadd9",
-    "6f31fcc0d547"
-   ]
-  },
-  {
-   "termo": "Magician Nephew",
-   "fontes": 4,
-   "mencoes": 4,
-   "por_dia": [
-    1,
-    0,
-    0,
-    1,
-    2,
-    0,
-    0
-   ],
-   "novo_hoje": false,
-   "itens": [
-    "6ffac3ee9f5e",
-    "47a0f1a6bf61",
-    "ffcccb39afbb",
-    "7a3be06dbf4c"
-   ]
-  },
-  {
    "termo": "Sobrinho do Mago",
    "fontes": 4,
    "mencoes": 4,
    "por_dia": [
     0,
-    0,
     2,
     1,
     1,
+    0,
     0,
     0
    ],
@@ -228,10 +182,10 @@
    "fontes": 4,
    "mencoes": 4,
    "por_dia": [
-    0,
     3,
     0,
     1,
+    0,
     0,
     0,
     0
@@ -245,76 +199,8 @@
    ]
   },
   {
-   "termo": "Booker Prize",
+   "termo": "Meryl Streep",
    "fontes": 4,
-   "mencoes": 4,
-   "por_dia": [
-    2,
-    0,
-    2,
-    0,
-    0,
-    0,
-    0
-   ],
-   "novo_hoje": false,
-   "itens": [
-    "9ef6c82e2568",
-    "39c53c324777",
-    "4b9f39fd61b5",
-    "16ffd610db95"
-   ]
-  },
-  {
-   "termo": "Bienal do Livro Rio",
-   "fontes": 4,
-   "mencoes": 4,
-   "por_dia": [
-    1,
-    2,
-    1,
-    0,
-    0,
-    0,
-    0
-   ],
-   "novo_hoje": false,
-   "itens": [
-    "5730d50af988",
-    "72b6c05cfbeb",
-    "204628895659",
-    "70a8bfbb82db"
-   ]
-  },
-  {
-   "termo": "Harry Potter",
-   "fontes": 3,
-   "mencoes": 9,
-   "por_dia": [
-    1,
-    0,
-    1,
-    2,
-    0,
-    2,
-    3
-   ],
-   "novo_hoje": false,
-   "itens": [
-    "39965ba083a4",
-    "3835f8876fc6",
-    "c5b980cfe196",
-    "568314162ecd",
-    "ae47e538ee31",
-    "aecc209515e6",
-    "7285ff531e9c",
-    "6a53f278c85e",
-    "8be1455cccf1"
-   ]
-  },
-  {
-   "termo": "John Harrison",
-   "fontes": 3,
    "mencoes": 4,
    "por_dia": [
     3,
@@ -327,19 +213,124 @@
    ],
    "novo_hoje": false,
    "itens": [
-    "0a3c254865c3",
-    "4b9f39fd61b5",
-    "16ffd610db95",
-    "1fd0f4ab8f21"
+    "99707f986ebc",
+    "1eac41cfadd9",
+    "bbc12a073cb4",
+    "9a2b5bda6931"
    ]
   },
   {
-   "termo": "Crônicas de Nárnia",
+   "termo": "Harry Potter",
    "fontes": 3,
-   "mencoes": 4,
+   "mencoes": 8,
+   "por_dia": [
+    0,
+    1,
+    2,
+    0,
+    2,
+    3,
+    0
+   ],
+   "novo_hoje": false,
+   "itens": [
+    "39965ba083a4",
+    "3835f8876fc6",
+    "c5b980cfe196",
+    "568314162ecd",
+    "ae47e538ee31",
+    "aecc209515e6",
+    "7285ff531e9c",
+    "6a53f278c85e"
+   ]
+  },
+  {
+   "termo": "Carl Sagan",
+   "fontes": 3,
+   "mencoes": 3,
+   "por_dia": [
+    0,
+    2,
+    0,
+    0,
+    0,
+    1,
+    0
+   ],
+   "novo_hoje": false,
+   "itens": [
+    "75fbf6609b4a",
+    "229b3dea6228",
+    "c74a38b2f183"
+   ]
+  },
+  {
+   "termo": "Greta Gerwig",
+   "fontes": 3,
+   "mencoes": 3,
+   "por_dia": [
+    1,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0
+   ],
+   "novo_hoje": false,
+   "itens": [
+    "6ffac3ee9f5e",
+    "7877521bf744",
+    "1eac41cfadd9"
+   ]
+  },
+  {
+   "termo": "Magician Nephew",
+   "fontes": 3,
+   "mencoes": 3,
+   "por_dia": [
+    0,
+    0,
+    1,
+    2,
+    0,
+    0,
+    0
+   ],
+   "novo_hoje": false,
+   "itens": [
+    "6ffac3ee9f5e",
+    "47a0f1a6bf61",
+    "ffcccb39afbb"
+   ]
+  },
+  {
+   "termo": "Presente de Natal",
+   "fontes": 3,
+   "mencoes": 3,
+   "por_dia": [
+    0,
+    2,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "novo_hoje": false,
+   "itens": [
+    "6d79b445db6c",
+    "35568efba593",
+    "b8fd9abcf73b"
+   ]
+  },
+  {
+   "termo": "Bienal do Livro Rio",
+   "fontes": 3,
+   "mencoes": 3,
    "por_dia": [
     2,
-    2,
+    1,
     0,
     0,
     0,
@@ -348,10 +339,9 @@
    ],
    "novo_hoje": false,
    "itens": [
-    "3ef19133ee58",
-    "71e92f999ee7",
-    "3f5f8d16ef4f",
-    "dec1b031d798"
+    "5730d50af988",
+    "72b6c05cfbeb",
+    "204628895659"
    ]
   }
  ]

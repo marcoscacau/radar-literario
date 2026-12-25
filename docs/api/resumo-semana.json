@@ -1,19 +1,19 @@
 {
- "gerado_em": "2026-12-24T13:10:39-03:00",
+ "gerado_em": "2026-12-25T13:17:03-03:00",
  "dias": [
+  "2026-12-25",
   "2026-12-24",
   "2026-12-23",
   "2026-12-22",
   "2026-12-21",
   "2026-12-20",
-  "2026-12-19",
-  "2026-12-18"
+  "2026-12-19"
  ],
- "total": 526,
+ "total": 476,
  "por_grupo": {
-  "brasil-portugal": 206,
-  "internacional": 235,
-  "cadernos": 85
+  "brasil-portugal": 182,
+  "cadernos": 86,
+  "internacional": 208
  },
  "temas": [
   {
@@ -24,12 +24,7 @@
   {
    "id": "fantasia",
    "nome": "fantasia e ficção científica",
-   "noticias": 12
-  },
-  {
-   "id": "fe",
-   "nome": "fé e teologia",
-   "noticias": 8
+   "noticias": 13
   },
   {
    "id": "suspense",
@@ -37,9 +32,19 @@
    "noticias": 6
   },
   {
+   "id": "fe",
+   "nome": "fé e teologia",
+   "noticias": 6
+  },
+  {
    "id": "fisica",
    "nome": "física e ciência",
-   "noticias": 6
+   "noticias": 4
+  },
+  {
+   "id": "filosofia",
+   "nome": "filosofia",
+   "noticias": 2
   },
   {
    "id": "russos",
@@ -50,29 +55,32 @@
    "id": "mente",
    "nome": "mente e emoções",
    "noticias": 1
-  },
-  {
-   "id": "filosofia",
-   "nome": "filosofia",
-   "noticias": 1
   }
  ],
  "autores": [
   {
    "nome": "C. S. Lewis",
-   "noticias": 37
+   "noticias": 28
   },
   {
    "nome": "J. R. R. Tolkien",
-   "noticias": 21
+   "noticias": 22
   },
   {
    "nome": "Stephen King",
-   "noticias": 10
+   "noticias": 12
   },
   {
    "nome": "Rebecca Yarros",
    "noticias": 8
+  },
+  {
+   "nome": "Dostoiévski",
+   "noticias": 7
+  },
+  {
+   "nome": "Augusto Cury",
+   "noticias": 5
   },
   {
    "nome": "Carl Sagan",
@@ -83,16 +91,8 @@
    "noticias": 4
   },
   {
-   "nome": "Dostoiévski",
-   "noticias": 4
-  },
-  {
    "nome": "Franz Kafka",
-   "noticias": 3
-  },
-  {
-   "nome": "Augusto Cury",
-   "noticias": 3
+   "noticias": 2
   },
   {
    "nome": "Tolstói",
@@ -102,8 +102,8 @@
  "em_alta": [
   "Academia Brasileira de Letras",
   "Antonio Carlos Secchin",
-  "Meryl Streep",
   "William Kennedy",
+  "Augusto Cury",
   "Nobel de Literatura"
  ],
  "subindo": [
@@ -113,24 +113,19 @@
    "antes": 0
   },
   {
-   "termo": "Nobel de Literatura",
-   "ultimos_3_dias": 4,
-   "antes": 2
-  },
-  {
    "termo": "Harry Potter",
    "ultimos_3_dias": 5,
-   "antes": 4
+   "antes": 3
   }
  ],
  "destaques": [
+  "5e2af9f99d23",
   "528efc371d9c",
-  "0a396e5c72a8",
+  "847685c51a75",
+  "b82cc248f3c8",
   "229b3dea6228",
-  "1e11df800f4f",
+  "541792bcf9d6",
   "8e44d783b91d",
-  "02c42d5753b0",
-  "dfb243ca4feb",
-  "1002f56b81f9"
+  "02c42d5753b0"
  ]
 }
