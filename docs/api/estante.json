@@ -1,13 +1,11 @@
 {
- "gerado_em": "2026-12-25T13:17:03-03:00",
+ "gerado_em": "2026-12-26T12:32:49-03:00",
  "autores": [
   {
    "nome": "Rebecca Yarros",
    "noticias": [
     "94a814c62511",
-    "528efc371d9c",
-    "799ef1c3788b",
-    "24097761c1fb"
+    "528efc371d9c"
    ],
    "livros": [
     {
@@ -118,6 +116,7 @@
      "ano": 2023,
      "serie": "O Empyriano #1",
      "noticias": [
+      "9b9d4a65b904",
       "9e0734d6f7de",
       "3f17e07e2bee",
       "6180df25f7eb",
@@ -156,10 +155,7 @@
      "ano": 2026,
      "serie": "O Empyriano",
      "pt": "Dia da Ceifa",
-     "noticias": [
-      "799ef1c3788b",
-      "24097761c1fb"
-     ]
+     "noticias": []
     },
     {
      "titulo": "Peculiar Stars",
@@ -225,8 +221,7 @@
      "ano": 2026,
      "noticias": [
       "82388be4e5df",
-      "3931916632e7",
-      "aefc8c44855b"
+      "3931916632e7"
      ]
     }
    ]
@@ -234,6 +229,9 @@
   {
    "nome": "Stephen King",
    "noticias": [
+    "a46004b48c65",
+    "42e7d630b64a",
+    "6ba035e8ff27",
     "ee6004ad1fbf",
     "847685c51a75",
     "4bef2df3f866",
@@ -243,8 +241,7 @@
     "e20086d0addb",
     "528efc371d9c",
     "1e11df800f4f",
-    "71176b69fd37",
-    "7067cd750c01"
+    "71176b69fd37"
    ],
    "livros": [
     {
@@ -751,9 +748,7 @@
      "titulo": "You Like It Darker",
      "ano": 2024,
      "pt": "Mais Sombrio",
-     "noticias": [
-      "0b01de5832ff"
-     ]
+     "noticias": []
     },
     {
      "titulo": "Never Flinch",
@@ -773,6 +768,7 @@
   {
    "nome": "C. S. Lewis",
    "noticias": [
+    "2b974ffa91d3",
     "5e2af9f99d23",
     "6268e2b56173",
     "1c6fe7739cdb"
@@ -857,7 +853,9 @@
      "pt": "O Grande Divórcio",
      "ano": 1945,
      "ambiguo": true,
-     "noticias": []
+     "noticias": [
+      "2b974ffa91d3"
+     ]
     },
     {
      "titulo": "Miracles",

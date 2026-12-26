@@ -1,35 +1,30 @@
 {
- "gerado_em": "2026-12-25T13:17:03-03:00",
+ "gerado_em": "2026-12-26T12:32:49-03:00",
  "dias": [
+  "2026-12-26",
   "2026-12-25",
   "2026-12-24",
   "2026-12-23",
   "2026-12-22",
   "2026-12-21",
-  "2026-12-20",
-  "2026-12-19"
+  "2026-12-20"
  ],
- "total": 476,
+ "total": 444,
  "por_grupo": {
-  "brasil-portugal": 182,
-  "cadernos": 86,
-  "internacional": 208
+  "brasil-portugal": 167,
+  "internacional": 199,
+  "cadernos": 78
  },
  "temas": [
   {
    "id": "cadernos",
    "nome": "cadernos e produtividade",
-   "noticias": 70
+   "noticias": 66
   },
   {
    "id": "fantasia",
    "nome": "fantasia e ficção científica",
-   "noticias": 13
-  },
-  {
-   "id": "suspense",
-   "nome": "suspense e mistério",
-   "noticias": 6
+   "noticias": 15
   },
   {
    "id": "fe",
@@ -37,19 +32,24 @@
    "noticias": 6
   },
   {
+   "id": "suspense",
+   "nome": "suspense e mistério",
+   "noticias": 6
+  },
+  {
+   "id": "filosofia",
+   "nome": "filosofia",
+   "noticias": 4
+  },
+  {
    "id": "fisica",
    "nome": "física e ciência",
    "noticias": 4
   },
   {
-   "id": "filosofia",
-   "nome": "filosofia",
-   "noticias": 2
-  },
-  {
    "id": "russos",
    "nome": "literatura russa",
-   "noticias": 2
+   "noticias": 3
   },
   {
    "id": "mente",
@@ -59,36 +59,36 @@
  ],
  "autores": [
   {
-   "nome": "C. S. Lewis",
-   "noticias": 28
+   "nome": "J. R. R. Tolkien",
+   "noticias": 24
   },
   {
-   "nome": "J. R. R. Tolkien",
-   "noticias": 22
+   "nome": "C. S. Lewis",
+   "noticias": 21
   },
   {
    "nome": "Stephen King",
-   "noticias": 12
+   "noticias": 13
   },
   {
    "nome": "Rebecca Yarros",
-   "noticias": 8
+   "noticias": 7
   },
   {
    "nome": "Dostoiévski",
    "noticias": 7
   },
   {
-   "nome": "Augusto Cury",
-   "noticias": 5
-  },
-  {
    "nome": "Carl Sagan",
    "noticias": 5
   },
   {
-   "nome": "Raphael Montes",
+   "nome": "Augusto Cury",
    "noticias": 4
+  },
+  {
+   "nome": "Raphael Montes",
+   "noticias": 3
   },
   {
    "nome": "Franz Kafka",
@@ -100,32 +100,27 @@
   }
  ],
  "em_alta": [
-  "Academia Brasileira de Letras",
-  "Antonio Carlos Secchin",
   "William Kennedy",
+  "Nobel de Literatura",
   "Augusto Cury",
-  "Nobel de Literatura"
+  "Prêmio Oceanos",
+  "Sobrinho do Mago"
  ],
  "subindo": [
   {
-   "termo": "William Kennedy",
-   "ultimos_3_dias": 7,
-   "antes": 0
-  },
-  {
-   "termo": "Harry Potter",
-   "ultimos_3_dias": 5,
-   "antes": 3
+   "termo": "Augusto Cury",
+   "ultimos_3_dias": 3,
+   "antes": 1
   }
  ],
  "destaques": [
   "5e2af9f99d23",
   "528efc371d9c",
+  "706e8e385e6e",
   "847685c51a75",
-  "b82cc248f3c8",
+  "026adde61e9d",
   "229b3dea6228",
-  "541792bcf9d6",
-  "8e44d783b91d",
-  "02c42d5753b0"
+  "a9edb00ecd1a",
+  "7debe7506dc8"
  ]
 }
