@@ -1,49 +1,44 @@
 {
- "gerado_em": "2026-12-26T12:32:49-03:00",
+ "gerado_em": "2026-12-27T12:54:02-03:00",
  "dias": [
+  "2026-12-27",
   "2026-12-26",
   "2026-12-25",
   "2026-12-24",
   "2026-12-23",
   "2026-12-22",
-  "2026-12-21",
-  "2026-12-20"
+  "2026-12-21"
  ],
- "total": 444,
+ "total": 438,
  "por_grupo": {
-  "brasil-portugal": 167,
-  "internacional": 199,
-  "cadernos": 78
+  "internacional": 194,
+  "brasil-portugal": 175,
+  "cadernos": 69
  },
  "temas": [
   {
    "id": "cadernos",
    "nome": "cadernos e produtividade",
-   "noticias": 66
+   "noticias": 58
   },
   {
    "id": "fantasia",
    "nome": "fantasia e ficção científica",
-   "noticias": 15
+   "noticias": 19
   },
   {
    "id": "fe",
    "nome": "fé e teologia",
-   "noticias": 6
+   "noticias": 8
   },
   {
    "id": "suspense",
    "nome": "suspense e mistério",
-   "noticias": 6
+   "noticias": 5
   },
   {
    "id": "filosofia",
    "nome": "filosofia",
-   "noticias": 4
-  },
-  {
-   "id": "fisica",
-   "nome": "física e ciência",
    "noticias": 4
   },
   {
@@ -52,47 +47,52 @@
    "noticias": 3
   },
   {
+   "id": "fisica",
+   "nome": "física e ciência",
+   "noticias": 3
+  },
+  {
    "id": "mente",
    "nome": "mente e emoções",
-   "noticias": 1
+   "noticias": 2
   }
  ],
  "autores": [
   {
    "nome": "J. R. R. Tolkien",
-   "noticias": 24
+   "noticias": 32
   },
   {
    "nome": "C. S. Lewis",
-   "noticias": 21
+   "noticias": 20
   },
   {
    "nome": "Stephen King",
-   "noticias": 13
+   "noticias": 12
   },
   {
    "nome": "Rebecca Yarros",
    "noticias": 7
   },
   {
-   "nome": "Dostoiévski",
-   "noticias": 7
-  },
-  {
-   "nome": "Carl Sagan",
-   "noticias": 5
-  },
-  {
    "nome": "Augusto Cury",
    "noticias": 4
   },
   {
+   "nome": "Dostoiévski",
+   "noticias": 4
+  },
+  {
    "nome": "Raphael Montes",
-   "noticias": 3
+   "noticias": 2
   },
   {
    "nome": "Franz Kafka",
    "noticias": 2
+  },
+  {
+   "nome": "Carl Sagan",
+   "noticias": 1
   },
   {
    "nome": "Tolstói",
@@ -101,12 +101,17 @@
  ],
  "em_alta": [
   "William Kennedy",
-  "Nobel de Literatura",
+  "Senhor dos Anéis",
   "Augusto Cury",
-  "Prêmio Oceanos",
-  "Sobrinho do Mago"
+  "Harry Potter",
+  "Nobel de Literatura"
  ],
  "subindo": [
+  {
+   "termo": "Senhor dos Anéis",
+   "ultimos_3_dias": 4,
+   "antes": 2
+  },
   {
    "termo": "Augusto Cury",
    "ultimos_3_dias": 3,
@@ -115,12 +120,12 @@
  ],
  "destaques": [
   "5e2af9f99d23",
-  "528efc371d9c",
   "706e8e385e6e",
   "847685c51a75",
   "026adde61e9d",
-  "229b3dea6228",
+  "23fe37adbba3",
   "a9edb00ecd1a",
-  "7debe7506dc8"
+  "7debe7506dc8",
+  "75fbf6609b4a"
  ]
 }

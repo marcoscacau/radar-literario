@@ -1,13 +1,13 @@
 {
- "gerado_em": "2026-12-26T12:32:49-03:00",
+ "gerado_em": "2026-12-27T12:54:02-03:00",
  "dias": [
-  "2026-12-20",
   "2026-12-21",
   "2026-12-22",
   "2026-12-23",
   "2026-12-24",
   "2026-12-25",
-  "2026-12-26"
+  "2026-12-26",
+  "2026-12-27"
  ],
  "termos": [
   {
@@ -17,11 +17,11 @@
    "por_dia": [
     0,
     0,
-    0,
     5,
     2,
     0,
-    1
+    1,
+    0
    ],
    "novo_hoje": false,
    "itens": [
@@ -36,27 +36,26 @@
    ]
   },
   {
-   "termo": "Nobel de Literatura",
-   "fontes": 4,
-   "mencoes": 7,
+   "termo": "Senhor dos Anéis",
+   "fontes": 5,
+   "mencoes": 6,
    "por_dia": [
-    1,
-    1,
+    0,
+    0,
     2,
+    0,
+    0,
     1,
-    1,
-    1,
-    0
+    3
    ],
    "novo_hoje": false,
    "itens": [
-    "187ead3b36c6",
-    "3320e6a6d31b",
-    "a93095e984b8",
-    "0dbfaacc44b6",
-    "7a736a91a9f5",
-    "5fd4cf888c51",
-    "11956f0caf0c"
+    "01f96581e0b1",
+    "4ece4ae44ff9",
+    "e14474f26ec8",
+    "0cfefe813538",
+    "5143efd19136",
+    "c97baa9b70d9"
    ]
   },
   {
@@ -64,13 +63,13 @@
    "fontes": 4,
    "mencoes": 4,
    "por_dia": [
-    0,
     1,
     0,
     0,
     0,
     2,
-    1
+    1,
+    0
    ],
    "novo_hoje": false,
    "itens": [
@@ -81,62 +80,21 @@
    ]
   },
   {
-   "termo": "Prêmio Oceanos",
-   "fontes": 4,
-   "mencoes": 4,
-   "por_dia": [
-    1,
-    2,
-    0,
-    1,
-    0,
-    0,
-    0
-   ],
-   "novo_hoje": false,
-   "itens": [
-    "4f0e99b25392",
-    "06514fb4dddc",
-    "a481d3671591",
-    "d312190ab8eb"
-   ]
-  },
-  {
-   "termo": "Sobrinho do Mago",
-   "fontes": 4,
-   "mencoes": 4,
-   "por_dia": [
-    2,
-    1,
-    1,
-    0,
-    0,
-    0,
-    0
-   ],
-   "novo_hoje": false,
-   "itens": [
-    "992fa3f9babf",
-    "7877521bf744",
-    "99707f986ebc",
-    "c2e084d5fae6"
-   ]
-  },
-  {
    "termo": "Harry Potter",
    "fontes": 3,
    "mencoes": 10,
    "por_dia": [
-    1,
     2,
     0,
     2,
     3,
     0,
-    2
+    2,
+    1
    ],
    "novo_hoje": false,
    "itens": [
+    "a75db41d3c82",
     "67bde8a1c6b2",
     "c23700aa33e1",
     "39965ba083a4",
@@ -145,48 +103,70 @@
     "568314162ecd",
     "ae47e538ee31",
     "aecc209515e6",
-    "7285ff531e9c",
-    "6a53f278c85e"
+    "7285ff531e9c"
    ]
   },
   {
-   "termo": "Senhor dos Anéis",
+   "termo": "Nobel de Literatura",
    "fontes": 3,
-   "mencoes": 3,
+   "mencoes": 6,
    "por_dia": [
-    0,
-    0,
-    0,
+    1,
     2,
-    0,
-    0,
-    1
-   ],
-   "novo_hoje": false,
-   "itens": [
-    "0cfefe813538",
-    "5143efd19136",
-    "c97baa9b70d9"
-   ]
-  },
-  {
-   "termo": "Carl Sagan",
-   "fontes": 3,
-   "mencoes": 3,
-   "por_dia": [
-    2,
-    0,
-    0,
-    0,
+    1,
+    1,
     1,
     0,
     0
    ],
    "novo_hoje": false,
    "itens": [
-    "75fbf6609b4a",
-    "229b3dea6228",
-    "c74a38b2f183"
+    "187ead3b36c6",
+    "3320e6a6d31b",
+    "a93095e984b8",
+    "0dbfaacc44b6",
+    "7a736a91a9f5",
+    "5fd4cf888c51"
+   ]
+  },
+  {
+   "termo": "Sobrinho do Mago",
+   "fontes": 3,
+   "mencoes": 3,
+   "por_dia": [
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "novo_hoje": false,
+   "itens": [
+    "d191cc6ce308",
+    "992fa3f9babf",
+    "7877521bf744"
+   ]
+  },
+  {
+   "termo": "Prêmio Oceanos",
+   "fontes": 3,
+   "mencoes": 3,
+   "por_dia": [
+    2,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "novo_hoje": false,
+   "itens": [
+    "4f0e99b25392",
+    "06514fb4dddc",
+    "a481d3671591"
    ]
   },
   {
@@ -194,9 +174,9 @@
    "fontes": 3,
    "mencoes": 3,
    "por_dia": [
-    0,
     1,
     2,
+    0,
     0,
     0,
     0,
@@ -207,26 +187,6 @@
     "6ffac3ee9f5e",
     "47a0f1a6bf61",
     "ffcccb39afbb"
-   ]
-  },
-  {
-   "termo": "Presente de Natal",
-   "fontes": 3,
-   "mencoes": 3,
-   "por_dia": [
-    2,
-    1,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "novo_hoje": false,
-   "itens": [
-    "6d79b445db6c",
-    "35568efba593",
-    "b8fd9abcf73b"
    ]
   }
  ]
