@@ -1,13 +1,13 @@
 {
- "gerado_em": "2026-12-27T12:54:02-03:00",
+ "gerado_em": "2026-12-28T16:49:03-03:00",
  "dias": [
-  "2026-12-21",
   "2026-12-22",
   "2026-12-23",
   "2026-12-24",
   "2026-12-25",
   "2026-12-26",
-  "2026-12-27"
+  "2026-12-27",
+  "2026-12-28"
  ],
  "termos": [
   {
@@ -16,11 +16,11 @@
    "mencoes": 8,
    "por_dia": [
     0,
-    0,
     5,
     2,
     0,
     1,
+    0,
     0
    ],
    "novo_hoje": false,
@@ -41,12 +41,12 @@
    "mencoes": 6,
    "por_dia": [
     0,
-    0,
     2,
     0,
     0,
     1,
-    3
+    3,
+    0
    ],
    "novo_hoje": false,
    "itens": [
@@ -59,41 +59,21 @@
    ]
   },
   {
-   "termo": "Augusto Cury",
-   "fontes": 4,
-   "mencoes": 4,
-   "por_dia": [
-    1,
-    0,
-    0,
-    0,
-    2,
-    1,
-    0
-   ],
-   "novo_hoje": false,
-   "itens": [
-    "7debe7506dc8",
-    "541792bcf9d6",
-    "9c3e2a31d4ec",
-    "cc7b1a0e8e62"
-   ]
-  },
-  {
    "termo": "Harry Potter",
    "fontes": 3,
-   "mencoes": 10,
+   "mencoes": 9,
    "por_dia": [
-    2,
     0,
     2,
     3,
     0,
     2,
+    1,
     1
    ],
    "novo_hoje": false,
    "itens": [
+    "6e332818101f",
     "a75db41d3c82",
     "67bde8a1c6b2",
     "c23700aa33e1",
@@ -101,92 +81,27 @@
     "3835f8876fc6",
     "c5b980cfe196",
     "568314162ecd",
-    "ae47e538ee31",
-    "aecc209515e6",
-    "7285ff531e9c"
+    "ae47e538ee31"
    ]
   },
   {
-   "termo": "Nobel de Literatura",
+   "termo": "Augusto Cury",
    "fontes": 3,
-   "mencoes": 6,
+   "mencoes": 3,
    "por_dia": [
-    1,
+    0,
+    0,
+    0,
     2,
-    1,
-    1,
     1,
     0,
     0
    ],
    "novo_hoje": false,
    "itens": [
-    "187ead3b36c6",
-    "3320e6a6d31b",
-    "a93095e984b8",
-    "0dbfaacc44b6",
-    "7a736a91a9f5",
-    "5fd4cf888c51"
-   ]
-  },
-  {
-   "termo": "Sobrinho do Mago",
-   "fontes": 3,
-   "mencoes": 3,
-   "por_dia": [
-    1,
-    1,
-    0,
-    0,
-    0,
-    0,
-    1
-   ],
-   "novo_hoje": false,
-   "itens": [
-    "d191cc6ce308",
-    "992fa3f9babf",
-    "7877521bf744"
-   ]
-  },
-  {
-   "termo": "Prêmio Oceanos",
-   "fontes": 3,
-   "mencoes": 3,
-   "por_dia": [
-    2,
-    0,
-    1,
-    0,
-    0,
-    0,
-    0
-   ],
-   "novo_hoje": false,
-   "itens": [
-    "4f0e99b25392",
-    "06514fb4dddc",
-    "a481d3671591"
-   ]
-  },
-  {
-   "termo": "Magician Nephew",
-   "fontes": 3,
-   "mencoes": 3,
-   "por_dia": [
-    1,
-    2,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "novo_hoje": false,
-   "itens": [
-    "6ffac3ee9f5e",
-    "47a0f1a6bf61",
-    "ffcccb39afbb"
+    "7debe7506dc8",
+    "541792bcf9d6",
+    "9c3e2a31d4ec"
    ]
   }
  ]

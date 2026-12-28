@@ -1,11 +1,9 @@
 {
- "gerado_em": "2026-12-27T12:54:02-03:00",
+ "gerado_em": "2026-12-28T16:49:03-03:00",
  "autores": [
   {
    "nome": "Rebecca Yarros",
-   "noticias": [
-    "94a814c62511"
-   ],
+   "noticias": [],
    "livros": [
     {
      "titulo": "Full Measures",
@@ -161,17 +159,15 @@
      "titulo": "Peculiar Stars",
      "ano": null,
      "anunciado": true,
-     "noticias": [
-      "94a814c62511"
-     ]
+     "noticias": []
     }
    ]
   },
   {
    "nome": "Raphael Montes",
    "noticias": [
-    "02c42d5753b0",
-    "82388be4e5df"
+    "31a099cb50e1",
+    "02c42d5753b0"
    ],
    "livros": [
     {
@@ -193,7 +189,9 @@
     {
      "titulo": "Jantar Secreto",
      "ano": 2016,
-     "noticias": []
+     "noticias": [
+      "31a099cb50e1"
+     ]
     },
     {
      "titulo": "Bom Dia, Verônica",
@@ -219,15 +217,16 @@
     {
      "titulo": "A Estranha na Cama",
      "ano": 2026,
-     "noticias": [
-      "82388be4e5df"
-     ]
+     "noticias": []
     }
    ]
   },
   {
    "nome": "Stephen King",
    "noticias": [
+    "8d02b8c035a9",
+    "0577d3b3c013",
+    "a14940a21c8d",
     "907d193cd4a0",
     "a46004b48c65",
     "42e7d630b64a",
@@ -236,9 +235,7 @@
     "847685c51a75",
     "4bef2df3f866",
     "bec4fab4e854",
-    "5d9797f2e0cf",
-    "8796ee1e9dd2",
-    "e20086d0addb"
+    "5d9797f2e0cf"
    ],
    "livros": [
     {
@@ -767,10 +764,9 @@
   {
    "nome": "C. S. Lewis",
    "noticias": [
+    "30437eeee94e",
     "2b974ffa91d3",
-    "5e2af9f99d23",
-    "6268e2b56173",
-    "1c6fe7739cdb"
+    "5e2af9f99d23"
    ],
    "livros": [
     {
@@ -853,6 +849,7 @@
      "ano": 1945,
      "ambiguo": true,
      "noticias": [
+      "30437eeee94e",
       "2b974ffa91d3"
      ]
     },
@@ -924,9 +921,7 @@
       "f79807904f31",
       "6ffac3ee9f5e",
       "992fa3f9babf",
-      "47a0f1a6bf61",
-      "7877521bf744",
-      "ffcccb39afbb"
+      "47a0f1a6bf61"
      ]
     },
     {
