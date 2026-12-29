@@ -1,9 +1,11 @@
 {
- "gerado_em": "2026-12-28T16:49:03-03:00",
+ "gerado_em": "2026-12-29T13:58:10-03:00",
  "autores": [
   {
    "nome": "Rebecca Yarros",
-   "noticias": [],
+   "noticias": [
+    "3b99a7bf0ba9"
+   ],
    "livros": [
     {
      "titulo": "Full Measures",
@@ -166,8 +168,7 @@
   {
    "nome": "Raphael Montes",
    "noticias": [
-    "31a099cb50e1",
-    "02c42d5753b0"
+    "31a099cb50e1"
    ],
    "livros": [
     {
@@ -224,6 +225,9 @@
   {
    "nome": "Stephen King",
    "noticias": [
+    "78de7c2eb79a",
+    "3066fab6e1e3",
+    "00f796f194d1",
     "8d02b8c035a9",
     "0577d3b3c013",
     "a14940a21c8d",
@@ -234,8 +238,7 @@
     "ee6004ad1fbf",
     "847685c51a75",
     "4bef2df3f866",
-    "bec4fab4e854",
-    "5d9797f2e0cf"
+    "bec4fab4e854"
    ],
    "livros": [
     {
@@ -244,8 +247,7 @@
      "ano": 1974,
      "unico": true,
      "noticias": [
-      "ee6004ad1fbf",
-      "5d9797f2e0cf"
+      "ee6004ad1fbf"
      ]
     },
     {
@@ -918,10 +920,7 @@
      "serie": "As Crônicas de Nárnia",
      "noticias": [
       "d191cc6ce308",
-      "f79807904f31",
-      "6ffac3ee9f5e",
-      "992fa3f9babf",
-      "47a0f1a6bf61"
+      "f79807904f31"
      ]
     },
     {

@@ -1,13 +1,13 @@
 {
- "gerado_em": "2026-12-28T16:49:03-03:00",
+ "gerado_em": "2026-12-29T13:58:10-03:00",
  "dias": [
-  "2026-12-22",
   "2026-12-23",
   "2026-12-24",
   "2026-12-25",
   "2026-12-26",
   "2026-12-27",
-  "2026-12-28"
+  "2026-12-28",
+  "2026-12-29"
  ],
  "termos": [
   {
@@ -15,11 +15,11 @@
    "fontes": 8,
    "mencoes": 8,
    "por_dia": [
-    0,
     5,
     2,
     0,
     1,
+    0,
     0,
     0
    ],
@@ -36,16 +36,40 @@
    ]
   },
   {
+   "termo": "Nobel de Literatura",
+   "fontes": 5,
+   "mencoes": 7,
+   "por_dia": [
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    4
+   ],
+   "novo_hoje": false,
+   "itens": [
+    "2d6917221e17",
+    "c1bca57cee1f",
+    "13fcb1d9a1b3",
+    "78fea173d389",
+    "187ead3b36c6",
+    "3320e6a6d31b",
+    "a93095e984b8"
+   ]
+  },
+  {
    "termo": "Senhor dos Anéis",
    "fontes": 5,
    "mencoes": 6,
    "por_dia": [
-    0,
     2,
     0,
     0,
     1,
     3,
+    0,
     0
    ],
    "novo_hoje": false,
@@ -60,19 +84,20 @@
   },
   {
    "termo": "Harry Potter",
-   "fontes": 3,
-   "mencoes": 9,
+   "fontes": 4,
+   "mencoes": 10,
    "por_dia": [
-    0,
     2,
     3,
     0,
     2,
     1,
+    1,
     1
    ],
    "novo_hoje": false,
    "itens": [
+    "c7e35e6705f9",
     "6e332818101f",
     "a75db41d3c82",
     "67bde8a1c6b2",
@@ -85,15 +110,35 @@
    ]
   },
   {
+   "termo": "John Steinbeck",
+   "fontes": 3,
+   "mencoes": 3,
+   "por_dia": [
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    2
+   ],
+   "novo_hoje": false,
+   "itens": [
+    "2d6917221e17",
+    "c1bca57cee1f",
+    "3320e6a6d31b"
+   ]
+  },
+  {
    "termo": "Augusto Cury",
    "fontes": 3,
    "mencoes": 3,
    "por_dia": [
     0,
     0,
-    0,
     2,
     1,
+    0,
     0,
     0
    ],
