@@ -1,19 +1,19 @@
 {
- "gerado_em": "2026-12-29T13:58:10-03:00",
+ "gerado_em": "2026-12-30T13:50:47-03:00",
  "dias": [
+  "2026-12-30",
   "2026-12-29",
   "2026-12-28",
   "2026-12-27",
   "2026-12-26",
   "2026-12-25",
-  "2026-12-24",
-  "2026-12-23"
+  "2026-12-24"
  ],
- "total": 427,
+ "total": 414,
  "por_grupo": {
-  "brasil-portugal": 189,
-  "cadernos": 61,
-  "internacional": 177
+  "brasil-portugal": 188,
+  "internacional": 163,
+  "cadernos": 63
  },
  "temas": [
   {
@@ -24,17 +24,22 @@
   {
    "id": "fantasia",
    "nome": "fantasia e ficção científica",
-   "noticias": 21
-  },
-  {
-   "id": "fe",
-   "nome": "fé e teologia",
-   "noticias": 9
+   "noticias": 22
   },
   {
    "id": "suspense",
    "nome": "suspense e mistério",
-   "noticias": 7
+   "noticias": 8
+  },
+  {
+   "id": "fe",
+   "nome": "fé e teologia",
+   "noticias": 6
+  },
+  {
+   "id": "mente",
+   "nome": "mente e emoções",
+   "noticias": 4
   },
   {
    "id": "filosofia",
@@ -42,20 +47,15 @@
    "noticias": 4
   },
   {
-   "id": "mente",
-   "nome": "mente e emoções",
-   "noticias": 3
-  },
-  {
    "id": "russos",
    "nome": "literatura russa",
-   "noticias": 3
+   "noticias": 2
   }
  ],
  "autores": [
   {
    "nome": "J. R. R. Tolkien",
-   "noticias": 41
+   "noticias": 46
   },
   {
    "nome": "Stephen King",
@@ -63,11 +63,11 @@
   },
   {
    "nome": "C. S. Lewis",
-   "noticias": 13
+   "noticias": 12
   },
   {
    "nome": "Rebecca Yarros",
-   "noticias": 7
+   "noticias": 8
   },
   {
    "nome": "Dostoiévski",
@@ -78,12 +78,12 @@
    "noticias": 3
   },
   {
-   "nome": "Franz Kafka",
+   "nome": "Raphael Montes",
    "noticias": 2
   },
   {
-   "nome": "Raphael Montes",
-   "noticias": 1
+   "nome": "Franz Kafka",
+   "noticias": 2
   },
   {
    "nome": "Carl Sagan",
@@ -91,17 +91,17 @@
   }
  ],
  "em_alta": [
-  "William Kennedy",
+  "Harry Potter",
   "Nobel de Literatura",
   "Senhor dos Anéis",
-  "Harry Potter",
-  "John Steinbeck"
+  "John Steinbeck",
+  "Augusto Cury"
  ],
  "subindo": [
   {
    "termo": "Nobel de Literatura",
    "ultimos_3_dias": 4,
-   "antes": 3
+   "antes": 2
   },
   {
    "termo": "John Steinbeck",
@@ -113,9 +113,9 @@
   "5e2af9f99d23",
   "31a099cb50e1",
   "706e8e385e6e",
-  "847685c51a75",
+  "51f9ebee536d",
   "026adde61e9d",
-  "3b99a7bf0ba9",
+  "af0490ee129e",
   "eaba877e8508",
   "a9edb00ecd1a"
  ]

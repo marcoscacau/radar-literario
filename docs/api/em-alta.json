@@ -1,99 +1,27 @@
 {
- "gerado_em": "2026-12-29T13:58:10-03:00",
+ "gerado_em": "2026-12-30T13:50:47-03:00",
  "dias": [
-  "2026-12-23",
   "2026-12-24",
   "2026-12-25",
   "2026-12-26",
   "2026-12-27",
   "2026-12-28",
-  "2026-12-29"
+  "2026-12-29",
+  "2026-12-30"
  ],
  "termos": [
   {
-   "termo": "William Kennedy",
-   "fontes": 8,
-   "mencoes": 8,
-   "por_dia": [
-    5,
-    2,
-    0,
-    1,
-    0,
-    0,
-    0
-   ],
-   "novo_hoje": false,
-   "itens": [
-    "8fc1bc4d981d",
-    "1d076e416f2f",
-    "b9d951bea43c",
-    "af7edd6a07e2",
-    "c2bcbe56fb7d",
-    "1417aad04045",
-    "a77aa5b41689",
-    "f8582a717972"
-   ]
-  },
-  {
-   "termo": "Nobel de Literatura",
-   "fontes": 5,
-   "mencoes": 7,
-   "por_dia": [
-    1,
-    1,
-    1,
-    0,
-    0,
-    0,
-    4
-   ],
-   "novo_hoje": false,
-   "itens": [
-    "2d6917221e17",
-    "c1bca57cee1f",
-    "13fcb1d9a1b3",
-    "78fea173d389",
-    "187ead3b36c6",
-    "3320e6a6d31b",
-    "a93095e984b8"
-   ]
-  },
-  {
-   "termo": "Senhor dos Anéis",
-   "fontes": 5,
-   "mencoes": 6,
-   "por_dia": [
-    2,
-    0,
-    0,
-    1,
-    3,
-    0,
-    0
-   ],
-   "novo_hoje": false,
-   "itens": [
-    "01f96581e0b1",
-    "4ece4ae44ff9",
-    "e14474f26ec8",
-    "0cfefe813538",
-    "5143efd19136",
-    "c97baa9b70d9"
-   ]
-  },
-  {
    "termo": "Harry Potter",
    "fontes": 4,
-   "mencoes": 10,
+   "mencoes": 8,
    "por_dia": [
-    2,
     3,
     0,
     2,
     1,
     1,
-    1
+    1,
+    0
    ],
    "novo_hoje": false,
    "itens": [
@@ -104,9 +32,52 @@
     "c23700aa33e1",
     "39965ba083a4",
     "3835f8876fc6",
-    "c5b980cfe196",
-    "568314162ecd",
-    "ae47e538ee31"
+    "c5b980cfe196"
+   ]
+  },
+  {
+   "termo": "Nobel de Literatura",
+   "fontes": 4,
+   "mencoes": 6,
+   "por_dia": [
+    1,
+    1,
+    0,
+    0,
+    0,
+    4,
+    0
+   ],
+   "novo_hoje": false,
+   "itens": [
+    "2d6917221e17",
+    "c1bca57cee1f",
+    "13fcb1d9a1b3",
+    "78fea173d389",
+    "187ead3b36c6",
+    "3320e6a6d31b"
+   ]
+  },
+  {
+   "termo": "Senhor dos Anéis",
+   "fontes": 4,
+   "mencoes": 5,
+   "por_dia": [
+    0,
+    0,
+    1,
+    3,
+    0,
+    0,
+    1
+   ],
+   "novo_hoje": false,
+   "itens": [
+    "09df1f4d7f2d",
+    "01f96581e0b1",
+    "4ece4ae44ff9",
+    "e14474f26ec8",
+    "0cfefe813538"
    ]
   },
   {
@@ -114,13 +85,13 @@
    "fontes": 3,
    "mencoes": 3,
    "por_dia": [
-    0,
     1,
     0,
     0,
     0,
     0,
-    2
+    2,
+    0
    ],
    "novo_hoje": false,
    "itens": [
@@ -135,9 +106,9 @@
    "mencoes": 3,
    "por_dia": [
     0,
-    0,
     2,
     1,
+    0,
     0,
     0,
     0
@@ -147,6 +118,26 @@
     "7debe7506dc8",
     "541792bcf9d6",
     "9c3e2a31d4ec"
+   ]
+  },
+  {
+   "termo": "William Kennedy",
+   "fontes": 3,
+   "mencoes": 3,
+   "por_dia": [
+    2,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "novo_hoje": false,
+   "itens": [
+    "8fc1bc4d981d",
+    "1d076e416f2f",
+    "b9d951bea43c"
    ]
   }
  ]
