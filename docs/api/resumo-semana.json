@@ -1,40 +1,40 @@
 {
- "gerado_em": "2026-12-30T13:50:47-03:00",
+ "gerado_em": "2026-12-31T13:59:30-03:00",
  "dias": [
+  "2026-12-31",
   "2026-12-30",
   "2026-12-29",
   "2026-12-28",
   "2026-12-27",
   "2026-12-26",
-  "2026-12-25",
-  "2026-12-24"
+  "2026-12-25"
  ],
- "total": 414,
+ "total": 432,
  "por_grupo": {
-  "brasil-portugal": 188,
-  "internacional": 163,
-  "cadernos": 63
+  "brasil-portugal": 206,
+  "internacional": 164,
+  "cadernos": 62
  },
  "temas": [
   {
    "id": "cadernos",
    "nome": "cadernos e produtividade",
-   "noticias": 51
+   "noticias": 49
   },
   {
    "id": "fantasia",
    "nome": "fantasia e ficção científica",
-   "noticias": 22
+   "noticias": 21
   },
   {
    "id": "suspense",
    "nome": "suspense e mistério",
-   "noticias": 8
+   "noticias": 10
   },
   {
    "id": "fe",
    "nome": "fé e teologia",
-   "noticias": 6
+   "noticias": 8
   },
   {
    "id": "mente",
@@ -55,57 +55,46 @@
  "autores": [
   {
    "nome": "J. R. R. Tolkien",
-   "noticias": 46
+   "noticias": 49
   },
   {
    "nome": "Stephen King",
-   "noticias": 15
-  },
-  {
-   "nome": "C. S. Lewis",
-   "noticias": 12
+   "noticias": 17
   },
   {
    "nome": "Rebecca Yarros",
-   "noticias": 8
+   "noticias": 11
+  },
+  {
+   "nome": "C. S. Lewis",
+   "noticias": 10
   },
   {
    "nome": "Dostoiévski",
-   "noticias": 4
+   "noticias": 5
+  },
+  {
+   "nome": "Raphael Montes",
+   "noticias": 3
   },
   {
    "nome": "Augusto Cury",
    "noticias": 3
   },
   {
-   "nome": "Raphael Montes",
-   "noticias": 2
-  },
-  {
    "nome": "Franz Kafka",
    "noticias": 2
-  },
-  {
-   "nome": "Carl Sagan",
-   "noticias": 1
   }
  ],
  "em_alta": [
-  "Harry Potter",
-  "Nobel de Literatura",
   "Senhor dos Anéis",
-  "John Steinbeck",
+  "Nobel de Literatura",
   "Augusto Cury"
  ],
  "subindo": [
   {
    "termo": "Nobel de Literatura",
-   "ultimos_3_dias": 4,
-   "antes": 2
-  },
-  {
-   "termo": "John Steinbeck",
-   "ultimos_3_dias": 2,
+   "ultimos_3_dias": 5,
    "antes": 1
   }
  ],
@@ -115,7 +104,7 @@
   "706e8e385e6e",
   "51f9ebee536d",
   "026adde61e9d",
-  "af0490ee129e",
+  "0e42902bba35",
   "eaba877e8508",
   "a9edb00ecd1a"
  ]
