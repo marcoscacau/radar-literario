@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-31T13:59:30-03:00",
+ "gerado_em": "2027-01-01T14:08:27-03:00",
  "autores": [
   {
    "nome": "Rebecca Yarros",
@@ -125,10 +125,7 @@
       "0c8aedfea295",
       "af0490ee129e",
       "23fe37adbba3",
-      "9b9d4a65b904",
-      "9e0734d6f7de",
-      "3f17e07e2bee",
-      "6180df25f7eb"
+      "9b9d4a65b904"
      ]
     },
     {
@@ -228,6 +225,7 @@
      "titulo": "A Estranha na Cama",
      "ano": 2026,
      "noticias": [
+      "40f76d8ea628",
       "6f1c9670ef7b"
      ]
     }
@@ -236,6 +234,8 @@
   {
    "nome": "Stephen King",
    "noticias": [
+    "97478b193018",
+    "15e5d2bc066e",
     "435e628f3403",
     "fe89cbcbe399",
     "edc4003ade14",
@@ -249,9 +249,7 @@
     "907d193cd4a0",
     "a46004b48c65",
     "42e7d630b64a",
-    "6ba035e8ff27",
-    "ee6004ad1fbf",
-    "847685c51a75"
+    "6ba035e8ff27"
    ],
    "livros": [
     {
@@ -259,9 +257,7 @@
      "pt": "Carrie, a Estranha",
      "ano": 1974,
      "unico": true,
-     "noticias": [
-      "ee6004ad1fbf"
-     ]
+     "noticias": []
     },
     {
      "titulo": "'Salem's Lot",
@@ -274,7 +270,9 @@
      "titulo": "The Shining",
      "pt": "O Iluminado",
      "ano": 1977,
-     "noticias": []
+     "noticias": [
+      "15e5d2bc066e"
+     ]
     },
     {
      "titulo": "Rage",
@@ -780,8 +778,7 @@
    "nome": "C. S. Lewis",
    "noticias": [
     "30437eeee94e",
-    "2b974ffa91d3",
-    "5e2af9f99d23"
+    "2b974ffa91d3"
    ],
    "livros": [
     {

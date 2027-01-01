@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-31T13:59:30-03:00",
+ "gerado_em": "2027-01-01T14:08:27-03:00",
  "fontes": [
   {
    "id": "rascunho",
@@ -8,7 +8,7 @@
    "ok": true,
    "erro": null,
    "itens_no_feed": 10,
-   "novos_hoje": 2
+   "novos_hoje": 10
   },
   {
    "id": "quatrocincoum",
@@ -17,7 +17,7 @@
    "ok": true,
    "erro": null,
    "itens_no_feed": 10,
-   "novos_hoje": 0
+   "novos_hoje": 6
   },
   {
    "id": "folha",
@@ -25,8 +25,8 @@
    "grupo": "brasil-portugal",
    "ok": true,
    "erro": null,
-   "itens_no_feed": 10,
-   "novos_hoje": 2
+   "itens_no_feed": 8,
+   "novos_hoje": 1
   },
   {
    "id": "estadao",
@@ -34,8 +34,8 @@
    "grupo": "brasil-portugal",
    "ok": true,
    "erro": null,
-   "itens_no_feed": 8,
-   "novos_hoje": 6
+   "itens_no_feed": 6,
+   "novos_hoje": 0
   },
   {
    "id": "publico",
@@ -43,8 +43,8 @@
    "grupo": "brasil-portugal",
    "ok": true,
    "erro": null,
-   "itens_no_feed": 3,
-   "novos_hoje": 0
+   "itens_no_feed": 1,
+   "novos_hoje": 1
   },
   {
    "id": "observador",
@@ -52,8 +52,8 @@
    "grupo": "brasil-portugal",
    "ok": true,
    "erro": null,
-   "itens_no_feed": 1,
-   "novos_hoje": 1
+   "itens_no_feed": 0,
+   "novos_hoje": 0
   },
   {
    "id": "gn-premios-br",
@@ -61,8 +61,8 @@
    "grupo": "brasil-portugal",
    "ok": true,
    "erro": null,
-   "itens_no_feed": 27,
-   "novos_hoje": 6
+   "itens_no_feed": 28,
+   "novos_hoje": 3
   },
   {
    "id": "gn-mercado-br",
@@ -70,8 +70,8 @@
    "grupo": "brasil-portugal",
    "ok": true,
    "erro": null,
-   "itens_no_feed": 26,
-   "novos_hoje": 8
+   "itens_no_feed": 30,
+   "novos_hoje": 7
   },
   {
    "id": "gn-estante-br",
@@ -79,8 +79,8 @@
    "grupo": "brasil-portugal",
    "ok": true,
    "erro": null,
-   "itens_no_feed": 35,
-   "novos_hoje": 5
+   "itens_no_feed": 34,
+   "novos_hoje": 9
   },
   {
    "id": "gn-acompanhados-br",
@@ -88,8 +88,8 @@
    "grupo": "brasil-portugal",
    "ok": true,
    "erro": null,
-   "itens_no_feed": 37,
-   "novos_hoje": 5
+   "itens_no_feed": 38,
+   "novos_hoje": 4
   },
   {
    "id": "gn-sergipe-eventos",
@@ -97,7 +97,7 @@
    "grupo": "brasil-portugal",
    "ok": true,
    "erro": null,
-   "itens_no_feed": 44,
+   "itens_no_feed": 43,
    "novos_hoje": 0
   },
   {
@@ -124,8 +124,8 @@
    "grupo": "brasil-portugal",
    "ok": true,
    "erro": null,
-   "itens_no_feed": 2,
-   "novos_hoje": 2
+   "itens_no_feed": 0,
+   "novos_hoje": 0
   },
   {
    "id": "g1-se",
@@ -178,8 +178,8 @@
    "grupo": "internacional",
    "ok": true,
    "erro": null,
-   "itens_no_feed": 27,
-   "novos_hoje": 5
+   "itens_no_feed": 26,
+   "novos_hoje": 4
   },
   {
    "id": "nyt",
@@ -187,8 +187,8 @@
    "grupo": "internacional",
    "ok": true,
    "erro": null,
-   "itens_no_feed": 25,
-   "novos_hoje": 1
+   "itens_no_feed": 26,
+   "novos_hoje": 3
   },
   {
    "id": "guardian-ciencia",
@@ -250,8 +250,8 @@
    "grupo": "internacional",
    "ok": true,
    "erro": null,
-   "itens_no_feed": 47,
-   "novos_hoje": 3
+   "itens_no_feed": 48,
+   "novos_hoje": 6
   },
   {
    "id": "gn-yarros-en",
@@ -259,7 +259,7 @@
    "grupo": "internacional",
    "ok": true,
    "erro": null,
-   "itens_no_feed": 15,
+   "itens_no_feed": 18,
    "novos_hoje": 6
   },
   {
@@ -268,7 +268,7 @@
    "grupo": "internacional",
    "ok": true,
    "erro": null,
-   "itens_no_feed": 14,
+   "itens_no_feed": 15,
    "novos_hoje": 3
   },
   {
@@ -287,7 +287,7 @@
    "ok": true,
    "erro": null,
    "itens_no_feed": 34,
-   "novos_hoje": 11
+   "novos_hoje": 3
   },
   {
    "id": "bujo",
@@ -323,7 +323,7 @@
    "ok": true,
    "erro": null,
    "itens_no_feed": 10,
-   "novos_hoje": 3
+   "novos_hoje": 1
   },
   {
    "id": "notebookstories",
@@ -377,7 +377,7 @@
    "ok": true,
    "erro": null,
    "itens_no_feed": 3,
-   "novos_hoje": 0
+   "novos_hoje": 1
   },
   {
    "id": "gn-produtividade-pt",
@@ -386,7 +386,7 @@
    "ok": true,
    "erro": null,
    "itens_no_feed": 2,
-   "novos_hoje": 0
+   "novos_hoje": 1
   },
   {
    "id": "gn-cadernos-en",
@@ -394,8 +394,8 @@
    "grupo": "cadernos",
    "ok": true,
    "erro": null,
-   "itens_no_feed": 33,
-   "novos_hoje": 6
+   "itens_no_feed": 32,
+   "novos_hoje": 3
   },
   {
    "id": "gn-produtividade-en",

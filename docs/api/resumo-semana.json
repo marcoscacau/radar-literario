@@ -1,30 +1,30 @@
 {
- "gerado_em": "2026-12-31T13:59:30-03:00",
+ "gerado_em": "2027-01-01T14:08:27-03:00",
  "dias": [
+  "2027-01-01",
   "2026-12-31",
   "2026-12-30",
   "2026-12-29",
   "2026-12-28",
   "2026-12-27",
-  "2026-12-26",
-  "2026-12-25"
+  "2026-12-26"
  ],
- "total": 432,
+ "total": 454,
  "por_grupo": {
-  "brasil-portugal": 206,
-  "internacional": 164,
-  "cadernos": 62
+  "internacional": 165,
+  "cadernos": 60,
+  "brasil-portugal": 229
  },
  "temas": [
   {
    "id": "cadernos",
    "nome": "cadernos e produtividade",
-   "noticias": 49
+   "noticias": 47
   },
   {
    "id": "fantasia",
    "nome": "fantasia e ficção científica",
-   "noticias": 21
+   "noticias": 18
   },
   {
    "id": "suspense",
@@ -34,72 +34,69 @@
   {
    "id": "fe",
    "nome": "fé e teologia",
-   "noticias": 8
+   "noticias": 10
   },
   {
    "id": "mente",
    "nome": "mente e emoções",
-   "noticias": 4
+   "noticias": 5
   },
   {
    "id": "filosofia",
    "nome": "filosofia",
-   "noticias": 4
+   "noticias": 3
   },
   {
    "id": "russos",
    "nome": "literatura russa",
-   "noticias": 2
+   "noticias": 1
   }
  ],
  "autores": [
   {
    "nome": "J. R. R. Tolkien",
-   "noticias": 49
+   "noticias": 47
   },
   {
    "nome": "Stephen King",
    "noticias": 17
   },
   {
-   "nome": "Rebecca Yarros",
-   "noticias": 11
-  },
-  {
    "nome": "C. S. Lewis",
-   "noticias": 10
+   "noticias": 13
   },
   {
-   "nome": "Dostoiévski",
-   "noticias": 5
+   "nome": "Rebecca Yarros",
+   "noticias": 8
   },
   {
    "nome": "Raphael Montes",
-   "noticias": 3
+   "noticias": 4
   },
   {
-   "nome": "Augusto Cury",
+   "nome": "Dostoiévski",
    "noticias": 3
   },
   {
    "nome": "Franz Kafka",
    "noticias": 2
+  },
+  {
+   "nome": "Yuval Harari",
+   "noticias": 1
+  },
+  {
+   "nome": "Augusto Cury",
+   "noticias": 1
   }
  ],
  "em_alta": [
   "Senhor dos Anéis",
-  "Nobel de Literatura",
-  "Augusto Cury"
+  "Nobel de Literatura"
  ],
- "subindo": [
-  {
-   "termo": "Nobel de Literatura",
-   "ultimos_3_dias": 5,
-   "antes": 1
-  }
- ],
+ "subindo": [],
  "destaques": [
-  "5e2af9f99d23",
+  "03ecb2ae06dd",
   "31a099cb50e1",
   "706e8e385e6e",
   "51f9ebee536d",

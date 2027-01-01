@@ -1,30 +1,31 @@
 {
- "gerado_em": "2026-12-31T13:59:30-03:00",
+ "gerado_em": "2027-01-01T14:08:27-03:00",
  "dias": [
-  "2026-12-25",
   "2026-12-26",
   "2026-12-27",
   "2026-12-28",
   "2026-12-29",
   "2026-12-30",
-  "2026-12-31"
+  "2026-12-31",
+  "2027-01-01"
  ],
  "termos": [
   {
    "termo": "Senhor dos Anéis",
-   "fontes": 5,
-   "mencoes": 7,
+   "fontes": 6,
+   "mencoes": 8,
    "por_dia": [
-    0,
     1,
     3,
     0,
     0,
     1,
-    2
+    2,
+    1
    ],
    "novo_hoje": false,
    "itens": [
+    "db94d965e061",
     "7ca6909e1659",
     "57f8287864ec",
     "09df1f4d7f2d",
@@ -37,15 +38,15 @@
   {
    "termo": "Nobel de Literatura",
    "fontes": 5,
-   "mencoes": 6,
+   "mencoes": 5,
    "por_dia": [
-    1,
     0,
     0,
     0,
     4,
     0,
-    1
+    1,
+    0
    ],
    "novo_hoje": false,
    "itens": [
@@ -53,28 +54,7 @@
     "2d6917221e17",
     "c1bca57cee1f",
     "13fcb1d9a1b3",
-    "78fea173d389",
-    "187ead3b36c6"
-   ]
-  },
-  {
-   "termo": "Augusto Cury",
-   "fontes": 3,
-   "mencoes": 3,
-   "por_dia": [
-    2,
-    1,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "novo_hoje": false,
-   "itens": [
-    "7debe7506dc8",
-    "541792bcf9d6",
-    "9c3e2a31d4ec"
+    "78fea173d389"
    ]
   }
  ]
